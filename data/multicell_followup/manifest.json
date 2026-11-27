@@ -1,0 +1,84 @@
+{
+  "protocol_sha256": "6b30728b90b83a169c05b4d3c975b87ec6e22c207a9b4fc74681384412ae2a00",
+  "gene_order_sha256": "0ad174c8531ea5e29a5b2802da7a0de5d1722389bba2b37c7c72fd812f6ac7e8",
+  "panels": {
+    "K562": {
+      "file": "k562.npz",
+      "fixture_sha256": "22afeda4e56f4b8d6fec8d89e510ca568e4cd82f731a7ed61fb810c1238c2b0c",
+      "conditions": 70,
+      "case_cells": 10514
+    },
+    "RPE1": {
+      "file": "rpe1.npz",
+      "fixture_sha256": "5431e03716779ce947411d97bcf1064d0d35dc898278cc01ba6dbee1a98d040d",
+      "conditions": 70,
+      "case_cells": 6340
+    },
+    "HepG2": {
+      "file": "hepg2.npz",
+      "fixture_sha256": "d4b3a1f668afe5545a9181f52d9e4369f8013581fba5d13b3fd40d76d784f193",
+      "conditions": 70,
+      "case_cells": 3672
+    },
+    "Jurkat": {
+      "file": "jurkat.npz",
+      "fixture_sha256": "9b89d74a3db3133eb6f2f93c1e748dddea95efcee73ba133246147a0bc0c1ee3",
+      "conditions": 70,
+      "case_cells": 6416
+    }
+  },
+  "inputs": {
+    "K562": {
+      "file": "ReplogleWeissman2022_K562_essential.h5ad",
+      "bytes": 1546729675,
+      "catalog_md5": "d8cba17576d1a8afc0f7d71b79cad0f7",
+      "url": "https://zenodo.org/records/13350497/files/ReplogleWeissman2022_K562_essential.h5ad?download=1",
+      "verification": "Complete local file matched the archive MD5 and size",
+      "conditions": 70,
+      "case_cells": 10514,
+      "control_cells": 10691,
+      "used_gem_groups": 48,
+      "zero_library_case_cells": 0,
+      "zero_library_control_cells": 0
+    },
+    "RPE1": {
+      "file": "ReplogleWeissman2022_rpe1.h5ad",
+      "bytes": 1236886900,
+      "catalog_md5": "cc7f1ec50aeb3a3e1b4a6cfa713d80fa",
+      "url": "https://zenodo.org/records/13350497/files/ReplogleWeissman2022_rpe1.h5ad?download=1",
+      "verification": "Complete local file matched the archive MD5 and size",
+      "conditions": 70,
+      "case_cells": 6340,
+      "control_cells": 11485,
+      "used_gem_groups": 56,
+      "zero_library_case_cells": 0,
+      "zero_library_control_cells": 0
+    },
+    "HepG2": {
+      "file": "NadigOConner2024_hepg2.h5ad",
+      "bytes": 850590740,
+      "catalog_md5": "af2be47f7477cf32fa6e4bec1c6a4868",
+      "url": "https://zenodo.org/records/13350497/files/NadigOConner2024_hepg2.h5ad?download=1",
+      "verification": "Complete local file matched the archive MD5 and size",
+      "conditions": 70,
+      "case_cells": 3672,
+      "control_cells": 4976,
+      "used_gem_groups": 56,
+      "zero_library_case_cells": 0,
+      "zero_library_control_cells": 0
+    },
+    "Jurkat": {
+      "file": "NadigOConner2024_jurkat.h5ad",
+      "bytes": 1293665804,
+      "catalog_md5": "d8b05d00bfbd686d37ffdd4293bc6c8c",
+      "url": "https://zenodo.org/records/13350497/files/NadigOConner2024_jurkat.h5ad?download=1",
+      "verification": "Complete local file matched the archive MD5 and size",
+      "conditions": 70,
+      "case_cells": 6416,
+      "control_cells": 12013,
+      "used_gem_groups": 55,
+      "zero_library_case_cells": 0,
+      "zero_library_control_cells": 0
+    }
+  }
+}

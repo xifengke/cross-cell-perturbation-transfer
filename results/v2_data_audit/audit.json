@@ -1,0 +1,384 @@
+{
+  "zenodo_record": 13350497,
+  "archive_license": "CC BY 4.0",
+  "eligibility": "Unique ENSG target ID and at least one perturbation cell sharing a GEM group with a control in each included screen",
+  "shared_targets": 2053,
+  "shared_expression_genes": 6642,
+  "shared_targets_also_on_expression_axis": 1770,
+  "shared_targets_with_different_labels": 0,
+  "pairwise": [
+    {
+      "screens": [
+        "K562",
+        "RPE1"
+      ],
+      "eligible_targets": 2055,
+      "shared_expression_genes": 7226
+    },
+    {
+      "screens": [
+        "K562",
+        "HepG2"
+      ],
+      "eligible_targets": 2055,
+      "shared_expression_genes": 7598
+    },
+    {
+      "screens": [
+        "K562",
+        "Jurkat"
+      ],
+      "eligible_targets": 2055,
+      "shared_expression_genes": 7566
+    },
+    {
+      "screens": [
+        "RPE1",
+        "HepG2"
+      ],
+      "eligible_targets": 2389,
+      "shared_expression_genes": 7735
+    },
+    {
+      "screens": [
+        "RPE1",
+        "Jurkat"
+      ],
+      "eligible_targets": 2389,
+      "shared_expression_genes": 7365
+    },
+    {
+      "screens": [
+        "HepG2",
+        "Jurkat"
+      ],
+      "eligible_targets": 2389,
+      "shared_expression_genes": 7632
+    }
+  ],
+  "v1_formal_rpe1_test_targets_in_shared": 400,
+  "v1_cpu_rpe1_test_targets_in_shared": 31,
+  "screens": {
+    "K562": {
+      "file": "ReplogleWeissman2022_K562_essential.h5ad",
+      "bytes": 1546729675,
+      "catalog_md5": "d8cba17576d1a8afc0f7d71b79cad0f7",
+      "url": "https://zenodo.org/records/13350497/files/ReplogleWeissman2022_K562_essential.h5ad?download=1",
+      "verification": "Complete local file matched the archive MD5 and size",
+      "shape": [
+        310385,
+        8563
+      ],
+      "dtype": "float32",
+      "chunks": [
+        1213,
+        67
+      ],
+      "compression": "gzip",
+      "obs_columns": [
+        "batch",
+        "gene",
+        "gene_id",
+        "transcript",
+        "gene_transcript",
+        "guide_id",
+        "percent_mito",
+        "UMI_count",
+        "z_gemgroup_UMI",
+        "core_scale_factor",
+        "core_adjusted_UMI_count",
+        "disease",
+        "cancer",
+        "cell_line",
+        "sex",
+        "age",
+        "perturbation",
+        "organism",
+        "perturbation_type",
+        "tissue_type",
+        "ncounts",
+        "ngenes",
+        "nperts",
+        "percent_ribo"
+      ],
+      "var_columns": [
+        "chr",
+        "start",
+        "end",
+        "class",
+        "strand",
+        "length",
+        "in_matrix",
+        "mean",
+        "std",
+        "cv",
+        "fano",
+        "ensembl_id",
+        "ncounts",
+        "ncells"
+      ],
+      "control_labels": [
+        "control"
+      ],
+      "controls": 10691,
+      "conditions": 2057,
+      "batches": 48,
+      "batches_without_controls": [],
+      "cells_missing_batch": 0,
+      "noncontrol_cells_missing_condition": 0,
+      "perturbed_cells_missing_target_id": 0,
+      "conditions_without_target_id": [],
+      "perturbed_cells_without_matched_controls": 0,
+      "genes_without_unique_identifier": 0,
+      "eligible_target_count": 2057,
+      "labels_without_unique_ensembl_target": []
+    },
+    "RPE1": {
+      "file": "ReplogleWeissman2022_rpe1.h5ad",
+      "bytes": 1236886900,
+      "catalog_md5": "cc7f1ec50aeb3a3e1b4a6cfa713d80fa",
+      "url": "https://zenodo.org/records/13350497/files/ReplogleWeissman2022_rpe1.h5ad?download=1",
+      "verification": "Complete local file matched the archive MD5 and size",
+      "shape": [
+        247914,
+        8749
+      ],
+      "dtype": "float32",
+      "chunks": [
+        969,
+        69
+      ],
+      "compression": "gzip",
+      "obs_columns": [
+        "batch",
+        "gene",
+        "gene_id",
+        "transcript",
+        "gene_transcript",
+        "guide_id",
+        "percent_mito",
+        "UMI_count",
+        "z_gemgroup_UMI",
+        "core_scale_factor",
+        "core_adjusted_UMI_count",
+        "disease",
+        "cancer",
+        "cell_line",
+        "sex",
+        "age",
+        "perturbation",
+        "organism",
+        "perturbation_type",
+        "tissue_type",
+        "ncounts",
+        "ngenes",
+        "nperts",
+        "percent_ribo",
+        "celltype"
+      ],
+      "var_columns": [
+        "chr",
+        "start",
+        "end",
+        "class",
+        "strand",
+        "length",
+        "in_matrix",
+        "mean",
+        "std",
+        "cv",
+        "fano",
+        "ensembl_id",
+        "ncounts",
+        "ncells"
+      ],
+      "control_labels": [
+        "control"
+      ],
+      "controls": 11485,
+      "conditions": 2393,
+      "batches": 56,
+      "batches_without_controls": [],
+      "cells_missing_batch": 0,
+      "noncontrol_cells_missing_condition": 0,
+      "perturbed_cells_missing_target_id": 458,
+      "conditions_without_target_id": [
+        "NEDD8-MDP1",
+        "PRSS50",
+        "RBM14-RBM4"
+      ],
+      "perturbed_cells_without_matched_controls": 0,
+      "genes_without_unique_identifier": 0,
+      "eligible_target_count": 2390,
+      "labels_without_unique_ensembl_target": [
+        "NEDD8-MDP1",
+        "PRSS50",
+        "RBM14-RBM4"
+      ]
+    },
+    "HepG2": {
+      "file": "NadigOConner2024_hepg2.h5ad",
+      "bytes": 850590740,
+      "catalog_md5": "af2be47f7477cf32fa6e4bec1c6a4868",
+      "url": "https://zenodo.org/records/13350497/files/NadigOConner2024_hepg2.h5ad?download=1",
+      "verification": "Complete local file matched the archive MD5 and size",
+      "shape": [
+        145473,
+        9624
+      ],
+      "dtype": "float32",
+      "chunks": [
+        569,
+        76
+      ],
+      "compression": "gzip",
+      "obs_columns": [
+        "batch",
+        "gene",
+        "gene_id",
+        "transcript",
+        "gene_transcript",
+        "guide_id",
+        "percent_mito",
+        "UMI_count",
+        "z_gemgroup_UMI",
+        "disease",
+        "cancer",
+        "cell_line",
+        "organism",
+        "perturbation_type",
+        "tissue_type",
+        "perturbation",
+        "ncounts",
+        "ngenes",
+        "nperts",
+        "percent_ribo"
+      ],
+      "var_columns": [
+        "chr",
+        "start",
+        "end",
+        "class",
+        "strand",
+        "length",
+        "in_matrix",
+        "mean",
+        "std",
+        "cv",
+        "fano",
+        "ensembl_id",
+        "ncounts",
+        "ncells"
+      ],
+      "control_labels": [
+        "control"
+      ],
+      "controls": 4976,
+      "conditions": 2393,
+      "batches": 56,
+      "batches_without_controls": [],
+      "cells_missing_batch": 0,
+      "noncontrol_cells_missing_condition": 0,
+      "perturbed_cells_missing_target_id": 359,
+      "conditions_without_target_id": [
+        "NEDD8-MDP1",
+        "PRSS50",
+        "RBM14-RBM4"
+      ],
+      "perturbed_cells_without_matched_controls": 0,
+      "genes_without_unique_identifier": 0,
+      "eligible_target_count": 2390,
+      "labels_without_unique_ensembl_target": [
+        "NEDD8-MDP1",
+        "PRSS50",
+        "RBM14-RBM4"
+      ]
+    },
+    "Jurkat": {
+      "file": "NadigOConner2024_jurkat.h5ad",
+      "bytes": 1293665804,
+      "catalog_md5": "d8b05d00bfbd686d37ffdd4293bc6c8c",
+      "url": "https://zenodo.org/records/13350497/files/NadigOConner2024_jurkat.h5ad?download=1",
+      "verification": "Complete local file matched the archive MD5 and size",
+      "shape": [
+        262956,
+        8882
+      ],
+      "dtype": "float32",
+      "chunks": [
+        1028,
+        70
+      ],
+      "compression": "gzip",
+      "obs_columns": [
+        "batch",
+        "gene",
+        "gene_id",
+        "transcript",
+        "gene_transcript",
+        "guide_id",
+        "percent_mito",
+        "UMI_count",
+        "z_gemgroup_UMI",
+        "disease",
+        "cancer",
+        "cell_line",
+        "organism",
+        "perturbation_type",
+        "tissue_type",
+        "perturbation",
+        "ncounts",
+        "ngenes",
+        "nperts",
+        "percent_ribo"
+      ],
+      "var_columns": [
+        "chr",
+        "start",
+        "end",
+        "class",
+        "strand",
+        "length",
+        "in_matrix",
+        "mean",
+        "std",
+        "cv",
+        "fano",
+        "ensembl_id",
+        "ncounts",
+        "ncells"
+      ],
+      "control_labels": [
+        "control"
+      ],
+      "controls": 12013,
+      "conditions": 2393,
+      "batches": 55,
+      "batches_without_controls": [],
+      "cells_missing_batch": 0,
+      "noncontrol_cells_missing_condition": 0,
+      "perturbed_cells_missing_target_id": 449,
+      "conditions_without_target_id": [
+        "NEDD8-MDP1",
+        "PRSS50",
+        "RBM14-RBM4"
+      ],
+      "perturbed_cells_without_matched_controls": 0,
+      "genes_without_unique_identifier": 0,
+      "eligible_target_count": 2390,
+      "labels_without_unique_ensembl_target": [
+        "NEDD8-MDP1",
+        "PRSS50",
+        "RBM14-RBM4"
+      ]
+    }
+  },
+  "pilot": {
+    "target_ensembl_id": "ENSG00000105281",
+    "library_size_target": 10000,
+    "normalization_universe": "shared expression genes",
+    "transform": "log1p",
+    "selection": "One metadata-selected target outside earlier RPE1 test and pilot lists, with bounded X windows in each screen",
+    "checks": "Selected X rows have nonnegative integer counts and sum to obs.ncounts, with positive library sizes on the common gene axis"
+  }
+}

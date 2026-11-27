@@ -1,0 +1,2 @@
+# Reproduction manifests hash input and output bytes, including line endings.
+* -text

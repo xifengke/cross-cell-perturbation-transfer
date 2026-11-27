@@ -1,0 +1,21 @@
+{
+  "csv_sha256_match_range_and_local": {
+    "batch_coverage.csv": "f9265971f834f5b2aa60544bc7c37aa0475d5ecd5ce3678362189a18feac6486",
+    "condition_coverage.csv": "c1b9e8ef804b1449c46bd103718b46ab063db0a41925313a4a5233a152449317",
+    "pilot_cells.csv": "c2a65fa7b34893d3630a32d207d5ea893fef9aa9ec6ee8cafb6a5bff4dff5cc8",
+    "response_sample.csv": "de737399b0f85a15fdbf1990a0918ddee345d47aa7da44f588f24ede8abd55fe"
+  },
+  "pilot_rows_verified": {
+    "K562": {
+      "perturbed": 3,
+      "control": 11
+    },
+    "RPE1": {
+      "perturbed": 3,
+      "control": 10
+    }
+  },
+  "genes_verified": 7226,
+  "max_allowed_mean_or_delta_error": 1e-14,
+  "batch_and_condition_totals_checked": true
+}

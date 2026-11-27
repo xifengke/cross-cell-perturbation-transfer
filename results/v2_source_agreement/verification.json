@@ -1,0 +1,54 @@
+{
+  "fit_scenarios_checked": 360,
+  "score_rows_checked": 72000,
+  "max_mae_error": 5.551115123125783e-17,
+  "max_normalized_optimality_violation": 2.721172991742283e-15,
+  "stratum_rows_checked": 156,
+  "low_high_contrasts_checked": 3,
+  "weight_stability_rows_checked": 36,
+  "tasks_with_source_preference_flip_by_budget": {
+    "5": 12,
+    "10": 10,
+    "20": 7
+  },
+  "mean_weight_sd_by_budget": {
+    "5": 0.10713474972707482,
+    "10": 0.08336837130761637,
+    "20": 0.06192691862130115
+  },
+  "replay_loaded_panels": [
+    "RPE1_source_fit",
+    "HepG2_source_fit",
+    "Jurkat_source_fit",
+    "RPE1_source_validation",
+    "HepG2_source_validation",
+    "Jurkat_source_validation",
+    "K562_source_fit",
+    "HepG2_source_fit",
+    "Jurkat_source_fit",
+    "K562_source_validation",
+    "HepG2_source_validation",
+    "Jurkat_source_validation",
+    "K562_source_fit",
+    "RPE1_source_fit",
+    "Jurkat_source_fit",
+    "K562_source_validation",
+    "RPE1_source_validation",
+    "Jurkat_source_validation",
+    "K562_source_fit",
+    "RPE1_source_fit",
+    "HepG2_source_fit",
+    "K562_source_validation",
+    "RPE1_source_validation",
+    "HepG2_source_validation"
+  ],
+  "byte_identical_repeat_sha256": {
+    "summary.csv": "00f8ac745188abdd221a0a9bb40f8a609cbb47928061b34e6759a2502411dd07",
+    "by_condition.csv": "a2cd98823d0a43e26834a374c7f7a89da4393d569f613c7eaaab2df4487318d1",
+    "by_task.csv": "d237b14d0b53598e72217043078ce3a1ea95bbcddf3d3cf9ff019d8eb5622ea4",
+    "agreement_contrasts.csv": "f7a64b93972539c69cdd99f2c33dff968f8bcf8a328705fb2b9b3fd3a2b89754",
+    "fit_audit.csv": "69e567e4d46cf326df207b93a10b0fdea9e5ce43d7a25cbfaa3072418bb6c873",
+    "weight_stability.csv": "1e9ecc7b8c36889dffe79eea1f6a89747c228f5dc52e321584fc70ca6ba4bb23",
+    "run.json": "4cddefcdd7f1b8c2082d7fa906f8ffa97752794b0c9132f6d9565155cc0c8ca6"
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "split_and_panel_sha256_verified": true,
+  "test_conditions": 400,
+  "genes": 7226,
+  "adaptation_pool": 1623,
+  "adaptation_union": 189,
+  "disjoint_test_adaptation_pilot": true,
+  "nested_fit_prefixes_verified": 30,
+  "runs_with_exact_test_rows": 93,
+  "independently_verified_mae_rows": 37200,
+  "largest_absolute_mae_recomputation_error": 8.326672684688674e-17,
+  "independently_verified_summary_rows": 12,
+  "batch_case_counts_match_stage1": true,
+  "reproduced_stage2_generated_files": 8,
+  "reproduced_stage3_outputs_sha256": {
+    "by_condition.csv": "dd34a1eea532a23147bea0064143a08ac44b97d6f750329bc7460cd4c9e46974",
+    "by_seed.csv": "2c2cf60559bbcb09b60da0fef2380240d2e023bc3707d065072d3767cf658497",
+    "fit_audit.csv": "f9e9b3568d43f828c80a9be7f13b82ee22021a053a9061d757b64384787cb230",
+    "run.json": "9babbf53b979562a956036f0275457df1f8d1fd402ffa7c5b2e21dac2c4783b5",
+    "summary.csv": "6d44c234fc14fcaf9133d8cbd0c9098996271e7c923ce7906c836670604f6e08",
+    "sample_efficiency.png": "e542244c342171e2c49aa15a9c80d9189ca2e9cb825f1e30b14d58e24a5b2458"
+  }
+}

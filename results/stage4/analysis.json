@@ -1,0 +1,18 @@
+{
+  "split_sha256": "a6f5e464cb5e63f49df80fa4ff038c01dc02d753701b79f831e35287546e1a14",
+  "formal_run_sha256": "9babbf53b979562a956036f0275457df1f8d1fd402ffa7c5b2e21dac2c4783b5",
+  "source_scores_sha256": "dd34a1eea532a23147bea0064143a08ac44b97d6f750329bc7460cd4c9e46974",
+  "sensitivity": "Change both domains to all non-targeting controls pooled within screen, recompute responses, refit on the same adaptation lists, and score on the same test set.",
+  "budget_for_diagnostics": 20,
+  "case_minimum_cells_per_domain": 20,
+  "case_minimum_same_direction_seeds": 8,
+  "case_selection": "Median signed ridge-minus-comparator MAE within each eligible direction, for direct transfer and the same-budget target mean separately. Use the lower median for even groups and labels break ties.",
+  "tables_sha256": {
+    "condition_diagnostics.csv": "0d7bc625927e1d6c7f820c877a9369b5ad11a3b36152382fea8d7e8531a2560b",
+    "stratified_errors.csv": "4ee12dff0b8a25d9bec3df347c01af2bd7d95bc016ea1119f160eade2ed0882a",
+    "cases.csv": "cae184198da376d4e368f091b052d3bcea12eca17228e912552fd8ef69e4306a",
+    "case_genes.csv": "1c9835dc95ae76dee0e096feac56d1aedae58ea2fe090ab2f83fef957546f80e",
+    "control_group_variation.csv": "7df2e821cee245dc4a3d3ed203ea1fc86c3e29f3c673be379acb338a414f1dcc",
+    "batch_sensitivity.csv": "51477f3f37dc96c30b46d3249152489dbb9f24e719d6c1a5d52c1607673232e7"
+  }
+}

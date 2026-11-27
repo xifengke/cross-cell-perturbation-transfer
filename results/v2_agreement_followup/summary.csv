@@ -1,0 +1,2 @@
+target_cell_line,conditions,condition_target_pairs,seeds,gate_open_pairs,equal_ridge_mean_delta_mae,weighted_ridge_mean_delta_mae,agreement_gated_ridge_mean_delta_mae,gated_minus_equal_ridge,paired_equal_ridge_ci_low,paired_equal_ridge_ci_high,gated_minus_weighted_ridge,paired_weighted_ridge_ci_low,paired_weighted_ridge_ci_high
+macro,70,280,10,101,0.056801855500647105,0.056804039819606314,0.05671413299988887,-8.772250075823894e-05,-0.00019713135635529715,3.0745674834496794e-05,-8.990681971745067e-05,-0.00024879640438742537,4.265146343156233e-05

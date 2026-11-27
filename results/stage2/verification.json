@@ -1,0 +1,27 @@
+{
+  "offline_reproduction_without_raw_data": {
+    "by_condition.csv": "dbf8c301e0164361240e967ec5697014ed635e363483f17f2c43c08d7a1a25ba",
+    "summary.csv": "f55ef40ba0f6e9184da518fb75a4be4ce8cb704953aa1bc109904ec003ffdc4a",
+    "run.json": "cf330eb7e994761b061d8fbeba675a32a9896e74d8365b7dba4258eddb7bc281"
+  },
+  "disjoint_source_reference_and_target_test": true,
+  "tested_conditions": 32,
+  "source_reference_conditions": 64,
+  "per_condition_mae_independently_verified": 96,
+  "batch_case_counts_match_stage1": true,
+  "average_absolute_delta": {
+    "observed_rpe1": 0.07768936905435123,
+    "direct_k562": 0.04152069606493488,
+    "reference_mean": 0.010534585439528172
+  },
+  "direct_lower_mae_conditions_than_source_mean": 5,
+  "direct_lower_mae_conditions_than_no_change": 8,
+  "independent_h5ad_aggregation": {
+    "condition": "RPS12",
+    "maximum_absolute_delta_difference": {
+      "K562": 4.218847493575595e-15,
+      "RPE1": 1.8596235662471372e-15
+    }
+  },
+  "stage1_generated_outputs_identical_after_refactor": 5
+}

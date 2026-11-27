@@ -1,0 +1,46 @@
+{
+  "zenodo_record": 13350497,
+  "split_sha256": "a21f6db84b63a57505abc84eeee9b96b41ad7320e260cd3be5a84e6612bdeb46",
+  "python": "3.9.2",
+  "numpy": "1.26.4",
+  "h5py": "3.13.0",
+  "genes": 7226,
+  "library_size_target": 10000,
+  "normalization_universe": "shared unique Ensembl IDs",
+  "transform": "per-cell total scaling, then log1p",
+  "response": "cell-count-weighted within-GEM-group deltas",
+  "panels": {
+    "K562": {
+      "archive": {
+        "file": "ReplogleWeissman2022_K562_essential.h5ad",
+        "bytes": 1546729675,
+        "catalog_md5": "d8cba17576d1a8afc0f7d71b79cad0f7",
+        "url": "https://zenodo.org/records/13350497/files/ReplogleWeissman2022_K562_essential.h5ad?download=1",
+        "verification": "Complete local file matched the archive MD5 and size"
+      },
+      "fixture_sha256": "f792aa180679b43217b04662f8f9bf264b33a869eff2cb0322de725cc06c9c8e",
+      "conditions": 96,
+      "case_cells": 14628,
+      "control_cells": 10691,
+      "used_gem_groups": 48,
+      "zero_library_case_cells": 0,
+      "zero_library_control_cells": 0
+    },
+    "RPE1": {
+      "archive": {
+        "file": "ReplogleWeissman2022_rpe1.h5ad",
+        "bytes": 1236886900,
+        "catalog_md5": "cc7f1ec50aeb3a3e1b4a6cfa713d80fa",
+        "url": "https://zenodo.org/records/13350497/files/ReplogleWeissman2022_rpe1.h5ad?download=1",
+        "verification": "Complete local file matched the archive MD5 and size"
+      },
+      "fixture_sha256": "051dfa6fcbd7bbbee5ac5145578189814cf0f125797b2ad10ab7001bac021af6",
+      "conditions": 32,
+      "case_cells": 2422,
+      "control_cells": 11485,
+      "used_gem_groups": 56,
+      "zero_library_case_cells": 0,
+      "zero_library_control_cells": 0
+    }
+  }
+}

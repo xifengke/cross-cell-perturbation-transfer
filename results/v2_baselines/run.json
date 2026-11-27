@@ -1,0 +1,26 @@
+{
+  "split_sha256": "39acd915aa72ef98f55724cf893c397b00ebb5ce1022da34e9c351f18fe56def",
+  "cache_sha256": "a4b8c5a57dc0e0170c27af165e4c49aecdf1433bc23de8c3eb3b7b8ccc930522",
+  "python": "3.9.2",
+  "numpy": "1.26.4",
+  "budgets": [
+    0,
+    5,
+    10,
+    20
+  ],
+  "test_conditions_per_target": 400,
+  "adaptation_seeds": 10,
+  "genes": 6642,
+  "ridge_strength": 0.1,
+  "top_k": 50,
+  "zero_shot_source_reference": "Equal mean across the three source lines and their source_fit conditions",
+  "few_shot_source_input": "Equal mean of corresponding perturbation responses in the three source lines",
+  "aggregation": "Equal weights over conditions, adaptation seeds, and the four fixed target lines. The single-source average first averages the three directions for each target. Undefined Pearson or recall values are omitted.",
+  "bootstrap": {
+    "repeats": 10000,
+    "seed": 314159,
+    "pairing": "Resample test conditions and adaptation seeds, shared across methods and across the four fixed target lines for the macro intervals"
+  },
+  "target_test_access": "All predictions in an outer fold are produced before its target test outcomes are opened"
+}

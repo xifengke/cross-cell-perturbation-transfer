@@ -1,0 +1,15 @@
+{
+  "pass": true,
+  "protocol_sha256": "35330386bf8a81b80989d68be5348caf6aa9ce34b2b86d175864c5c6794ab693",
+  "run_sha256": "14944c6bee542d36a8f0d68c14e50ea7e9a0674e85c5c0eaa05e686c550e2167",
+  "verification_script_sha256": "6084a2f9bbbaf70fbc1f9ee96a93df05c6c90e238510e896c3807473fdd231af",
+  "ablations_sha256": "c8d7a42fedf43b6d3d89fb24d6b12e7506a890bbab1b853deb7658e52013dfa3",
+  "matched_score_rows": 72000,
+  "strength_choices": 48,
+  "weights_verified": 720,
+  "summary_rows_verified": 255,
+  "interactions_verified": 60,
+  "step_1_equal_mae_absolute_difference": 1.3877787807814457e-17,
+  "source_only_access_reads": 678,
+  "byte_identical_rerun_files": 8
+}

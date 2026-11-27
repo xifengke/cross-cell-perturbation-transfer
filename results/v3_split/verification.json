@@ -1,0 +1,583 @@
+{
+  "pass": true,
+  "sha256": {
+    "splits/v3.json": "2289a136752a0780ef2ec71a9aac509deba78f28d4e4e30aa9e811b1bad03234",
+    "splits/multicell.json": "39acd915aa72ef98f55724cf893c397b00ebb5ce1022da34e9c351f18fe56def",
+    "splits/formal.json": "a6f5e464cb5e63f49df80fa4ff038c01dc02d753701b79f831e35287546e1a14",
+    "results/v2_data_audit/target_coverage.csv": "d85165bf7ee9bd6344a25fc82d1816e5c8cc239e97b4356701898b12c800b45c",
+    "data/multicell/manifest.json": "a4b8c5a57dc0e0170c27af165e4c49aecdf1433bc23de8c3eb3b7b8ccc930522",
+    "results/v2_source_agreement/run.json": "4cddefcdd7f1b8c2082d7fa906f8ffa97752794b0c9132f6d9565155cc0c8ca6",
+    "results/v2_baselines/run.json": "cca61de854f7be14405334e49ef229c8c3c0d6344f224ced85633b31b87317d2",
+    "splits/multicell_agreement_followup.json": "6b30728b90b83a169c05b4d3c975b87ec6e22c207a9b4fc74681384412ae2a00",
+    "results/v2_agreement_followup/run.json": "135b8db4f9ad66d13ac6bff358732098f30e69e68ac7456480279b41ed2d1931",
+    "split_v3.py": "5cf33f61b42b5bedcb814850ad4cdc3f6a142505dd55773bc78514d32a1bdc81",
+    "v3_data.py": "b86b470cb8cd4a8b2e244ebf4b62d435a0f9b56f3c62ec2c0540e04b7df2ca72",
+    "verify_v3.py": "987d78ef4e632a80689c18df39f8fde4cf02c937212969285b58cd4cfa163676"
+  },
+  "split": {
+    "byte_identical_regeneration": true,
+    "rank_seed": "v3-local-evaluation:20261125",
+    "ranked_candidates": 493,
+    "ranked_candidate_ids_sha256": "16cf3de3d7d45a2d28c39722a7e9116d528714fb9d689845a4c989b2c5827b1e",
+    "evaluation_ids_sha256": "6205c8dada521ddde16ab285b0bf7d3c40162014e797f130b748fc6e780b9cdf",
+    "scoring_pairs": 100,
+    "partition_sizes": {
+      "source_development": 620,
+      "source_validation": 200,
+      "v3_local_evaluation": 200,
+      "v2_formal_test_history": 400,
+      "v2_followup_history": 70
+    },
+    "outer_adaptation_union": 130,
+    "inner_adaptation_union": 172
+  },
+  "provenance": {
+    "v2_source_fit_and_mean_count": 820,
+    "v1_adaptation_in_source_fit": 189,
+    "v2_diagnostic_adaptation": 180,
+    "historical_adaptation_overlap": 42,
+    "v2_diagnostic_fit_prefixes_verified": 360,
+    "historical_result_sha256": {
+      "results/v2_source_agreement/fit_audit.csv": "69e567e4d46cf326df207b93a10b0fdea9e5ce43d7a25cbfaa3072418bb6c873",
+      "results/v2_baselines/by_condition.csv": "a9cf172f46b2f5fd076df898e64bb6a7618a454d9a0e96c54f1ae16a7ae70120",
+      "results/v2_agreement_followup/by_condition.csv": "2647aef47c54b376851de1fe0d66f3771dda9be7b1d55b9d970f0b46359f2efe"
+    }
+  },
+  "access": {
+    "authorized_reads": {
+      "source_development:all_requests": 12,
+      "source_validation:all_requests": 36,
+      "outer_adaptation:0": 4,
+      "controls:all_requests": 16,
+      "outer_adaptation:5": 52,
+      "outer_adaptation:10": 52,
+      "outer_adaptation:20": 52
+    },
+    "requests_denied_before_cache_lookup": {
+      "outer_target_development": 4,
+      "outer_target_validation": 4,
+      "validation_id_in_fit": 4,
+      "holdout_fit_source": 4,
+      "holdout_fit_outer_target": 4,
+      "holdout_prediction_step_1": 4,
+      "holdout_scoring_step_1": 4,
+      "holdout_adaptation": 4,
+      "v2_formal_test_history": 4,
+      "v2_followup_history": 4,
+      "zero_budget_with_rows": 4,
+      "wrong_outer_prefix": 120,
+      "over_budget": 120
+    },
+    "cache_npz_sha256": {
+      "hepg2_adaptation.npz": "d15ff111c530c250bc0697e6d65b2eb5099849740350a21dab73c8183f956ac9",
+      "hepg2_controls.npz": "a52d86d5887c76483ea78c3b5f1a093eeedee926e7e00df640dabfc9bb699687",
+      "hepg2_source_fit.npz": "92dfaf7987a3e53ad8f0da7bf8d3f54f7dd6057047611351d44a24dbbe441ae2",
+      "hepg2_source_validation.npz": "18cfb3e6200126dfe62829af8b77570af514f5c8404ea9988300fa8404fa4cb6",
+      "jurkat_adaptation.npz": "019b812fe15ed8ee0b104b8536705b01d14c65c7794cc68d8d7ea53a0f880913",
+      "jurkat_controls.npz": "56c82f4527627c5c554a2f7b2a36bd238e97ced2e49507b816826269df0f1984",
+      "jurkat_source_fit.npz": "8cefa72f37e256ae0fcd3d31ac62f8d12a616f2751d24e00af8766220d603bc5",
+      "jurkat_source_validation.npz": "4b1c0ce4354dfd89bb35444539bbe432e01769aa72be345e5111a0822f8683bc",
+      "k562_adaptation.npz": "94ee8b08446731d8b1659813e271d50c403649f93d2a2b63ba83bd1e7bdac90b",
+      "k562_controls.npz": "00c1a30a1601c5c12f7d1581969d20799b7da5dbf6d3a2a305d4f094bed8723f",
+      "k562_source_fit.npz": "daf4a7539dec22f15a90d8909ca98f18e7c679ba053c4216ecbfa56d60d1e632",
+      "k562_source_validation.npz": "c98bbc1250c3a8f55840187535373a86820b57b48a47056ef07de51dfb901c86",
+      "rpe1_adaptation.npz": "e8f742fe58a42f4637bc015ca9ebe4577f501d94070521b0a908e9f775c47692",
+      "rpe1_controls.npz": "0957e1d2056d7ab3c7486a1e1ea744a40dc9e91a3a19c2445448869ec8013b21",
+      "rpe1_source_fit.npz": "5102ebf4f4e41904050f5da05c68f2b49adad1006071b734b325312557162644",
+      "rpe1_source_validation.npz": "1bffce93eacea9d4233b894006ffe50ca04e0ba052c56af6eeb94f66f6117e7d"
+    },
+    "response_request_trace_sha256": "9f71c15610457d1e0e64610a7793945ed97bbc2249a28b83fee287ee504f18f1",
+    "response_reads_of_v3_evaluation_or_v2_scored_conditions": 0,
+    "boundary": "Verified API reads and materialized response rows. File hashing and compressed stream traversal may touch the backing NPZ bytes outside the selected rows."
+  },
+  "development_baseline": {
+    "scope": "Source-validation smoke test on two-source pseudo-target tasks",
+    "metrics_in_order": [
+      "delta_mae",
+      "pair_delta_mae"
+    ],
+    "validation_conditions": 200,
+    "validation_pairs": 100,
+    "validation_pairing": "Consecutive IDs in locked source-validation order, for this check only",
+    "calibration_budget": 20,
+    "seeds": 10,
+    "ridge_fits": 120,
+    "ridge_strength": 0.1,
+    "macro_scores": {
+      "no_change": [
+        0.05468381888804725,
+        0.07558685251455587
+      ],
+      "equal_direct": [
+        0.06195740166615305,
+        0.08602404511964183
+      ],
+      "target_mean": [
+        0.05458302281888434,
+        0.07558685251455588
+      ],
+      "equal_ridge": [
+        0.05342369797403201,
+        0.0740805065018277
+      ]
+    },
+    "tasks": [
+      {
+        "outer_target": "K562",
+        "pseudo_target": "RPE1",
+        "sources": [
+          "HepG2",
+          "Jurkat"
+        ],
+        "slopes_in_seed_order": [
+          0.49120168124812785,
+          0.5882713238848984,
+          0.5247102899090784,
+          0.4557321719618322,
+          0.5888229456351239,
+          0.5691653774833298,
+          0.43903471266522115,
+          0.5608758247188861,
+          0.4959321401966187,
+          0.33464904504331405
+        ],
+        "scores": {
+          "no_change": [
+            0.06509129162132157,
+            0.08482429781290626
+          ],
+          "equal_direct": [
+            0.06719061391556773,
+            0.09202507330320832
+          ],
+          "target_mean": [
+            0.062259208584241124,
+            0.08482429781290625
+          ],
+          "equal_ridge": [
+            0.060669675341714004,
+            0.08312980942262387
+          ]
+        }
+      },
+      {
+        "outer_target": "K562",
+        "pseudo_target": "HepG2",
+        "sources": [
+          "RPE1",
+          "Jurkat"
+        ],
+        "slopes_in_seed_order": [
+          0.4680635013004759,
+          0.5298189033586723,
+          0.4204754810637162,
+          0.49225170785793515,
+          0.40522787184939973,
+          0.4640250529939074,
+          0.4068840787658751,
+          0.46719447910247175,
+          0.4984926517305872,
+          0.34685864734088423
+        ],
+        "scores": {
+          "no_change": [
+            0.05974914045150175,
+            0.08310874527830932
+          ],
+          "equal_direct": [
+            0.06531702940451828,
+            0.092259101717935
+          ],
+          "target_mean": [
+            0.06025374636871521,
+            0.08310874527830933
+          ],
+          "equal_ridge": [
+            0.05862518388915054,
+            0.08132724135928346
+          ]
+        }
+      },
+      {
+        "outer_target": "K562",
+        "pseudo_target": "Jurkat",
+        "sources": [
+          "RPE1",
+          "HepG2"
+        ],
+        "slopes_in_seed_order": [
+          0.2892454297276886,
+          0.2895057180378976,
+          0.2661558730105534,
+          0.30504632624588146,
+          0.2921028056524697,
+          0.31764009633244716,
+          0.23843461478891684,
+          0.3233913132737365,
+          0.3258464975758029,
+          0.2842352770490217
+        ],
+        "scores": {
+          "no_change": [
+            0.053431828854722765,
+            0.07638116289120109
+          ],
+          "equal_direct": [
+            0.06611869045551304,
+            0.09220847295755893
+          ],
+          "target_mean": [
+            0.05421736941838343,
+            0.0763811628912011
+          ],
+          "equal_ridge": [
+            0.0534940585420131,
+            0.07515591359953161
+          ]
+        }
+      },
+      {
+        "outer_target": "RPE1",
+        "pseudo_target": "K562",
+        "sources": [
+          "HepG2",
+          "Jurkat"
+        ],
+        "slopes_in_seed_order": [
+          0.347474242645705,
+          0.3763397004385917,
+          0.31234060922727613,
+          0.4517773498243554,
+          0.3943833741366792,
+          0.43549916791092413,
+          0.4087121453216508,
+          0.36447502732344805,
+          0.3992640340696044,
+          0.33214892061006124
+        ],
+        "scores": {
+          "no_change": [
+            0.04046301462464291,
+            0.05803320407580682
+          ],
+          "equal_direct": [
+            0.052072045137236296,
+            0.07346040701029914
+          ],
+          "target_mean": [
+            0.0416017669041976,
+            0.058033204075806824
+          ],
+          "equal_ridge": [
+            0.04080900082295444,
+            0.05689767669297703
+          ]
+        }
+      },
+      {
+        "outer_target": "RPE1",
+        "pseudo_target": "HepG2",
+        "sources": [
+          "K562",
+          "Jurkat"
+        ],
+        "slopes_in_seed_order": [
+          0.4819384474472934,
+          0.5085281306676479,
+          0.44620489422084875,
+          0.5559789468276851,
+          0.5243719314691215,
+          0.5352964835854921,
+          0.39792684748880913,
+          0.4728768302942847,
+          0.4730442503789696,
+          0.3594425278876847
+        ],
+        "scores": {
+          "no_change": [
+            0.05974914045150175,
+            0.08310874527830932
+          ],
+          "equal_direct": [
+            0.06390838608541151,
+            0.08967953901867427
+          ],
+          "target_mean": [
+            0.06025374636871521,
+            0.08310874527830933
+          ],
+          "equal_ridge": [
+            0.05939884061823697,
+            0.08191766035572458
+          ]
+        }
+      },
+      {
+        "outer_target": "RPE1",
+        "pseudo_target": "Jurkat",
+        "sources": [
+          "K562",
+          "HepG2"
+        ],
+        "slopes_in_seed_order": [
+          0.4127056570237413,
+          0.3656895452739928,
+          0.35293257677534173,
+          0.42574797637506634,
+          0.3848234940158118,
+          0.40700176507528263,
+          0.37614188339672305,
+          0.36222424384349866,
+          0.44123271323250945,
+          0.40166012793703676
+        ],
+        "scores": {
+          "no_change": [
+            0.053431828854722765,
+            0.07638116289120109
+          ],
+          "equal_direct": [
+            0.05969450333586425,
+            0.08553200306582188
+          ],
+          "target_mean": [
+            0.05421736941838343,
+            0.0763811628912011
+          ],
+          "equal_ridge": [
+            0.05326833286403658,
+            0.0750849083467511
+          ]
+        }
+      },
+      {
+        "outer_target": "HepG2",
+        "pseudo_target": "K562",
+        "sources": [
+          "RPE1",
+          "Jurkat"
+        ],
+        "slopes_in_seed_order": [
+          0.3177412664010619,
+          0.34829352027974575,
+          0.25739264447898014,
+          0.37447942135020146,
+          0.3203775438075346,
+          0.3794943379243141,
+          0.32630694783827585,
+          0.34420492480332376,
+          0.3842759708475127,
+          0.27646135188109583
+        ],
+        "scores": {
+          "no_change": [
+            0.04046301462464291,
+            0.05803320407580682
+          ],
+          "equal_direct": [
+            0.05499896663363246,
+            0.07545470870232412
+          ],
+          "target_mean": [
+            0.0416017669041976,
+            0.058033204075806824
+          ],
+          "equal_ridge": [
+            0.04087684104994231,
+            0.05692726349463254
+          ]
+        }
+      },
+      {
+        "outer_target": "HepG2",
+        "pseudo_target": "RPE1",
+        "sources": [
+          "K562",
+          "Jurkat"
+        ],
+        "slopes_in_seed_order": [
+          0.44870375415793295,
+          0.5331393822490451,
+          0.4729673690891473,
+          0.40727502592895065,
+          0.6363960420187131,
+          0.575911217411038,
+          0.32682750361261564,
+          0.5463854522051204,
+          0.4539974899559378,
+          0.2768233979389875
+        ],
+        "scores": {
+          "no_change": [
+            0.06509129162132157,
+            0.08482429781290626
+          ],
+          "equal_direct": [
+            0.06757937606338171,
+            0.09076686193428653
+          ],
+          "target_mean": [
+            0.062259208584241124,
+            0.08482429781290625
+          ],
+          "equal_ridge": [
+            0.0613034645060044,
+            0.08352644613508195
+          ]
+        }
+      },
+      {
+        "outer_target": "HepG2",
+        "pseudo_target": "Jurkat",
+        "sources": [
+          "K562",
+          "RPE1"
+        ],
+        "slopes_in_seed_order": [
+          0.3508668937635095,
+          0.3835443734983718,
+          0.35918412378588954,
+          0.39558592157483574,
+          0.3646011772372008,
+          0.38173395366870083,
+          0.35165154811952504,
+          0.3770604061286335,
+          0.48176600747765064,
+          0.3866698243093748
+        ],
+        "scores": {
+          "no_change": [
+            0.053431828854722765,
+            0.07638116289120109
+          ],
+          "equal_direct": [
+            0.05974683962247269,
+            0.08461453360575842
+          ],
+          "target_mean": [
+            0.05421736941838343,
+            0.0763811628912011
+          ],
+          "equal_ridge": [
+            0.052935634476926376,
+            0.07448623899604336
+          ]
+        }
+      },
+      {
+        "outer_target": "Jurkat",
+        "pseudo_target": "K562",
+        "sources": [
+          "RPE1",
+          "HepG2"
+        ],
+        "slopes_in_seed_order": [
+          0.2673056409698094,
+          0.29915365713645525,
+          0.23227185143809143,
+          0.3524079429251648,
+          0.29919930511641557,
+          0.37509312129017486,
+          0.2682983880530945,
+          0.3344681937726607,
+          0.2998465390701119,
+          0.2927647265411247
+        ],
+        "scores": {
+          "no_change": [
+            0.04046301462464291,
+            0.05803320407580682
+          ],
+          "equal_direct": [
+            0.05838439922800019,
+            0.07866129355960977
+          ],
+          "target_mean": [
+            0.0416017669041976,
+            0.058033204075806824
+          ],
+          "equal_ridge": [
+            0.04105947228592755,
+            0.05698955395536034
+          ]
+        }
+      },
+      {
+        "outer_target": "Jurkat",
+        "pseudo_target": "RPE1",
+        "sources": [
+          "K562",
+          "HepG2"
+        ],
+        "slopes_in_seed_order": [
+          0.541933847880368,
+          0.6044603698246018,
+          0.5487439284455452,
+          0.49418121776185514,
+          0.6093967668620006,
+          0.6408507269951632,
+          0.4518806773803231,
+          0.5904407744725075,
+          0.5143592223214738,
+          0.41683353352431685
+        ],
+        "scores": {
+          "no_change": [
+            0.06509129162132157,
+            0.08482429781290626
+          ],
+          "equal_direct": [
+            0.0664611474727503,
+            0.08997090424946015
+          ],
+          "target_mean": [
+            0.062259208584241124,
+            0.08482429781290625
+          ],
+          "equal_ridge": [
+            0.06063833602647084,
+            0.08301629680930113
+          ]
+        }
+      },
+      {
+        "outer_target": "Jurkat",
+        "pseudo_target": "HepG2",
+        "sources": [
+          "K562",
+          "RPE1"
+        ],
+        "slopes_in_seed_order": [
+          0.4868316070974023,
+          0.596693398231107,
+          0.5104927946153163,
+          0.5941339268922597,
+          0.4688810357561051,
+          0.5488325501788102,
+          0.48100060812152384,
+          0.527309882780112,
+          0.5782893781820071,
+          0.5033023039889597
+        ],
+        "scores": {
+          "no_change": [
+            0.05974914045150175,
+            0.08310874527830932
+          ],
+          "equal_direct": [
+            0.06201682263948816,
+            0.08765564231076547
+          ],
+          "target_mean": [
+            0.06025374636871521,
+            0.08310874527830933
+          ],
+          "equal_ridge": [
+            0.05800553526500688,
+            0.08050706885462147
+          ]
+        }
+      }
+    ]
+  }
+}

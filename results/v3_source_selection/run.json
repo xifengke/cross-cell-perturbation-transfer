@@ -1,0 +1,266 @@
+{
+  "protocol_sha256": "35330386bf8a81b80989d68be5348caf6aa9ce34b2b86d175864c5c6794ab693",
+  "split_sha256": "2289a136752a0780ef2ec71a9aac509deba78f28d4e4e30aa9e811b1bad03234",
+  "script_sha256": "f72509afea581ccce6043e2c8855f5b26faa83b1be4832662a12cfa34f7f424b",
+  "access_counts": [
+    {
+      "outer_target": "HepG2",
+      "scope": "controls",
+      "line": "Jurkat",
+      "reads": 1
+    },
+    {
+      "outer_target": "HepG2",
+      "scope": "controls",
+      "line": "K562",
+      "reads": 1
+    },
+    {
+      "outer_target": "HepG2",
+      "scope": "controls",
+      "line": "RPE1",
+      "reads": 1
+    },
+    {
+      "outer_target": "HepG2",
+      "scope": "source_development",
+      "line": "Jurkat",
+      "reads": 1
+    },
+    {
+      "outer_target": "HepG2",
+      "scope": "source_development",
+      "line": "K562",
+      "reads": 1
+    },
+    {
+      "outer_target": "HepG2",
+      "scope": "source_development",
+      "line": "RPE1",
+      "reads": 1
+    },
+    {
+      "outer_target": "HepG2",
+      "scope": "source_validation",
+      "line": "Jurkat",
+      "reads": 62
+    },
+    {
+      "outer_target": "HepG2",
+      "scope": "source_validation",
+      "line": "K562",
+      "reads": 62
+    },
+    {
+      "outer_target": "HepG2",
+      "scope": "source_validation",
+      "line": "RPE1",
+      "reads": 62
+    },
+    {
+      "outer_target": "Jurkat",
+      "scope": "controls",
+      "line": "HepG2",
+      "reads": 1
+    },
+    {
+      "outer_target": "Jurkat",
+      "scope": "controls",
+      "line": "K562",
+      "reads": 1
+    },
+    {
+      "outer_target": "Jurkat",
+      "scope": "controls",
+      "line": "RPE1",
+      "reads": 1
+    },
+    {
+      "outer_target": "Jurkat",
+      "scope": "source_development",
+      "line": "HepG2",
+      "reads": 1
+    },
+    {
+      "outer_target": "Jurkat",
+      "scope": "source_development",
+      "line": "K562",
+      "reads": 1
+    },
+    {
+      "outer_target": "Jurkat",
+      "scope": "source_development",
+      "line": "RPE1",
+      "reads": 1
+    },
+    {
+      "outer_target": "Jurkat",
+      "scope": "source_validation",
+      "line": "HepG2",
+      "reads": 32
+    },
+    {
+      "outer_target": "Jurkat",
+      "scope": "source_validation",
+      "line": "K562",
+      "reads": 32
+    },
+    {
+      "outer_target": "Jurkat",
+      "scope": "source_validation",
+      "line": "RPE1",
+      "reads": 32
+    },
+    {
+      "outer_target": "K562",
+      "scope": "controls",
+      "line": "HepG2",
+      "reads": 1
+    },
+    {
+      "outer_target": "K562",
+      "scope": "controls",
+      "line": "Jurkat",
+      "reads": 1
+    },
+    {
+      "outer_target": "K562",
+      "scope": "controls",
+      "line": "RPE1",
+      "reads": 1
+    },
+    {
+      "outer_target": "K562",
+      "scope": "source_development",
+      "line": "HepG2",
+      "reads": 1
+    },
+    {
+      "outer_target": "K562",
+      "scope": "source_development",
+      "line": "Jurkat",
+      "reads": 1
+    },
+    {
+      "outer_target": "K562",
+      "scope": "source_development",
+      "line": "RPE1",
+      "reads": 1
+    },
+    {
+      "outer_target": "K562",
+      "scope": "source_validation",
+      "line": "HepG2",
+      "reads": 62
+    },
+    {
+      "outer_target": "K562",
+      "scope": "source_validation",
+      "line": "Jurkat",
+      "reads": 62
+    },
+    {
+      "outer_target": "K562",
+      "scope": "source_validation",
+      "line": "RPE1",
+      "reads": 62
+    },
+    {
+      "outer_target": "RPE1",
+      "scope": "controls",
+      "line": "HepG2",
+      "reads": 1
+    },
+    {
+      "outer_target": "RPE1",
+      "scope": "controls",
+      "line": "Jurkat",
+      "reads": 1
+    },
+    {
+      "outer_target": "RPE1",
+      "scope": "controls",
+      "line": "K562",
+      "reads": 1
+    },
+    {
+      "outer_target": "RPE1",
+      "scope": "source_development",
+      "line": "HepG2",
+      "reads": 1
+    },
+    {
+      "outer_target": "RPE1",
+      "scope": "source_development",
+      "line": "Jurkat",
+      "reads": 1
+    },
+    {
+      "outer_target": "RPE1",
+      "scope": "source_development",
+      "line": "K562",
+      "reads": 1
+    },
+    {
+      "outer_target": "RPE1",
+      "scope": "source_validation",
+      "line": "HepG2",
+      "reads": 62
+    },
+    {
+      "outer_target": "RPE1",
+      "scope": "source_validation",
+      "line": "Jurkat",
+      "reads": 62
+    },
+    {
+      "outer_target": "RPE1",
+      "scope": "source_validation",
+      "line": "K562",
+      "reads": 62
+    }
+  ],
+  "task_count": 12,
+  "seeds": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+  ],
+  "scored_conditions_per_task": 200,
+  "methods": [
+    "equal",
+    "source_a",
+    "source_b",
+    "closest_control",
+    "control_pearson",
+    "adaptation_loo",
+    "combined",
+    "oracle_fixed_single",
+    "agreement_shrinkage"
+  ],
+  "adaptive_rule_ran": true,
+  "closest_control_matches_retrospective_single_at_20": 10,
+  "source_tissue_labels": {
+    "K562": "hematopoietic (myeloid)",
+    "RPE1": "retinal pigment epithelium",
+    "HepG2": "liver",
+    "Jurkat": "hematopoietic (T cell)"
+  },
+  "tissue_label_scope": "Descriptive cell-line origins only, never used to select or weight a source.",
+  "output_sha256": {
+    "by_condition.csv": "62103125400999dc6832ed6c15850cc34fe4ea7ef189273c82cc773a78c7bd60",
+    "interactions.csv": "1e43f588260f48f2857a4d153ba959953ed2ff6819464ca98afc78ce183abecd",
+    "source_comparisons.csv": "b8058958238dc8863ef78ec49b2fb0e3aea81b6f5c92eafbe703a67815c7b726",
+    "strata.csv": "f18284ae3050c581e751e323648bc3e2a75989655c4a29299262914a93ca0ae6",
+    "summary.csv": "5b024ee9c2b200dfd9646ff0faebd2586cb572e378218fb448dd147c189a9d6d",
+    "tuning.csv": "3109e14a8d87461f81ae220968978c255fc1afb2a8103433e8b719c14eb4a76c",
+    "weights.csv": "b34d4f142aac4a80d289ab336df0b8adcc63b596ba74b4e7e63e0085c6e2142e"
+  }
+}

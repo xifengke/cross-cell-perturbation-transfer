@@ -1,0 +1,187 @@
+{
+  "zenodo_record": 13350497,
+  "split_sha256": "39acd915aa72ef98f55724cf893c397b00ebb5ce1022da34e9c351f18fe56def",
+  "python": "3.9.2",
+  "numpy": "1.26.4",
+  "h5py": "3.13.0",
+  "genes": 6642,
+  "gene_order_sha256": "0ad174c8531ea5e29a5b2802da7a0de5d1722389bba2b37c7c72fd812f6ac7e8",
+  "library_size_target": 10000,
+  "normalization_universe": "locked V2 expression genes",
+  "transform": "per-cell total scaling, then log1p",
+  "response": "within-GEM-group perturbation minus control, weighted by perturbed cell count",
+  "inputs": {
+    "K562": {
+      "file": "ReplogleWeissman2022_K562_essential.h5ad",
+      "bytes": 1546729675,
+      "catalog_md5": "d8cba17576d1a8afc0f7d71b79cad0f7",
+      "url": "https://zenodo.org/records/13350497/files/ReplogleWeissman2022_K562_essential.h5ad?download=1",
+      "verification": "Complete local file matched the archive MD5 and size",
+      "case_cells": 224051,
+      "zero_library_case_cells": 0,
+      "zero_library_control_cells": 0,
+      "batch_counts_file": "k562_batch_counts.csv",
+      "batch_counts_sha256": "be17eefccb042852e90978116f66ec48be4bde79d169da0cb4e2215d4978dd1e"
+    },
+    "RPE1": {
+      "file": "ReplogleWeissman2022_rpe1.h5ad",
+      "bytes": 1236886900,
+      "catalog_md5": "cc7f1ec50aeb3a3e1b4a6cfa713d80fa",
+      "url": "https://zenodo.org/records/13350497/files/ReplogleWeissman2022_rpe1.h5ad?download=1",
+      "verification": "Complete local file matched the archive MD5 and size",
+      "case_cells": 147039,
+      "zero_library_case_cells": 0,
+      "zero_library_control_cells": 0,
+      "batch_counts_file": "rpe1_batch_counts.csv",
+      "batch_counts_sha256": "48346185fa92fbbf2e9a7e6113a68b1afe3e685adf198cd2092f41cf9ec19b0f"
+    },
+    "HepG2": {
+      "file": "NadigOConner2024_hepg2.h5ad",
+      "bytes": 850590740,
+      "catalog_md5": "af2be47f7477cf32fa6e4bec1c6a4868",
+      "url": "https://zenodo.org/records/13350497/files/NadigOConner2024_hepg2.h5ad?download=1",
+      "verification": "Complete local file matched the archive MD5 and size",
+      "case_cells": 90486,
+      "zero_library_case_cells": 0,
+      "zero_library_control_cells": 0,
+      "batch_counts_file": "hepg2_batch_counts.csv",
+      "batch_counts_sha256": "57bb649740a624e5de5d351e49c0022019c833f01ca54d7df67363f1256f0cba"
+    },
+    "Jurkat": {
+      "file": "NadigOConner2024_jurkat.h5ad",
+      "bytes": 1293665804,
+      "catalog_md5": "d8b05d00bfbd686d37ffdd4293bc6c8c",
+      "url": "https://zenodo.org/records/13350497/files/NadigOConner2024_jurkat.h5ad?download=1",
+      "verification": "Complete local file matched the archive MD5 and size",
+      "case_cells": 158505,
+      "zero_library_case_cells": 0,
+      "zero_library_control_cells": 0,
+      "batch_counts_file": "jurkat_batch_counts.csv",
+      "batch_counts_sha256": "200ef78a8afc17bf32c8e41857eb334b363060917772ded324360cdcb2eb4f7c"
+    }
+  },
+  "panels": {
+    "K562_source_fit": {
+      "file": "k562_source_fit.npz",
+      "fixture_sha256": "daf4a7539dec22f15a90d8909ca98f18e7c679ba053c4216ecbfa56d60d1e632",
+      "conditions": 820,
+      "case_cells": 121520
+    },
+    "K562_source_validation": {
+      "file": "k562_source_validation.npz",
+      "fixture_sha256": "c98bbc1250c3a8f55840187535373a86820b57b48a47056ef07de51dfb901c86",
+      "conditions": 200,
+      "case_cells": 28322
+    },
+    "K562_adaptation": {
+      "file": "k562_adaptation.npz",
+      "fixture_sha256": "94ee8b08446731d8b1659813e271d50c403649f93d2a2b63ba83bd1e7bdac90b",
+      "conditions": 130,
+      "case_cells": 19577
+    },
+    "K562_target_test": {
+      "file": "k562_target_test.npz",
+      "fixture_sha256": "0704c63af147d0e57b31e463984f8c2c1716406ca2eb0a38106e22ad878e99a2",
+      "conditions": 400,
+      "case_cells": 54632
+    },
+    "RPE1_source_fit": {
+      "file": "rpe1_source_fit.npz",
+      "fixture_sha256": "5102ebf4f4e41904050f5da05c68f2b49adad1006071b734b325312557162644",
+      "conditions": 820,
+      "case_cells": 75496
+    },
+    "RPE1_source_validation": {
+      "file": "rpe1_source_validation.npz",
+      "fixture_sha256": "1bffce93eacea9d4233b894006ffe50ca04e0ba052c56af6eeb94f66f6117e7d",
+      "conditions": 200,
+      "case_cells": 19619
+    },
+    "RPE1_adaptation": {
+      "file": "rpe1_adaptation.npz",
+      "fixture_sha256": "e8f742fe58a42f4637bc015ca9ebe4577f501d94070521b0a908e9f775c47692",
+      "conditions": 130,
+      "case_cells": 12002
+    },
+    "RPE1_target_test": {
+      "file": "rpe1_target_test.npz",
+      "fixture_sha256": "2911b5e398ca92f28cea5963bea0916ecedd519a680b637cfd33ec14c6ad3540",
+      "conditions": 400,
+      "case_cells": 39922
+    },
+    "HepG2_source_fit": {
+      "file": "hepg2_source_fit.npz",
+      "fixture_sha256": "92dfaf7987a3e53ad8f0da7bf8d3f54f7dd6057047611351d44a24dbbe441ae2",
+      "conditions": 820,
+      "case_cells": 46569
+    },
+    "HepG2_source_validation": {
+      "file": "hepg2_source_validation.npz",
+      "fixture_sha256": "18cfb3e6200126dfe62829af8b77570af514f5c8404ea9988300fa8404fa4cb6",
+      "conditions": 200,
+      "case_cells": 12566
+    },
+    "HepG2_adaptation": {
+      "file": "hepg2_adaptation.npz",
+      "fixture_sha256": "d15ff111c530c250bc0697e6d65b2eb5099849740350a21dab73c8183f956ac9",
+      "conditions": 130,
+      "case_cells": 7488
+    },
+    "HepG2_target_test": {
+      "file": "hepg2_target_test.npz",
+      "fixture_sha256": "4bd8282a86cd0c0d6b7ce2f1f94cb4d5b03b57a40b0cd69d86a2f1a31e6f9f2c",
+      "conditions": 400,
+      "case_cells": 23863
+    },
+    "Jurkat_source_fit": {
+      "file": "jurkat_source_fit.npz",
+      "fixture_sha256": "8cefa72f37e256ae0fcd3d31ac62f8d12a616f2751d24e00af8766220d603bc5",
+      "conditions": 820,
+      "case_cells": 80396
+    },
+    "Jurkat_source_validation": {
+      "file": "jurkat_source_validation.npz",
+      "fixture_sha256": "4b1c0ce4354dfd89bb35444539bbe432e01769aa72be345e5111a0822f8683bc",
+      "conditions": 200,
+      "case_cells": 21533
+    },
+    "Jurkat_adaptation": {
+      "file": "jurkat_adaptation.npz",
+      "fixture_sha256": "019b812fe15ed8ee0b104b8536705b01d14c65c7794cc68d8d7ea53a0f880913",
+      "conditions": 130,
+      "case_cells": 13556
+    },
+    "Jurkat_target_test": {
+      "file": "jurkat_target_test.npz",
+      "fixture_sha256": "792124ab2411820bc39ed967738cce76743fc008908a7af93d2669ebf21b7970",
+      "conditions": 400,
+      "case_cells": 43020
+    }
+  },
+  "controls": {
+    "K562": {
+      "file": "k562_controls.npz",
+      "fixture_sha256": "00c1a30a1601c5c12f7d1581969d20799b7da5dbf6d3a2a305d4f094bed8723f",
+      "control_cells": 10691,
+      "gem_groups": 48
+    },
+    "RPE1": {
+      "file": "rpe1_controls.npz",
+      "fixture_sha256": "0957e1d2056d7ab3c7486a1e1ea744a40dc9e91a3a19c2445448869ec8013b21",
+      "control_cells": 11485,
+      "gem_groups": 56
+    },
+    "HepG2": {
+      "file": "hepg2_controls.npz",
+      "fixture_sha256": "a52d86d5887c76483ea78c3b5f1a093eeedee926e7e00df640dabfc9bb699687",
+      "control_cells": 4976,
+      "gem_groups": 56
+    },
+    "Jurkat": {
+      "file": "jurkat_controls.npz",
+      "fixture_sha256": "56c82f4527627c5c554a2f7b2a36bd238e97ced2e49507b816826269df0f1984",
+      "control_cells": 12013,
+      "gem_groups": 55
+    }
+  }
+}

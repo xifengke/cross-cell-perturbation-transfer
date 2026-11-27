@@ -1,0 +1,14 @@
+{
+  "pass": true,
+  "run_sha256": "5dbf8d8ff37d4dc6ec425de28a038026f85d80a818b519cd184856a4c86efb5b",
+  "verification_script_sha256": "1653a6baecec49c019b91088325588982636ee6bfbe775eadbd3026cde4b5e05",
+  "score_rows": 186000,
+  "summary_rows": 300,
+  "primary_intervals": 12,
+  "summary_max_absolute_error": 5.551115123125783e-17,
+  "step_1_ridge_max_absolute_error": 1.3877787807814457e-17,
+  "adaptation_fits": 360,
+  "cross_fit_choices": 24,
+  "source_only_reads": 408,
+  "byte_identical_rerun_files": 7
+}

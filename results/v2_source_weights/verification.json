@@ -1,0 +1,21 @@
+{
+  "fits_checked": 120,
+  "max_normalized_optimality_violation": 3.2284686143398785e-15,
+  "fits_with_lower_adaptation_objective": 120,
+  "mean_relative_adaptation_objective_reduction": 0.013434400076437395,
+  "min_weight": 0.05094012785271139,
+  "max_weight": 0.7254030958213102,
+  "mean_absolute_weight_difference_from_one_third": 0.11157910633861312,
+  "test_score_rows_checked": 48000,
+  "max_mae_error": 5.551115123125783e-17,
+  "max_masked_mae_error": 1.1102230246251565e-16,
+  "paired_summary_rows_checked": 15,
+  "comparator_score_groups_checked": 240,
+  "byte_identical_repeat_sha256": {
+    "by_condition.csv": "135f91d587bf99c62867507df473d7b90cd84a6014f925737193e50d35fe51b7",
+    "by_fold.csv": "e5b08032c4aed38ec5fef47764c315a716b90cab4da1fd71f0d72230c970e7d9",
+    "summary.csv": "14cfd04534b0f598511d60acf680a639e9c998234ee7ee310e6aeee1c2498307",
+    "fit_audit.csv": "b37be153f6aed18b973662a777b4a8ef4e8029ea13fbf35597e453380b520a84",
+    "run.json": "9c5625af5aef7de4a2356ac9e1c4a0a8fcce4c4c8a84cf81fbf5b6fc6ee7d8b9"
+  }
+}

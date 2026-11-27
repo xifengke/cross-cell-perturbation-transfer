@@ -1,0 +1,24 @@
+{
+  "split_sha256": "39acd915aa72ef98f55724cf893c397b00ebb5ce1022da34e9c351f18fe56def",
+  "cache_sha256": "a4b8c5a57dc0e0170c27af165e4c49aecdf1433bc23de8c3eb3b7b8ccc930522",
+  "comparator_scores_sha256": "a9cf172f46b2f5fd076df898e64bb6a7618a454d9a0e96c54f1ae16a7ae70120",
+  "python": "3.9.2",
+  "numpy": "1.26.4",
+  "budgets": [
+    5,
+    10,
+    20
+  ],
+  "adaptation_seeds": 10,
+  "test_conditions_per_target": 400,
+  "ridge_strength": 0.1,
+  "objective": "On the adaptation prefix, center each source and target by its per-gene mean. Fit one nonnegative coefficient per source. Minimize squared error plus scale penalty times (sum coefficients - 1)^2 and contrast penalty times squared deviations from their mean.",
+  "scale_penalty": "Ridge strength times squared norm of the equally pooled centered adaptation input. Use mean source power when the pooled centered input is zero.",
+  "contrast_penalty": "Ridge strength times mean squared norm of the centered source adaptation inputs",
+  "aggregation": "Equal weight per test condition, adaptation seed, and fixed target cell line",
+  "bootstrap": {
+    "seed": 314159,
+    "repeats": 10000,
+    "pairing": "Resample shared condition IDs and seeds; keep the four target lines fixed"
+  }
+}

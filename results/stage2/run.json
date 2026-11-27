@@ -1,0 +1,21 @@
+{
+  "scope": "CPU baseline subset, K562 to RPE1",
+  "split_sha256": "a21f6db84b63a57505abc84eeee9b96b41ad7320e260cd3be5a84e6612bdeb46",
+  "fixture_manifest_sha256": "6f1ecc29351a4b7d5ec1e033946dbc457a674a7e91f5e25a875114fcdea57186",
+  "feature_count": 7226,
+  "feature_order_sha256": "94bc1917715eb31b8361345c42caa49778726278ddbe791766b4190a5a4fe058",
+  "test_conditions": 32,
+  "source_reference_conditions": 64,
+  "target_perturbation_conditions_used_for_fit": 0,
+  "baseline_definitions": {
+    "no_change": "zero response",
+    "source_mean": "mean of the source reference conditions, equal weight per condition",
+    "direct_transfer": "the matching source condition response"
+  },
+  "paired_difference": "model MAE minus direct transfer MAE",
+  "intervals": {
+    "type": "95% percentile bootstrap, paired resampling by test condition",
+    "seed": 314159,
+    "repeats": 10000
+  }
+}

@@ -1,0 +1,200 @@
+{
+  "zenodo_record": 13350497,
+  "python": "3.9.2",
+  "h5py": "3.13.0",
+  "numpy": "1.26.4",
+  "shared_perturbations": 2055,
+  "shared_perturbations_with_unique_matching_target_id": 2055,
+  "shared_perturbations_without_unique_matching_target_id": [],
+  "shared_perturbations_with_same_batch_controls_in_each_screen": 2055,
+  "shared_unique_ensembl_ids": 7226,
+  "screens": {
+    "K562": {
+      "file": "ReplogleWeissman2022_K562_essential.h5ad",
+      "bytes": 1546729675,
+      "catalog_md5": "d8cba17576d1a8afc0f7d71b79cad0f7",
+      "url": "https://zenodo.org/records/13350497/files/ReplogleWeissman2022_K562_essential.h5ad?download=1",
+      "verification": "Complete local file matched the archive MD5 and size",
+      "shape": [
+        310385,
+        8563
+      ],
+      "dtype": "float32",
+      "chunks": [
+        1213,
+        67
+      ],
+      "compression": "gzip",
+      "obs_columns": [
+        "batch",
+        "gene",
+        "gene_id",
+        "transcript",
+        "gene_transcript",
+        "guide_id",
+        "percent_mito",
+        "UMI_count",
+        "z_gemgroup_UMI",
+        "core_scale_factor",
+        "core_adjusted_UMI_count",
+        "disease",
+        "cancer",
+        "cell_line",
+        "sex",
+        "age",
+        "perturbation",
+        "organism",
+        "perturbation_type",
+        "tissue_type",
+        "ncounts",
+        "ngenes",
+        "nperts",
+        "percent_ribo"
+      ],
+      "var_columns": [
+        "chr",
+        "start",
+        "end",
+        "class",
+        "strand",
+        "length",
+        "in_matrix",
+        "mean",
+        "std",
+        "cv",
+        "fano",
+        "ensembl_id",
+        "ncounts",
+        "ncells"
+      ],
+      "control_labels": [
+        "control"
+      ],
+      "controls": 10691,
+      "conditions": 2057,
+      "batches": 48,
+      "batches_without_controls": [],
+      "cells_missing_batch": 0,
+      "noncontrol_cells_missing_condition": 0,
+      "perturbed_cells_missing_target_id": 0,
+      "conditions_without_target_id": [],
+      "perturbed_cells_without_matched_controls": 0,
+      "genes_without_unique_identifier": 0
+    },
+    "RPE1": {
+      "file": "ReplogleWeissman2022_rpe1.h5ad",
+      "bytes": 1236886900,
+      "catalog_md5": "cc7f1ec50aeb3a3e1b4a6cfa713d80fa",
+      "url": "https://zenodo.org/records/13350497/files/ReplogleWeissman2022_rpe1.h5ad?download=1",
+      "verification": "Complete local file matched the archive MD5 and size",
+      "shape": [
+        247914,
+        8749
+      ],
+      "dtype": "float32",
+      "chunks": [
+        969,
+        69
+      ],
+      "compression": "gzip",
+      "obs_columns": [
+        "batch",
+        "gene",
+        "gene_id",
+        "transcript",
+        "gene_transcript",
+        "guide_id",
+        "percent_mito",
+        "UMI_count",
+        "z_gemgroup_UMI",
+        "core_scale_factor",
+        "core_adjusted_UMI_count",
+        "disease",
+        "cancer",
+        "cell_line",
+        "sex",
+        "age",
+        "perturbation",
+        "organism",
+        "perturbation_type",
+        "tissue_type",
+        "ncounts",
+        "ngenes",
+        "nperts",
+        "percent_ribo",
+        "celltype"
+      ],
+      "var_columns": [
+        "chr",
+        "start",
+        "end",
+        "class",
+        "strand",
+        "length",
+        "in_matrix",
+        "mean",
+        "std",
+        "cv",
+        "fano",
+        "ensembl_id",
+        "ncounts",
+        "ncells"
+      ],
+      "control_labels": [
+        "control"
+      ],
+      "controls": 11485,
+      "conditions": 2393,
+      "batches": 56,
+      "batches_without_controls": [],
+      "cells_missing_batch": 0,
+      "noncontrol_cells_missing_condition": 0,
+      "perturbed_cells_missing_target_id": 458,
+      "conditions_without_target_id": [
+        "NEDD8-MDP1",
+        "PRSS50",
+        "RBM14-RBM4"
+      ],
+      "perturbed_cells_without_matched_controls": 0,
+      "genes_without_unique_identifier": 0
+    }
+  },
+  "pilot": {
+    "condition": "SPC25",
+    "target_ensembl_id": "ENSG00000152253",
+    "library_size_target": 10000,
+    "normalization_universe": "shared unique Ensembl IDs",
+    "transform": "per-cell total scaling, then log1p",
+    "response": "perturbed mean minus same-GEM-group non-targeting mean",
+    "selection": "Per screen, select at least three perturbed and ten control cells from the same GEM group across at most two perturbation and three control storage row chunks. Prefer fewer total chunks, then greater coverage. Cross-screen ties are broken by perturbation label.",
+    "windows": {
+      "K562": {
+        "batch": "8",
+        "window_size": 1213,
+        "control_starts": [
+          84910,
+          207423
+        ],
+        "perturbation_starts": [
+          8491,
+          58224
+        ],
+        "perturbed": 3,
+        "controls": 11
+      },
+      "RPE1": {
+        "batch": "44",
+        "window_size": 969,
+        "control_starts": [
+          204459,
+          223839
+        ],
+        "perturbation_starts": [
+          31977
+        ],
+        "perturbed": 3,
+        "controls": 10
+      }
+    }
+  }
+}

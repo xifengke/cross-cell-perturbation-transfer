@@ -1,0 +1,11 @@
+{
+  "verified_conditions_against_original": 400,
+  "validated_wrong_pair_assignments": 79600,
+  "first_wrong_pairing_combined_mae_independently_recalculated": 0.06571556851323422,
+  "sha256": {
+    "by_condition.csv": "c1d86657534eac414add42c365ab6330cfe396f3128ab0d95b91009a0e89fb96",
+    "by_pairing.csv": "7617049c465926a24143bb737ea2a2622386564ce7e8c1cfdbe8e33e41b50569",
+    "pairings.csv": "c1cad5a6f9e7203a2e6aa1132f45196ee5b7652306df89060c4e71888bd87ed5",
+    "summary.json": "c5c4b8b34c833c75fb8369f0cf774c64fe4fa2af76b8bf241f52a26f74a42126"
+  }
+}

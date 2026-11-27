@@ -1,0 +1,146 @@
+{
+  "fit_scenarios_checked": 40,
+  "score_rows_checked": 8400,
+  "gate_assignments_checked": 280,
+  "max_mae_error": 2.7755575615628914e-17,
+  "summary_rows_checked": 5,
+  "protocol_sha256": "6b30728b90b83a169c05b4d3c975b87ec6e22c207a9b4fc74681384412ae2a00",
+  "scoring_replay_panel_access": [
+    [
+      "query",
+      "RPE1"
+    ],
+    [
+      "query",
+      "HepG2"
+    ],
+    [
+      "query",
+      "Jurkat"
+    ],
+    [
+      "fit",
+      "RPE1_adaptation"
+    ],
+    [
+      "fit",
+      "HepG2_adaptation"
+    ],
+    [
+      "fit",
+      "Jurkat_adaptation"
+    ],
+    [
+      "fit",
+      "K562_adaptation"
+    ],
+    [
+      "query",
+      "K562"
+    ],
+    [
+      "query",
+      "K562"
+    ],
+    [
+      "query",
+      "HepG2"
+    ],
+    [
+      "query",
+      "Jurkat"
+    ],
+    [
+      "fit",
+      "K562_adaptation"
+    ],
+    [
+      "fit",
+      "HepG2_adaptation"
+    ],
+    [
+      "fit",
+      "Jurkat_adaptation"
+    ],
+    [
+      "fit",
+      "RPE1_adaptation"
+    ],
+    [
+      "query",
+      "RPE1"
+    ],
+    [
+      "query",
+      "K562"
+    ],
+    [
+      "query",
+      "RPE1"
+    ],
+    [
+      "query",
+      "Jurkat"
+    ],
+    [
+      "fit",
+      "K562_adaptation"
+    ],
+    [
+      "fit",
+      "RPE1_adaptation"
+    ],
+    [
+      "fit",
+      "Jurkat_adaptation"
+    ],
+    [
+      "fit",
+      "HepG2_adaptation"
+    ],
+    [
+      "query",
+      "HepG2"
+    ],
+    [
+      "query",
+      "K562"
+    ],
+    [
+      "query",
+      "RPE1"
+    ],
+    [
+      "query",
+      "HepG2"
+    ],
+    [
+      "fit",
+      "K562_adaptation"
+    ],
+    [
+      "fit",
+      "RPE1_adaptation"
+    ],
+    [
+      "fit",
+      "HepG2_adaptation"
+    ],
+    [
+      "fit",
+      "Jurkat_adaptation"
+    ],
+    [
+      "query",
+      "Jurkat"
+    ]
+  ],
+  "byte_identical_repeat_sha256": {
+    "by_condition.csv": "2647aef47c54b376851de1fe0d66f3771dda9be7b1d55b9d970f0b46359f2efe",
+    "by_fold.csv": "8eb68107d995998389a5b6bf0ee63d29c28391a379afbdbe17ea571af4fc6380",
+    "summary.csv": "0e2da761aabb387cd5499af8efa4efbdb41e22cd04e269f801b8ac7b584350ad",
+    "gate_assignments.csv": "739381399d16fe32d52c3c3c2cb1d7cc283415a63bbd5af4638ada88f7f5f8ff",
+    "fit_audit.csv": "b07e4cd0815e99080b67a5c9063e193562e1a56e099381d5705aa779ffe0d8c7",
+    "run.json": "135b8db4f9ad66d13ac6bff358732098f30e69e68ac7456480279b41ed2d1931"
+  }
+}

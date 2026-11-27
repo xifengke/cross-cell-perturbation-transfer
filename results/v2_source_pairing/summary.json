@@ -1,0 +1,45 @@
+{
+  "split_sha256": "a6f5e464cb5e63f49df80fa4ff038c01dc02d753701b79f831e35287546e1a14",
+  "response_manifest_sha256": "ab6f195aa9c7437f8c292c30fbeace881da8ec2791bad6ef635794d0b203f478",
+  "python": "3.9.2",
+  "numpy": "1.26.4",
+  "h5py": "3.13.0",
+  "rpe1_adaptation_budget": 20,
+  "adaptation_seeds": 10,
+  "test_conditions": 400,
+  "wrong_pairing_repeats": 199,
+  "pairing_seed": 271828,
+  "pairing_bins": 8,
+  "pairing_design": "Eight equal-sized bins by mean absolute K562 response over genes, same-bin derangements, same assignment across all adaptation seeds.",
+  "fit_design": "Match the locked stage 3 ridge calibration on the original adaptation pairs. Change only the K562 test input.",
+  "paired_interval_design": "Resample test conditions and adaptation seeds together across comparators, averaging over the fixed wrong pairings first.",
+  "mean_delta_mae": {
+    "correct_k562": 0.06368619057789685,
+    "wrong_k562": 0.06592907069416512,
+    "rpe1_mean": 0.06421918178917645
+  },
+  "paired_comparisons": {
+    "correct_minus_wrong_k562": {
+      "mean_mae_difference": -0.0022428801162682798,
+      "paired_ci_low": -0.002670236386603926,
+      "paired_ci_high": -0.0018592802595338036,
+      "test_conditions_with_lower_mean_mae": 335
+    },
+    "correct_minus_rpe1_mean": {
+      "mean_mae_difference": -0.0005329912112796069,
+      "paired_ci_low": -0.0008712462473912652,
+      "paired_ci_high": -0.00017937361820216863,
+      "test_conditions_with_lower_mean_mae": 233
+    },
+    "wrong_k562_minus_rpe1_mean": {
+      "mean_mae_difference": 0.0017098889049886729,
+      "paired_ci_low": 0.0012926134402786666,
+      "paired_ci_high": 0.0021865081759732683,
+      "test_conditions_with_lower_mean_mae": 78
+    }
+  },
+  "wrong_pairing_mae_range_95_percent": [
+    0.065748708342401,
+    0.06610547070232843
+  ]
+}

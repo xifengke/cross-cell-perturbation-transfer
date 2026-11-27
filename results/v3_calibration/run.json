@@ -1,0 +1,184 @@
+{
+  "protocol_sha256": "fc88583c63232f45d1fe4b1440a639984fc041268d43ae388ed772698529b603",
+  "split_sha256": "2289a136752a0780ef2ec71a9aac509deba78f28d4e4e30aa9e811b1bad03234",
+  "code_sha256": {
+    "evaluate_v3_calibration.py": "5f2c66bfe15afe2855a170159360c6b6bdf247518100489a470747f98c43b408",
+    "v3_calibration.py": "acc58f0b8a67d6f6409dbeecf37fb6a0052085106353a98b82dee3c1f5dc2456",
+    "v3_data.py": "b86b470cb8cd4a8b2e244ebf4b62d435a0f9b56f3c62ec2c0540e04b7df2ca72"
+  },
+  "access_counts": [
+    {
+      "outer_target": "HepG2",
+      "scope": "source_development",
+      "line": "Jurkat",
+      "reads": 1
+    },
+    {
+      "outer_target": "HepG2",
+      "scope": "source_development",
+      "line": "K562",
+      "reads": 1
+    },
+    {
+      "outer_target": "HepG2",
+      "scope": "source_development",
+      "line": "RPE1",
+      "reads": 1
+    },
+    {
+      "outer_target": "HepG2",
+      "scope": "source_validation",
+      "line": "Jurkat",
+      "reads": 33
+    },
+    {
+      "outer_target": "HepG2",
+      "scope": "source_validation",
+      "line": "K562",
+      "reads": 33
+    },
+    {
+      "outer_target": "HepG2",
+      "scope": "source_validation",
+      "line": "RPE1",
+      "reads": 33
+    },
+    {
+      "outer_target": "Jurkat",
+      "scope": "source_development",
+      "line": "HepG2",
+      "reads": 1
+    },
+    {
+      "outer_target": "Jurkat",
+      "scope": "source_development",
+      "line": "K562",
+      "reads": 1
+    },
+    {
+      "outer_target": "Jurkat",
+      "scope": "source_development",
+      "line": "RPE1",
+      "reads": 1
+    },
+    {
+      "outer_target": "Jurkat",
+      "scope": "source_validation",
+      "line": "HepG2",
+      "reads": 33
+    },
+    {
+      "outer_target": "Jurkat",
+      "scope": "source_validation",
+      "line": "K562",
+      "reads": 33
+    },
+    {
+      "outer_target": "Jurkat",
+      "scope": "source_validation",
+      "line": "RPE1",
+      "reads": 33
+    },
+    {
+      "outer_target": "K562",
+      "scope": "source_development",
+      "line": "HepG2",
+      "reads": 1
+    },
+    {
+      "outer_target": "K562",
+      "scope": "source_development",
+      "line": "Jurkat",
+      "reads": 1
+    },
+    {
+      "outer_target": "K562",
+      "scope": "source_development",
+      "line": "RPE1",
+      "reads": 1
+    },
+    {
+      "outer_target": "K562",
+      "scope": "source_validation",
+      "line": "HepG2",
+      "reads": 33
+    },
+    {
+      "outer_target": "K562",
+      "scope": "source_validation",
+      "line": "Jurkat",
+      "reads": 33
+    },
+    {
+      "outer_target": "K562",
+      "scope": "source_validation",
+      "line": "RPE1",
+      "reads": 33
+    },
+    {
+      "outer_target": "RPE1",
+      "scope": "source_development",
+      "line": "HepG2",
+      "reads": 1
+    },
+    {
+      "outer_target": "RPE1",
+      "scope": "source_development",
+      "line": "Jurkat",
+      "reads": 1
+    },
+    {
+      "outer_target": "RPE1",
+      "scope": "source_development",
+      "line": "K562",
+      "reads": 1
+    },
+    {
+      "outer_target": "RPE1",
+      "scope": "source_validation",
+      "line": "HepG2",
+      "reads": 33
+    },
+    {
+      "outer_target": "RPE1",
+      "scope": "source_validation",
+      "line": "Jurkat",
+      "reads": 33
+    },
+    {
+      "outer_target": "RPE1",
+      "scope": "source_validation",
+      "line": "K562",
+      "reads": 33
+    }
+  ],
+  "seeds": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+  ],
+  "task_count": 12,
+  "genes": 6642,
+  "training_ids_sha256": {
+    "queries": "2eb0a6cfb3a3e989fae651b698d1d04520127afd05d71395ae13045273357bbc",
+    "support_banks": [
+      "3af0e8ba84d75f02618d28ebf26eab9714819b61688afec3b9d606cc23d633ff",
+      "431fe44fbfb2091d57c1fa11c74d6f4987779226f153406f9589bba19b473af3"
+    ]
+  },
+  "output_sha256": {
+    "fit_audit.csv": "6354a7d4ff3ed24de6e4ab69c93a5a79f4e795ce6af8a2e5041ae7e5fb8f02b0",
+    "nonlinearity.csv": "e461ac7b5c6300283b314d587892c977b8b88ecaf4d2a82739fb33f903e6be05",
+    "scores.csv": "13b077a39fd2ca7f5a1e0aeda6d16aca1864d25497bdd3046a59ac7d0b90f2ce",
+    "summary.csv": "8d0ac2ffc55f32c37588502cd96eaae0b2890ea4b737441007f478803b134cfe",
+    "training.csv": "4178e87ef1d33fbb5c6c4bcd7e1b954cd0a8202074c5967e404cdb3ca15397a7",
+    "tuning.csv": "d528bd30d0844eeb219f5fa4b728256453536886659247fc1f6a0daaa7b87887"
+  }
+}

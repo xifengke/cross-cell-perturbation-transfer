@@ -1,0 +1,39 @@
+{
+  "manifest_sha256": "a4b8c5a57dc0e0170c27af165e4c49aecdf1433bc23de8c3eb3b7b8ccc930522",
+  "screens": {
+    "K562": {
+      "response_rows_checked": 1550,
+      "gem_groups_checked": 48,
+      "raw_contrasts_recomputed": 4,
+      "max_delta_error": 3.4139358007223564e-15,
+      "max_control_mean_error": 1.7763568394002505e-15
+    },
+    "RPE1": {
+      "response_rows_checked": 1550,
+      "gem_groups_checked": 56,
+      "raw_contrasts_recomputed": 4,
+      "max_delta_error": 3.3306690738754696e-15,
+      "max_control_mean_error": 1.7763568394002505e-15
+    },
+    "HepG2": {
+      "response_rows_checked": 1550,
+      "gem_groups_checked": 56,
+      "raw_contrasts_recomputed": 4,
+      "max_delta_error": 3.747002708109903e-15,
+      "max_control_mean_error": 2.6645352591003757e-15
+    },
+    "Jurkat": {
+      "response_rows_checked": 1550,
+      "gem_groups_checked": 55,
+      "raw_contrasts_recomputed": 4,
+      "max_delta_error": 4.551914400963142e-15,
+      "max_control_mean_error": 1.7763568394002505e-15
+    }
+  },
+  "budget_access_runs_checked": {
+    "K562": 31,
+    "RPE1": 31,
+    "HepG2": 31,
+    "Jurkat": 31
+  }
+}

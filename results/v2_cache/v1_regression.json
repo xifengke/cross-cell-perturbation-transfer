@@ -1,0 +1,9 @@
+{
+  "v1_cpu_fixture_rebuilt_byte_identical": {
+    "k562.npz": "f792aa180679b43217b04662f8f9bf264b33a869eff2cb0322de725cc06c9c8e",
+    "k562_batch_counts.csv": "70d6f925b5aa50b00218221c33f4d4ee26aad09507a11a4b6f69a96615b09edb",
+    "manifest.json": "6f1ecc29351a4b7d5ec1e033946dbc457a674a7e91f5e25a875114fcdea57186",
+    "rpe1.npz": "051dfa6fcbd7bbbee5ac5145578189814cf0f125797b2ad10ab7001bac021af6",
+    "rpe1_batch_counts.csv": "4d7c1b0a1e7da1494fa3b185e6b8d0f3b5bd8ea7f4185b5b19b81c52931afddc"
+  }
+}

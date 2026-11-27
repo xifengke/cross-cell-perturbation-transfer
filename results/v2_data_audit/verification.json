@@ -1,0 +1,41 @@
+{
+  "independent_verification": "Read raw H5AD metadata and selected pilot rows directly; recount targets and batches, rebuild expression-axis intersections, and recompute the pilot delta vectors",
+  "target_union_rows": 2392,
+  "shared_target_rows": 2053,
+  "shared_gene_rows": 6642,
+  "screen_checks": {
+    "K562": {
+      "batch_rows_rechecked": 48,
+      "target_mappings_rechecked": 2057,
+      "pilot_rows_rechecked": 16,
+      "pilot_delta_max_abs_difference": 8.881784197001252e-16
+    },
+    "RPE1": {
+      "batch_rows_rechecked": 56,
+      "target_mappings_rechecked": 2390,
+      "pilot_rows_rechecked": 13,
+      "pilot_delta_max_abs_difference": 8.881784197001252e-16
+    },
+    "HepG2": {
+      "batch_rows_rechecked": 56,
+      "target_mappings_rechecked": 2390,
+      "pilot_rows_rechecked": 13,
+      "pilot_delta_max_abs_difference": 8.881784197001252e-16
+    },
+    "Jurkat": {
+      "batch_rows_rechecked": 55,
+      "target_mappings_rechecked": 2390,
+      "pilot_rows_rechecked": 13,
+      "pilot_delta_max_abs_difference": 8.881784197001252e-16
+    }
+  },
+  "bitwise_reproduced_files_sha256": {
+    "audit.json": "46ea2d9ea8e40015ed9a9f304e1147338ef9fcf69531b7530cb053fcc0562d88",
+    "target_coverage.csv": "d85165bf7ee9bd6344a25fc82d1816e5c8cc239e97b4356701898b12c800b45c",
+    "gene_axis.csv": "a3b541a279277259ed5085a5fd9d7861532527d4cece2bf138d6578b7fbc8fb4",
+    "batch_coverage.csv": "0edc32bc32c55caba0113ca1ac2ebf6ec821d62c99c315302baab4f16a7657fc",
+    "pilot_summary.csv": "41820541abbec43ffd5d402ba47eb052abbe46dfb65d5e205fab80c13e8b5bf0",
+    "pilot_cells.csv": "ddb02fea45b7529154edd92a4ce2c684c0fdff121154ea116cfade812237ad95",
+    "pilot_delta.csv": "1ea47e0ddac3592fef337e6d1f353d54cbfe1ffb8977cc4ee605484be4427e84"
+  }
+}

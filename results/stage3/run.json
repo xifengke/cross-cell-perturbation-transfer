@@ -1,0 +1,34 @@
+{
+  "scope": "Formal K562 to RPE1 condition split",
+  "split_sha256": "a6f5e464cb5e63f49df80fa4ff038c01dc02d753701b79f831e35287546e1a14",
+  "input_manifest_sha256": "ab6f195aa9c7437f8c292c30fbeace881da8ec2791bad6ef635794d0b203f478",
+  "archive_record": 13350497,
+  "feature_count": 7226,
+  "feature_order_sha256": "94bc1917715eb31b8361345c42caa49778726278ddbe791766b4190a5a4fe058",
+  "test_conditions": 400,
+  "source_reference_conditions": 1623,
+  "adaptation_union_conditions": 189,
+  "scored_rows": 37200,
+  "test_target_responses_used_for_fit": 0,
+  "budget_zero_target_responses_used_for_fit": 0,
+  "adaptation_model_definitions": {
+    "target_mean": "Mean target adaptation response, same for all test conditions",
+    "mean_residual": "Matching source response plus mean target-minus-source adaptation residual",
+    "ridge": "One pooled slope shrunk toward 1 plus a gene-specific intercept"
+  },
+  "ridge": {
+    "strength": 0.1,
+    "slope_prior": 1.0,
+    "rule": "One shared slope after centering each gene across adaptation conditions. Penalty strength times the centered source sum of squares, toward the prior."
+  },
+  "intervals": {
+    "type": "95% paired percentile bootstrap across test conditions and adaptation draws. Baseline resampling uses test conditions only. Resampling is shared by models.",
+    "seed": 314159,
+    "repeats": 10000
+  },
+  "versions": {
+    "python": "3.9.2",
+    "numpy": "1.26.4",
+    "h5py": "3.13.0"
+  }
+}

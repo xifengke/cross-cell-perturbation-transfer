@@ -1,0 +1,20 @@
+{
+  "protocol_sha256": "6b30728b90b83a169c05b4d3c975b87ec6e22c207a9b4fc74681384412ae2a00",
+  "followup_cache_sha256": "f0e7873cb81a6c36071a4f4b5d4bd296a089bde08077a597e837c5294e79a497",
+  "budget": 20,
+  "seeds": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+  ],
+  "conditions_per_target": 70,
+  "target_cell_lines": 4,
+  "target_response_access": "After computing the gate assignments and all predictions in each target fold"
+}

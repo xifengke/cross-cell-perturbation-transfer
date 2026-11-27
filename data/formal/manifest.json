@@ -1,0 +1,60 @@
+{
+  "zenodo_record": 13350497,
+  "split_sha256": "a6f5e464cb5e63f49df80fa4ff038c01dc02d753701b79f831e35287546e1a14",
+  "python": "3.9.2",
+  "numpy": "1.26.4",
+  "h5py": "3.13.0",
+  "genes": 7226,
+  "library_size_target": 10000,
+  "normalization_universe": "shared unique Ensembl IDs",
+  "transform": "per-cell total scaling, then log1p",
+  "response": "cell-count-weighted within-GEM-group deltas",
+  "inputs": {
+    "K562": {
+      "file": "ReplogleWeissman2022_K562_essential.h5ad",
+      "bytes": 1546729675,
+      "catalog_md5": "d8cba17576d1a8afc0f7d71b79cad0f7",
+      "url": "https://zenodo.org/records/13350497/files/ReplogleWeissman2022_K562_essential.h5ad?download=1",
+      "verification": "Complete local file matched the archive MD5 and size",
+      "conditions": 2023,
+      "case_cells": 294035,
+      "control_cells": 10691,
+      "used_gem_groups": 48,
+      "zero_library_case_cells": 0,
+      "zero_library_control_cells": 0
+    },
+    "RPE1": {
+      "file": "ReplogleWeissman2022_rpe1.h5ad",
+      "bytes": 1236886900,
+      "catalog_md5": "cc7f1ec50aeb3a3e1b4a6cfa713d80fa",
+      "url": "https://zenodo.org/records/13350497/files/ReplogleWeissman2022_rpe1.h5ad?download=1",
+      "verification": "Complete local file matched the archive MD5 and size",
+      "conditions": 589,
+      "case_cells": 57187,
+      "control_cells": 11485,
+      "used_gem_groups": 56,
+      "zero_library_case_cells": 0,
+      "zero_library_control_cells": 0
+    }
+  },
+  "panels": {
+    "K562": {
+      "file": "k562.npz",
+      "fixture_sha256": "945b05a24f5da81a64007121bad20dece60de0421043d51d8591c0acd439ab6e",
+      "conditions": 2023,
+      "case_cells": 294035
+    },
+    "RPE1_adaptation": {
+      "file": "rpe1_adaptation.npz",
+      "fixture_sha256": "6d5ccaaa6628d3fa5ef70f26180fde25f802a065381ae1115505fae988c8dc6b",
+      "conditions": 189,
+      "case_cells": 16906
+    },
+    "RPE1_test": {
+      "file": "rpe1_test.npz",
+      "fixture_sha256": "745fab80ccdf1c426ccbe2022ff3ec8f8df3fc84a6031ef13ab5d0228981bc74",
+      "conditions": 400,
+      "case_cells": 40281
+    }
+  }
+}

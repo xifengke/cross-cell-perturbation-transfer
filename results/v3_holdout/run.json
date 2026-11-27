@@ -1,0 +1,394 @@
+{
+  "protocol_sha256": "361a53043c54ace53551cb34002acae665c3c3b573c33157841863a80293b514",
+  "folds": [
+    "K562",
+    "RPE1",
+    "HepG2",
+    "Jurkat"
+  ],
+  "seeds": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+  ],
+  "prediction_seals_written_before_target_outcomes": true,
+  "trace": [
+    {
+      "target": "K562",
+      "scope": "source_development",
+      "line": "RPE1",
+      "reads": 1
+    },
+    {
+      "target": "K562",
+      "scope": "source_development",
+      "line": "HepG2",
+      "reads": 1
+    },
+    {
+      "target": "K562",
+      "scope": "source_development",
+      "line": "Jurkat",
+      "reads": 1
+    },
+    {
+      "target": "K562",
+      "scope": "controls",
+      "line": "K562",
+      "reads": 1
+    },
+    {
+      "target": "K562",
+      "scope": "controls",
+      "line": "RPE1",
+      "reads": 1
+    },
+    {
+      "target": "K562",
+      "scope": "controls",
+      "line": "HepG2",
+      "reads": 1
+    },
+    {
+      "target": "K562",
+      "scope": "controls",
+      "line": "Jurkat",
+      "reads": 1
+    },
+    {
+      "target": "K562",
+      "scope": "outer_adaptation",
+      "line": "RPE1",
+      "reads": 30
+    },
+    {
+      "target": "K562",
+      "scope": "outer_adaptation",
+      "line": "HepG2",
+      "reads": 30
+    },
+    {
+      "target": "K562",
+      "scope": "outer_adaptation",
+      "line": "Jurkat",
+      "reads": 30
+    },
+    {
+      "target": "K562",
+      "scope": "outer_adaptation",
+      "line": "K562",
+      "reads": 30
+    },
+    {
+      "target": "K562",
+      "scope": "evaluation_source",
+      "line": "RPE1",
+      "reads": 1
+    },
+    {
+      "target": "K562",
+      "scope": "evaluation_source",
+      "line": "HepG2",
+      "reads": 1
+    },
+    {
+      "target": "K562",
+      "scope": "evaluation_source",
+      "line": "Jurkat",
+      "reads": 1
+    },
+    {
+      "target": "RPE1",
+      "scope": "source_development",
+      "line": "K562",
+      "reads": 1
+    },
+    {
+      "target": "RPE1",
+      "scope": "source_development",
+      "line": "HepG2",
+      "reads": 1
+    },
+    {
+      "target": "RPE1",
+      "scope": "source_development",
+      "line": "Jurkat",
+      "reads": 1
+    },
+    {
+      "target": "RPE1",
+      "scope": "controls",
+      "line": "RPE1",
+      "reads": 1
+    },
+    {
+      "target": "RPE1",
+      "scope": "controls",
+      "line": "K562",
+      "reads": 1
+    },
+    {
+      "target": "RPE1",
+      "scope": "controls",
+      "line": "HepG2",
+      "reads": 1
+    },
+    {
+      "target": "RPE1",
+      "scope": "controls",
+      "line": "Jurkat",
+      "reads": 1
+    },
+    {
+      "target": "RPE1",
+      "scope": "outer_adaptation",
+      "line": "K562",
+      "reads": 30
+    },
+    {
+      "target": "RPE1",
+      "scope": "outer_adaptation",
+      "line": "HepG2",
+      "reads": 30
+    },
+    {
+      "target": "RPE1",
+      "scope": "outer_adaptation",
+      "line": "Jurkat",
+      "reads": 30
+    },
+    {
+      "target": "RPE1",
+      "scope": "outer_adaptation",
+      "line": "RPE1",
+      "reads": 30
+    },
+    {
+      "target": "RPE1",
+      "scope": "evaluation_source",
+      "line": "K562",
+      "reads": 1
+    },
+    {
+      "target": "RPE1",
+      "scope": "evaluation_source",
+      "line": "HepG2",
+      "reads": 1
+    },
+    {
+      "target": "RPE1",
+      "scope": "evaluation_source",
+      "line": "Jurkat",
+      "reads": 1
+    },
+    {
+      "target": "HepG2",
+      "scope": "source_development",
+      "line": "K562",
+      "reads": 1
+    },
+    {
+      "target": "HepG2",
+      "scope": "source_development",
+      "line": "RPE1",
+      "reads": 1
+    },
+    {
+      "target": "HepG2",
+      "scope": "source_development",
+      "line": "Jurkat",
+      "reads": 1
+    },
+    {
+      "target": "HepG2",
+      "scope": "controls",
+      "line": "HepG2",
+      "reads": 1
+    },
+    {
+      "target": "HepG2",
+      "scope": "controls",
+      "line": "K562",
+      "reads": 1
+    },
+    {
+      "target": "HepG2",
+      "scope": "controls",
+      "line": "RPE1",
+      "reads": 1
+    },
+    {
+      "target": "HepG2",
+      "scope": "controls",
+      "line": "Jurkat",
+      "reads": 1
+    },
+    {
+      "target": "HepG2",
+      "scope": "outer_adaptation",
+      "line": "K562",
+      "reads": 30
+    },
+    {
+      "target": "HepG2",
+      "scope": "outer_adaptation",
+      "line": "RPE1",
+      "reads": 30
+    },
+    {
+      "target": "HepG2",
+      "scope": "outer_adaptation",
+      "line": "Jurkat",
+      "reads": 30
+    },
+    {
+      "target": "HepG2",
+      "scope": "outer_adaptation",
+      "line": "HepG2",
+      "reads": 30
+    },
+    {
+      "target": "HepG2",
+      "scope": "evaluation_source",
+      "line": "K562",
+      "reads": 1
+    },
+    {
+      "target": "HepG2",
+      "scope": "evaluation_source",
+      "line": "RPE1",
+      "reads": 1
+    },
+    {
+      "target": "HepG2",
+      "scope": "evaluation_source",
+      "line": "Jurkat",
+      "reads": 1
+    },
+    {
+      "target": "Jurkat",
+      "scope": "source_development",
+      "line": "K562",
+      "reads": 1
+    },
+    {
+      "target": "Jurkat",
+      "scope": "source_development",
+      "line": "RPE1",
+      "reads": 1
+    },
+    {
+      "target": "Jurkat",
+      "scope": "source_development",
+      "line": "HepG2",
+      "reads": 1
+    },
+    {
+      "target": "Jurkat",
+      "scope": "controls",
+      "line": "Jurkat",
+      "reads": 1
+    },
+    {
+      "target": "Jurkat",
+      "scope": "controls",
+      "line": "K562",
+      "reads": 1
+    },
+    {
+      "target": "Jurkat",
+      "scope": "controls",
+      "line": "RPE1",
+      "reads": 1
+    },
+    {
+      "target": "Jurkat",
+      "scope": "controls",
+      "line": "HepG2",
+      "reads": 1
+    },
+    {
+      "target": "Jurkat",
+      "scope": "outer_adaptation",
+      "line": "K562",
+      "reads": 30
+    },
+    {
+      "target": "Jurkat",
+      "scope": "outer_adaptation",
+      "line": "RPE1",
+      "reads": 30
+    },
+    {
+      "target": "Jurkat",
+      "scope": "outer_adaptation",
+      "line": "HepG2",
+      "reads": 30
+    },
+    {
+      "target": "Jurkat",
+      "scope": "outer_adaptation",
+      "line": "Jurkat",
+      "reads": 30
+    },
+    {
+      "target": "Jurkat",
+      "scope": "evaluation_source",
+      "line": "K562",
+      "reads": 1
+    },
+    {
+      "target": "Jurkat",
+      "scope": "evaluation_source",
+      "line": "RPE1",
+      "reads": 1
+    },
+    {
+      "target": "Jurkat",
+      "scope": "evaluation_source",
+      "line": "HepG2",
+      "reads": 1
+    },
+    {
+      "target": "K562",
+      "scope": "evaluation_target",
+      "line": "K562",
+      "reads": 1
+    },
+    {
+      "target": "RPE1",
+      "scope": "evaluation_target",
+      "line": "RPE1",
+      "reads": 1
+    },
+    {
+      "target": "HepG2",
+      "scope": "evaluation_target",
+      "line": "HepG2",
+      "reads": 1
+    },
+    {
+      "target": "Jurkat",
+      "scope": "evaluation_target",
+      "line": "Jurkat",
+      "reads": 1
+    }
+  ],
+  "output_sha256": {
+    "agreement_contrasts.csv": "323037a75189141f8c4877fdf3ee1a24cb52ed53c43266bbb4360c8edb254f21",
+    "failure_cases.csv": "7655462bf9f46cc8c89bd87dde65167b4ea5e48a16a95f1dc0c282ff4e8ed73c",
+    "fit_audit.csv": "204e0a2487784d78261880c3425af10616e4c6cc8d77390203439742c36398c9",
+    "prediction_seals.csv": "1b01671de210686836bbc5ae832f2d512f6f022fd3e982f40f01f0de4873eccf",
+    "scores.csv": "d2cfd7561dfdf627d5e1590eb06941e7baa5761834f49f7a6d30458ebd283574",
+    "single_sources.csv": "5daa25720f5a6cf2d695fa6e31b23177e0065c08e6bdb64b0dbb82e512b2e7c7",
+    "strata.csv": "f72a7af235bf7259d61bea95cecd6305ab7a42cafa894101a5669dade2c1b14f",
+    "summary.csv": "195362282b351c657bb69647d45cc0eaa244401e8b09ce394aba66fa8bc72e67"
+  }
+}

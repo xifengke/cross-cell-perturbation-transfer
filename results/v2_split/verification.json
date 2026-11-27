@@ -1,0 +1,22 @@
+{
+  "manifest_sha256": "39acd915aa72ef98f55724cf893c397b00ebb5ce1022da34e9c351f18fe56def",
+  "input_hashes_match": 6,
+  "unique_four_line_targets_checked": 2053,
+  "disjoint_partition_sizes": {
+    "source_fit": 820,
+    "source_validation": 200,
+    "target_adaptation_pool": 200,
+    "target_test": 400,
+    "excluded_prior_evaluation": 433
+  },
+  "historical_support_source_fit_only": 189,
+  "distinct_targets_in_ten_support_draws": 130,
+  "outer_fold_access_scenarios_checked_by_budget": {
+    "0": 4,
+    "5": 40,
+    "10": 40,
+    "20": 40
+  },
+  "byte_identical_repeat": true,
+  "scope": "Checked the declared partitions and access rules. Model data loading is outside this step."
+}

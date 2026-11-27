@@ -1,0 +1,27 @@
+.venv/
+__pycache__/
+*.py[cod]
+.env
+.env.*
+*.pem
+*.key
+*.h5ad
+*.part
+*.npz
+
+# Publish only the two CPU fixtures and the metadata for the full caches.
+!/fixtures/cpu/k562.npz
+!/fixtures/cpu/rpe1.npz
+/data/*
+!/data/formal/
+!/data/multicell/
+!/data/multicell_followup/
+/data/formal/*
+/data/multicell/*
+/data/multicell_followup/*
+!/data/formal/manifest.json
+!/data/multicell/manifest.json
+!/data/multicell_followup/manifest.json
+
+/results/cpu_demo/
+/results/replay/

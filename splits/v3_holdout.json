@@ -1,0 +1,94 @@
+{
+  "scope": "V3 local holdout on the same four cell lines and data release. All 200 IDs contributed to V2 source-fit mean statistics. V2 formal and follow-up scores are historical references.",
+  "split_sha256": "2289a136752a0780ef2ec71a9aac509deba78f28d4e4e30aa9e811b1bad03234",
+  "evidence_sha256": {
+    "splits/v3_source_selection.json": "35330386bf8a81b80989d68be5348caf6aa9ce34b2b86d175864c5c6794ab693",
+    "splits/v3_calibration.json": "fc88583c63232f45d1fe4b1440a639984fc041268d43ae388ed772698529b603",
+    "results/v3_source_selection/summary.csv": "5b024ee9c2b200dfd9646ff0faebd2586cb572e378218fb448dd147c189a9d6d",
+    "results/v3_source_selection/tuning.csv": "3109e14a8d87461f81ae220968978c255fc1afb2a8103433e8b719c14eb4a76c",
+    "results/v3_source_selection/verification.json": "bc630d4cd95298e07083c6a62bc608280b955543ea4eee6e911653a40a564ba4",
+    "results/v3_calibration/summary.csv": "8d0ac2ffc55f32c37588502cd96eaae0b2890ea4b737441007f478803b134cfe",
+    "results/v3_calibration/verification.json": "9ae79ff656c4cef5e18aad71d77d0622d96f5ce51148787d66f62b0a72b269fa"
+  },
+  "code_sha256": {
+    "evaluate_v3_holdout.py": "cecfb56ce78168e675dbbf83b268f840771bb14d40cfad6f80a73cab92bf5e99",
+    "v3_calibration.py": "acc58f0b8a67d6f6409dbeecf37fb6a0052085106353a98b82dee3c1f5dc2456",
+    "evaluate_v3_calibration.py": "5f2c66bfe15afe2855a170159360c6b6bdf247518100489a470747f98c43b408",
+    "v3_data.py": "b86b470cb8cd4a8b2e244ebf4b62d435a0f9b56f3c62ec2c0540e04b7df2ca72"
+  },
+  "calibration_candidate": "mlp_residual",
+  "weighting_candidate": "control_pearson",
+  "selection": "Use 20-shot source-validation paired intervals to screen candidates. Rank eligible calibrators by condition MAE then pair MAE. Rank eligible weights by condition MAE. Refit control weight strength per fold and budget by averaging the two equal-size tuning blocks, with ties favoring the smaller strength.",
+  "pearson_strength": {
+    "K562": {
+      "5": 16,
+      "10": 16,
+      "20": 16
+    },
+    "RPE1": {
+      "5": 16,
+      "10": 16,
+      "20": 16
+    },
+    "HepG2": {
+      "5": 4,
+      "10": 4,
+      "20": 16
+    },
+    "Jurkat": {
+      "5": 0,
+      "10": 0,
+      "20": 1
+    }
+  },
+  "agreement_threshold": {
+    "K562": 0.2157838107152758,
+    "RPE1": 0.16867979980263859,
+    "HepG2": 0.180747757837592,
+    "Jurkat": 0.20153396072843938
+  },
+  "agreement": "Mean of all three source-response Pearsons. Each fold uses its median on the locked 200 source-validation IDs. High includes the threshold; missing Pearson is undefined.",
+  "prediction": "The frozen MLP is trained on two-source simulations with the step-3 procedure. Use three sources in each primary method. In the joint arm apply the same weights to support and query, and reuse the equal-trained frozen MLP with the same single gain rule.",
+  "methods": {
+    "0": [
+      "no_change",
+      "equal_direct"
+    ],
+    "5": [
+      "equal_ridge",
+      "pearson_ridge",
+      "equal_mlp",
+      "pearson_mlp",
+      "target_mean"
+    ],
+    "10": [
+      "equal_ridge",
+      "pearson_ridge",
+      "equal_mlp",
+      "pearson_mlp",
+      "target_mean"
+    ],
+    "20": [
+      "equal_ridge",
+      "pearson_ridge",
+      "equal_mlp",
+      "pearson_mlp",
+      "target_mean",
+      "two_source_ridge",
+      "two_source_mlp",
+      "single_1",
+      "single_2",
+      "single_3",
+      "closest_single"
+    ]
+  },
+  "two_source_sensitivity": "At 20 shots, score each of the three equally weighted source pairs separately. Average their scores. Shared ridge for those same pairs is its reference.",
+  "single_sources": "Slots 1 to 3 follow the locked source order. Closest is maximum control Pearson, with ties following that order. A retrospective best fixed single is descriptive.",
+  "factorial": "The four arms were enabled by development evidence. Evaluate each factor against equal shared ridge. Report joint-minus-single and the factorial interaction. Claim joint confirmation only if both standalone factors pass their primary criteria.",
+  "bootstrap": {
+    "seed": 314159,
+    "repeats": 10000,
+    "scope": "Fixed four targets. Resample matching perturbation IDs or fixed pairs and adaptation seeds across all methods and targets. Agreement strata pool target-condition combinations using the same shared draws."
+  },
+  "failure_cases": "At 20 shots average seedwise candidate-minus-reference loss, retain three worst positive changes per target per primary metric and candidate. Tie-break by ID."
+}

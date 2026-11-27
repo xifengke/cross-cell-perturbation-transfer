@@ -1,0 +1,43 @@
+{
+  "score_rows_checked": 153600,
+  "fit_rows_checked": 120,
+  "auxiliary_metric_rows_checked": 384,
+  "max_mae_error": 1.249000902703301e-16,
+  "max_masked_mae_error": 1.3877787807814457e-16,
+  "max_ridge_slope_error": 2.220446049250313e-15,
+  "summary_rows_checked": 77,
+  "three_source_minus_average_single_source": [
+    -0.013601118793530521,
+    -0.014047197542810171,
+    -0.013177296998841216
+  ],
+  "ridge_minus_no_change_by_budget": {
+    "5": [
+      0.00291706726770424,
+      0.0008533383089442709,
+      0.005031379785814535
+    ],
+    "10": [
+      -0.0004952397791210133,
+      -0.001695555231985583,
+      0.0007856448278047235
+    ],
+    "20": [
+      -0.002470287688505353,
+      -0.0034493283828541284,
+      -0.0014588068035480545
+    ]
+  },
+  "supplementary_pair_columns": [
+    "mean_mae_difference",
+    "paired_ci_low",
+    "paired_ci_high"
+  ],
+  "byte_identical_repeat_sha256": {
+    "by_condition.csv": "a9cf172f46b2f5fd076df898e64bb6a7618a454d9a0e96c54f1ae16a7ae70120",
+    "by_fold.csv": "66e73a476a613cb9135a63717848388ce2bbc38d14254908ad15b69a16c7861d",
+    "summary.csv": "a88d263769fa44ebb3f899abcec0c3d1d69b435810291951df27287bf6e5b4d5",
+    "fit_audit.csv": "fe1f03e2ca46d5fd74237209db8789af35f4d344243957d978372f5095b5bc63",
+    "run.json": "cca61de854f7be14405334e49ef229c8c3c0d6344f224ced85633b31b87317d2"
+  }
+}

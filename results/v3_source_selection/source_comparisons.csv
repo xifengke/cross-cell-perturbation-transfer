@@ -1,0 +1,73 @@
+outer_target,pseudo_target,source,source_tissue,pseudo_target_tissue,budget,control_pearson,mean_raw_response_pearson,single_ridge_mae,closest_control,oracle_fixed_single
+K562,RPE1,HepG2,liver,retinal pigment epithelium,5,0.9131394614932455,0.2768866237987995,0.0678299565568211,True,True
+K562,RPE1,Jurkat,hematopoietic (T cell),retinal pigment epithelium,5,0.8964280076253022,0.20759161023182465,0.06864973532773223,False,False
+K562,HepG2,RPE1,retinal pigment epithelium,liver,5,0.9131394614932455,0.2768866237987995,0.06439411768171076,True,True
+K562,HepG2,Jurkat,hematopoietic (T cell),liver,5,0.8885419141328861,0.1736685496604743,0.06567543337692205,False,False
+K562,Jurkat,RPE1,retinal pigment epithelium,hematopoietic (T cell),5,0.8964280076253022,0.20759161023182465,0.06059314236510953,True,True
+K562,Jurkat,HepG2,liver,hematopoietic (T cell),5,0.8885419141328861,0.1736685496604743,0.06103635539864345,False,False
+K562,RPE1,HepG2,liver,retinal pigment epithelium,10,0.9131394614932455,0.2768866237987995,0.06380223577789985,True,True
+K562,RPE1,Jurkat,hematopoietic (T cell),retinal pigment epithelium,10,0.8964280076253022,0.20759161023182465,0.06445924892475466,False,False
+K562,HepG2,RPE1,retinal pigment epithelium,liver,10,0.9131394614932455,0.2768866237987995,0.060863052579239976,True,True
+K562,HepG2,Jurkat,hematopoietic (T cell),liver,10,0.8885419141328861,0.1736685496604743,0.06209714392146614,False,False
+K562,Jurkat,RPE1,retinal pigment epithelium,hematopoietic (T cell),10,0.8964280076253022,0.20759161023182465,0.05610388954009429,True,True
+K562,Jurkat,HepG2,liver,hematopoietic (T cell),10,0.8885419141328861,0.1736685496604743,0.05650826847538604,False,False
+K562,RPE1,HepG2,liver,retinal pigment epithelium,20,0.9131394614932455,0.2768866237987995,0.06143099215798628,True,True
+K562,RPE1,Jurkat,hematopoietic (T cell),retinal pigment epithelium,20,0.8964280076253022,0.20759161023182465,0.06197436873975385,False,False
+K562,HepG2,RPE1,retinal pigment epithelium,liver,20,0.9131394614932455,0.2768866237987995,0.05884510284676273,True,True
+K562,HepG2,Jurkat,hematopoietic (T cell),liver,20,0.8885419141328861,0.1736685496604743,0.060207795946968276,False,False
+K562,Jurkat,RPE1,retinal pigment epithelium,hematopoietic (T cell),20,0.8964280076253022,0.20759161023182465,0.053836578022431726,True,True
+K562,Jurkat,HepG2,liver,hematopoietic (T cell),20,0.8885419141328861,0.1736685496604743,0.05422371083094657,False,False
+RPE1,K562,HepG2,liver,hematopoietic (myeloid),5,0.9058183642305452,0.19039303934460886,0.04626974631118612,False,False
+RPE1,K562,Jurkat,hematopoietic (T cell),hematopoietic (myeloid),5,0.9332583588340485,0.22593231821248722,0.04616520116844348,True,True
+RPE1,HepG2,K562,hematopoietic (myeloid),liver,5,0.9058183642305452,0.19039303934460886,0.06503535652202984,True,True
+RPE1,HepG2,Jurkat,hematopoietic (T cell),liver,5,0.8885419141328861,0.1736685496604743,0.06567543337692205,False,False
+RPE1,Jurkat,K562,hematopoietic (myeloid),hematopoietic (T cell),5,0.9332583588340485,0.22593231821248722,0.06027766704267161,True,True
+RPE1,Jurkat,HepG2,liver,hematopoietic (T cell),5,0.8885419141328861,0.1736685496604743,0.06103635539864345,False,False
+RPE1,K562,HepG2,liver,hematopoietic (myeloid),10,0.9058183642305452,0.19039303934460886,0.04335450480252982,False,False
+RPE1,K562,Jurkat,hematopoietic (T cell),hematopoietic (myeloid),10,0.9332583588340485,0.22593231821248722,0.04316032526399736,True,True
+RPE1,HepG2,K562,hematopoietic (myeloid),liver,10,0.9058183642305452,0.19039303934460886,0.06166922611949529,True,True
+RPE1,HepG2,Jurkat,hematopoietic (T cell),liver,10,0.8885419141328861,0.1736685496604743,0.06209714392146614,False,False
+RPE1,Jurkat,K562,hematopoietic (myeloid),hematopoietic (T cell),10,0.9332583588340485,0.22593231821248722,0.055779166732177886,True,True
+RPE1,Jurkat,HepG2,liver,hematopoietic (T cell),10,0.8885419141328861,0.1736685496604743,0.05650826847538604,False,False
+RPE1,K562,HepG2,liver,hematopoietic (myeloid),20,0.9058183642305452,0.19039303934460886,0.041761916814098125,False,False
+RPE1,K562,Jurkat,hematopoietic (T cell),hematopoietic (myeloid),20,0.9332583588340485,0.22593231821248722,0.04153570110286206,True,True
+RPE1,HepG2,K562,hematopoietic (myeloid),liver,20,0.9058183642305452,0.19039303934460886,0.059722264811622454,True,True
+RPE1,HepG2,Jurkat,hematopoietic (T cell),liver,20,0.8885419141328861,0.1736685496604743,0.060207795946968276,False,False
+RPE1,Jurkat,K562,hematopoietic (myeloid),hematopoietic (T cell),20,0.9332583588340485,0.22593231821248722,0.053451167792440725,True,True
+RPE1,Jurkat,HepG2,liver,hematopoietic (T cell),20,0.8885419141328861,0.1736685496604743,0.05422371083094657,False,False
+HepG2,K562,RPE1,retinal pigment epithelium,hematopoietic (myeloid),5,0.8906764837881825,0.1942393636867493,0.0458909563196547,False,True
+HepG2,K562,Jurkat,hematopoietic (T cell),hematopoietic (myeloid),5,0.9332583588340485,0.22593231821248722,0.04616520116844348,True,False
+HepG2,RPE1,K562,hematopoietic (myeloid),retinal pigment epithelium,5,0.8906764837881825,0.1942393636867493,0.06821838388542707,False,True
+HepG2,RPE1,Jurkat,hematopoietic (T cell),retinal pigment epithelium,5,0.8964280076253022,0.20759161023182465,0.06864973532773223,True,False
+HepG2,Jurkat,K562,hematopoietic (myeloid),hematopoietic (T cell),5,0.9332583588340485,0.22593231821248722,0.06027766704267161,True,True
+HepG2,Jurkat,RPE1,retinal pigment epithelium,hematopoietic (T cell),5,0.8964280076253022,0.20759161023182465,0.06059314236510953,False,False
+HepG2,K562,RPE1,retinal pigment epithelium,hematopoietic (myeloid),10,0.8906764837881825,0.1942393636867493,0.04314478649141546,False,True
+HepG2,K562,Jurkat,hematopoietic (T cell),hematopoietic (myeloid),10,0.9332583588340485,0.22593231821248722,0.04316032526399736,True,False
+HepG2,RPE1,K562,hematopoietic (myeloid),retinal pigment epithelium,10,0.8906764837881825,0.1942393636867493,0.06432647650508502,False,True
+HepG2,RPE1,Jurkat,hematopoietic (T cell),retinal pigment epithelium,10,0.8964280076253022,0.20759161023182465,0.06445924892475466,True,False
+HepG2,Jurkat,K562,hematopoietic (myeloid),hematopoietic (T cell),10,0.9332583588340485,0.22593231821248722,0.055779166732177886,True,True
+HepG2,Jurkat,RPE1,retinal pigment epithelium,hematopoietic (T cell),10,0.8964280076253022,0.20759161023182465,0.05610388954009429,False,False
+HepG2,K562,RPE1,retinal pigment epithelium,hematopoietic (myeloid),20,0.8906764837881825,0.1942393636867493,0.04163088249007325,False,False
+HepG2,K562,Jurkat,hematopoietic (T cell),hematopoietic (myeloid),20,0.9332583588340485,0.22593231821248722,0.04153570110286206,True,True
+HepG2,RPE1,K562,hematopoietic (myeloid),retinal pigment epithelium,20,0.8906764837881825,0.1942393636867493,0.06191202197692547,False,True
+HepG2,RPE1,Jurkat,hematopoietic (T cell),retinal pigment epithelium,20,0.8964280076253022,0.20759161023182465,0.06197436873975385,True,False
+HepG2,Jurkat,K562,hematopoietic (myeloid),hematopoietic (T cell),20,0.9332583588340485,0.22593231821248722,0.053451167792440725,True,True
+HepG2,Jurkat,RPE1,retinal pigment epithelium,hematopoietic (T cell),20,0.8964280076253022,0.20759161023182465,0.053836578022431726,False,False
+Jurkat,K562,RPE1,retinal pigment epithelium,hematopoietic (myeloid),5,0.8906764837881825,0.1942393636867493,0.0458909563196547,False,True
+Jurkat,K562,HepG2,liver,hematopoietic (myeloid),5,0.9058183642305452,0.19039303934460886,0.04626974631118612,True,False
+Jurkat,RPE1,K562,hematopoietic (myeloid),retinal pigment epithelium,5,0.8906764837881825,0.1942393636867493,0.06821838388542707,False,False
+Jurkat,RPE1,HepG2,liver,retinal pigment epithelium,5,0.9131394614932455,0.2768866237987995,0.0678299565568211,True,True
+Jurkat,HepG2,K562,hematopoietic (myeloid),liver,5,0.9058183642305452,0.19039303934460886,0.06503535652202984,False,False
+Jurkat,HepG2,RPE1,retinal pigment epithelium,liver,5,0.9131394614932455,0.2768866237987995,0.06439411768171076,True,True
+Jurkat,K562,RPE1,retinal pigment epithelium,hematopoietic (myeloid),10,0.8906764837881825,0.1942393636867493,0.04314478649141546,False,True
+Jurkat,K562,HepG2,liver,hematopoietic (myeloid),10,0.9058183642305452,0.19039303934460886,0.04335450480252982,True,False
+Jurkat,RPE1,K562,hematopoietic (myeloid),retinal pigment epithelium,10,0.8906764837881825,0.1942393636867493,0.06432647650508502,False,False
+Jurkat,RPE1,HepG2,liver,retinal pigment epithelium,10,0.9131394614932455,0.2768866237987995,0.06380223577789985,True,True
+Jurkat,HepG2,K562,hematopoietic (myeloid),liver,10,0.9058183642305452,0.19039303934460886,0.06166922611949529,False,False
+Jurkat,HepG2,RPE1,retinal pigment epithelium,liver,10,0.9131394614932455,0.2768866237987995,0.060863052579239976,True,True
+Jurkat,K562,RPE1,retinal pigment epithelium,hematopoietic (myeloid),20,0.8906764837881825,0.1942393636867493,0.04163088249007325,False,True
+Jurkat,K562,HepG2,liver,hematopoietic (myeloid),20,0.9058183642305452,0.19039303934460886,0.041761916814098125,True,False
+Jurkat,RPE1,K562,hematopoietic (myeloid),retinal pigment epithelium,20,0.8906764837881825,0.1942393636867493,0.06191202197692547,False,False
+Jurkat,RPE1,HepG2,liver,retinal pigment epithelium,20,0.9131394614932455,0.2768866237987995,0.06143099215798628,True,True
+Jurkat,HepG2,K562,hematopoietic (myeloid),liver,20,0.9058183642305452,0.19039303934460886,0.059722264811622454,False,False
+Jurkat,HepG2,RPE1,retinal pigment epithelium,liver,20,0.9131394614932455,0.2768866237987995,0.05884510284676273,True,True

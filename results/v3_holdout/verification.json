@@ -1,0 +1,14 @@
+{
+  "pass": true,
+  "run_sha256": "12661733af41a2b8938c1e03449331b26054eb4b511b2dfa4200d9e05faed2a8",
+  "score_rows": 62000,
+  "summary_and_interval_rows": 480,
+  "max_summary_absolute_error": 5.551115123125783e-17,
+  "strata_rows": 30,
+  "low_high_contrasts": 15,
+  "failure_cases_checked": 72,
+  "traced_reads": 524,
+  "target_truth_reads": 4,
+  "sealed_predictions": 1008,
+  "reproduced_prediction_seals_without_target_scoring": 1008
+}
