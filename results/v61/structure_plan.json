@@ -1,0 +1,55 @@
+{
+  "seed": 20261215,
+  "ranking": [
+    50,
+    200,
+    1000
+  ],
+  "ranks": [
+    4,
+    16,
+    64
+  ],
+  "splits": "one selects, two measure, cycle roles",
+  "reference": "6 directions with support mean",
+  "exclude": "pair only when either target cannot supply 3 disjoint cells",
+  "implementation": "b4d5ba789420025a05a431397f2c8e4175410db598b80103cc19422e01fbb39f",
+  "data": [
+    {
+      "hash": "353091a3d492e3325de77393f6ea0b169bf8178d884ac1320ba813bbc919427c",
+      "max_error": 1.2666914361858517e-07,
+      "excluded": [],
+      "cells": 91988,
+      "code": "9321ff1ebde4a4a7b30dbdfe4dfd96a51581d9d9c1f2517b14f7c55704771ea3",
+      "cache": "b15c9ed894559478dffc5b5e4dd9f3c3af51e53fb321525a10dd630e453d6676"
+    },
+    {
+      "hash": "2c53d437f228f2addc9f5d1dcc98d1e17e0f4ba375f84ec69933c9c7aac59ca9",
+      "max_error": 1.618012559490012e-07,
+      "excluded": [],
+      "cells": 58243,
+      "code": "9321ff1ebde4a4a7b30dbdfe4dfd96a51581d9d9c1f2517b14f7c55704771ea3",
+      "cache": "8ee025c616601f8ad0ed437616d573d15f7085e49da5376caeab268eb11110f7"
+    },
+    {
+      "hash": "f07ae96b2cc4e99ca5cc9dcf8b3c24eb7f50774355778901ac085248f91a6cc5",
+      "max_error": 1.7261849460936673e-07,
+      "excluded": [
+        441
+      ],
+      "cells": 35893,
+      "code": "9321ff1ebde4a4a7b30dbdfe4dfd96a51581d9d9c1f2517b14f7c55704771ea3",
+      "cache": "d695b187d61e88c5d5b75f4b1ae05268e77408c599a4b8ac9b157f307d70feab"
+    },
+    {
+      "hash": "602bbbf315ebc9cfd6be53cd11094c7a2409cf4d9f489a5626377ebeef9f64f6",
+      "max_error": 1.5162893429732094e-07,
+      "excluded": [
+        54
+      ],
+      "cells": 61451,
+      "code": "9321ff1ebde4a4a7b30dbdfe4dfd96a51581d9d9c1f2517b14f7c55704771ea3",
+      "cache": "17c814956cb3349caac0c81d4b7f2bfc2e11592628d2d271733ea327be863cee"
+    }
+  ]
+}

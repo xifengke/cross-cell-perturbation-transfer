@@ -1,0 +1,6 @@
+{
+  "max_coefficient_error": 6.772360450213455e-15,
+  "max_score_error": 7.37257477290143e-18,
+  "job": "r0f0, draw 0, first pair, 3 rotations",
+  "permutations_per_rotation": 201
+}

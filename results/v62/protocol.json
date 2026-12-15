@@ -1,0 +1,52 @@
+{
+  "smoke": false,
+  "anchor6": "c927f46870ead000984cae682e7db49281041f3e51fc1e30ca8d5d177ead70ce",
+  "anchor61": "514fe535ee12ebb223cb7bdbe0fff7a701bb1a8152eefd38495c843dbd5bc161",
+  "folds": "f5f357f5ff63fd508ef385e7eb0b233b02dfe30fca39267250d48326b7b2892d",
+  "inputs": {
+    "K562": "b15c9ed894559478dffc5b5e4dd9f3c3af51e53fb321525a10dd630e453d6676",
+    "RPE1": "8ee025c616601f8ad0ed437616d573d15f7085e49da5376caeab268eb11110f7",
+    "HepG2": "d695b187d61e88c5d5b75f4b1ae05268e77408c599a4b8ac9b157f307d70feab",
+    "Jurkat": "17c814956cb3349caac0c81d4b7f2bfc2e11592628d2d271733ea327be863cee"
+  },
+  "code": {
+    "common.py": "9ce808da1cbf7ce11c208e032d0eab55616d3daeda0092eb89a573c94d17cb10",
+    "model.py": "144c6059a1a3a4fc4cab2a2da602939ec9c7744109bb545c23b309e1be05ec45",
+    "fit.py": "04208b455a651875e8618b973cdad450e9f86ca932bec2158af4e5e75e4b8d8c",
+    "PLAN.md": "4a057f70f495276aee46bec868d69be098e1f6f5228f1471b76a397611ba1d62",
+    "score.py": "0012548a7e84c0bb4f81485b40e298f82b6ef16ca4c53713102df599796870eb",
+    "summary.py": "34ed48cd30b7914a4088c63ca010b9860a5a686b6b57c4d60f86fa4580fc0e60"
+  },
+  "methods": [
+    "expr",
+    "proj",
+    "e_dir_p_len",
+    "p_dir_e_len",
+    "length",
+    "fixed40",
+    "pooled",
+    "direct",
+    "raw",
+    "v4"
+  ],
+  "primary": "length",
+  "paired": [
+    "expr",
+    "wrong",
+    "matched",
+    "meanwrong"
+  ],
+  "sizing": [
+    "fixed40",
+    "pooled"
+  ],
+  "rotations": 3,
+  "draws": 10,
+  "budget": 20,
+  "random": 100,
+  "stratified": 100,
+  "bootstrap": 5000,
+  "seed": 20261214,
+  "alpha": 50,
+  "rank": 16
+}

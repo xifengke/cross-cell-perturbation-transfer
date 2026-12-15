@@ -1,0 +1,45 @@
+{
+  "fold_sha": "f5f357f5ff63fd508ef385e7eb0b233b02dfe30fca39267250d48326b7b2892d",
+  "code": {
+    "v6\\predict.py": "7bb1e89f27bb36c1a8a8acc57be9233c112986ad7473fa8a935c6003873d6c45",
+    "v6\\protocol.py": "cdf3e9ce082e2abc8416a62569f6707b0bfa071974558f0a69419f38a8609a95",
+    "v6\\model.py": "3288894d6493252cf3e67bbf376fc69084035a9c3984757b7b7ecf28e96f6c1c",
+    "v5_model.py": "8729e6969e018698a18d8305d05bef448f3f9bece936f3cc16fc4d56b1d909db",
+    "data\\v5_evidence\\manifest.json": "67b34b3726c284a0b296dae294df785f71a971d0f29b2a01c7c7dd26ca4a9b90",
+    "splits\\v3.json": "2289a136752a0780ef2ec71a9aac509deba78f28d4e4e30aa9e811b1bad03234"
+  },
+  "cache": {
+    "K562": "b15c9ed894559478dffc5b5e4dd9f3c3af51e53fb321525a10dd630e453d6676",
+    "RPE1": "8ee025c616601f8ad0ed437616d573d15f7085e49da5376caeab268eb11110f7",
+    "HepG2": "d695b187d61e88c5d5b75f4b1ae05268e77408c599a4b8ac9b157f307d70feab",
+    "Jurkat": "17c814956cb3349caac0c81d4b7f2bfc2e11592628d2d271733ea327be863cee"
+  },
+  "smoke": false,
+  "budget": [
+    5,
+    10,
+    20
+  ],
+  "permutations": 100,
+  "primary": "a1",
+  "secondary": "a2",
+  "reference": "bi",
+  "ridge": "trace/dimension",
+  "rotations": 3,
+  "seeds": 10,
+  "design": "two-source masked; independently fit two targets; no query labels",
+  "masks": "support union, source own target, exclude both targets before pair projection",
+  "bootstrap": {
+    "draws": 5000,
+    "seed": 20261214,
+    "cluster": "fold-pairs + shared support draws"
+  },
+  "primary_differences": [
+    "wrong-a1",
+    "base-a1"
+  ],
+  "guard": [
+    "bi-a1",
+    "full MAE, Top50 vs v4"
+  ]
+}

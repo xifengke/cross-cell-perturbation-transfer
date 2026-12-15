@@ -1,5 +1,44 @@
 # 跨细胞系扰动迁移复现指南
 
+## V6、V6.1 和 V6.2
+
+### 用随仓库发布的评分复核结果
+
+在项目根目录安装 [依赖](requirements.txt) 后运行 `python verify_public.py`。核验使用 V6 系列的三份 SHA-256 清单。脚本从每个配对的评分重算 V6.2 的全谱汇总和九项主判定所用的配对区间，不重新拟合模型。保留仓库原始换行符。
+
+### 重新拟合模型
+
+依次参考 [V6](v6/README.md)、[V6.1](v61/README.md)、[V6.2](v62/README.md)。各版说明与校验清单共同保留了实验当时的状态。V6 说明中有关 V4 和 V5 尚未发布的记录只适用于当时，当前仓库已提供这两个版本的代码与汇总。完整流程另需取得四份原始 H5AD、生成各阶段缓存并保留上游快照。制图使用 Matplotlib 3.9.4。仓库不包含原始矩阵与逐次训练的缓存，完整审计还会核对本地快照的哈希。跨环境重跑可能因数值或文件字节差异而无法匹配原始指纹。
+
+## V5 CellularAI 思路的分步比较
+
+V5 需要现有四系响应缓存和四份原始 H5AD。按 V2 小节准备路径和环境。证据准备脚本重算原有批次内 Δ，逐项核对历史响应，再建立独立的逐扰动、逐基因采样方差缓存 `data/v5_evidence/`。四系方差文件总计约 165 MB，可供后续复算复用。[V5 报告](REPORT_V5.md)
+
+```powershell
+$projectPython = '.\.venv\Scripts\python.exe'
+$env:OPENBLAS_NUM_THREADS = '1'
+& $projectPython -B .\prepare_v5_evidence.py
+& $projectPython -B .\evaluate_v5_transfer.py lock
+& $projectPython -B .\evaluate_v5_transfer.py evaluate --output results/replay/v5_transfer
+& $projectPython -B .\evaluate_v5_transfer.py verify --output results/replay/v5_transfer
+```
+
+已有方差缓存可直接从 `lock` 开始。该命令重算源域选型并与锁定规程对照。`verify` 重放源域选型和两套留出评估，比对逐条件评分、配对汇总及预测哈希。省略 `--output` 时输出到 `results/v5_transfer/`。其中 `scores.csv.gz` 是 gzip 压缩的长表。[锁定规程](splits/v5_transfer.json) · [配对汇总](results/v5_transfer/summary.csv) · [复跑核验](results/v5_transfer/verification.json)
+
+## V4 可靠性加权实验
+
+已有 `data/multicell/` 四系缓存时可以直接运行。缺少缓存时，按下文 V2 的步骤运行到 `prepare_multicell.py`。V4 从缓存读取各扰动的响应和细胞数，使用原有的对照表达向量和适配清单。[V4 报告](REPORT_V4.md) · [锁定规程](splits/v4_transfer.json)
+
+```powershell
+$projectPython = '.\.venv\Scripts\python.exe'
+$env:OPENBLAS_NUM_THREADS = '1'
+& $projectPython -B .\evaluate_v4_transfer.py lock
+& $projectPython -B .\evaluate_v4_transfer.py evaluate --output results/replay/v4_transfer
+& $projectPython -B .\evaluate_v4_transfer.py verify --output results/replay/v4_transfer
+```
+
+`lock` 重算源域验证上的三个收缩系数并与已提交的规程比较。`evaluate` 在两个历史面板上重建逐扰动评分、扰动对评分、预测哈希和配对汇总。`verify` 在临时目录独立重跑并逐文件比对 SHA-256。省略 `--output` 时目录默认为 `results/v4_transfer`。[归档评分](results/v4_transfer/summary.csv) · [复算核验](results/v4_transfer/verification.json)
+
 ## V3 从四系响应缓存复算
 
 按下一节准备四份 scPerturb v1.4 H5AD，再运行 V2 的环境安装、数据审计、划分和响应准备。V3 复用 `data/multicell/` 的四系缓存。仓库提供缓存清单及完整评分表，响应矩阵由准备脚本在本地生成。[缓存清单](data/multicell/manifest.json) · [V3 划分](splits/v3.json) · [V3 报告](REPORT_V3.md)

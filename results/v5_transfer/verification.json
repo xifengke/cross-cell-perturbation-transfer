@@ -1,0 +1,9 @@
+{
+  "status": "verified",
+  "protocol_sha256": "0c54c25a2e9807fac095ac13da7e1fce89654c85a97a6526a49e8863e70d4868",
+  "output_sha256": {
+    "scores.csv.gz": "3345b5a81af547306ec1924e01195d9a7870870933e53dd71ee27005ea26a76a",
+    "summary.csv": "3b08f6c4ee0c4e89d25fe414ea451e11430df04ad348ac5154687605c751ddda",
+    "prediction_seals.csv": "3cb4d64b5422199444d505674b94a26cee5ae9a38b2d148bc067ac669e945268"
+  }
+}

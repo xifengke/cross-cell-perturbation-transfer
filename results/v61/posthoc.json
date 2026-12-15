@@ -1,0 +1,10 @@
+{
+  "exploratory": true,
+  "seal": "f782dc1b9f0f56e173c891b68e7b8845ef1975afc2243b9ddbab33ab1b1bf161",
+  "implementation": "f5c796115da260c6110fbdf6da2a814174a9b1f4e0abb6545465dd862c20a635",
+  "decision_before": "c0db4ac2cee187dadb937806b89f6efb7f7df682afeaa1fc0882f69376c17b7d",
+  "mean_gate": 0.3897829861111111,
+  "zero_gate_fraction": 0.04815972222222222,
+  "n": 30,
+  "control": "same norm per query and target, before projection"
+}

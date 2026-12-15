@@ -1,0 +1,15 @@
+{
+  "seal": "b10354df5a7bfe46a1ae9e2628e78f2ced8f9d131463a6f906602dd023754d9b",
+  "coefficient_error": 7.771561172376096e-16,
+  "metric_errors": {
+    "expr": 3.122502256758253e-17,
+    "length": 1.5612511283791264e-17,
+    "wrong": 3.122502256758253e-17,
+    "matched": 3.2959746043559335e-17,
+    "meanwrong": 2.7755575615628914e-17,
+    "length_coverage": 0.0
+  },
+  "pair": "r0f0, first two queries, first support draw",
+  "rotations": 3,
+  "assignments": 201
+}

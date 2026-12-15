@@ -1,0 +1,26 @@
+{
+  "python": "3.9.2",
+  "numpy": "1.26.4",
+  "h5py": "3.13.0",
+  "tests": 8,
+  "stages": {
+    "fit_jobs": 30,
+    "measurement_jobs": 30,
+    "score_jobs": 30
+  },
+  "plateau": "internal development only",
+  "sha256": {
+    "v6\\diagnose.py": "93d0610a2d7c17ca195b6514cf96080ac42c96582c8f0686f7f85609f508ab9b",
+    "v6\\plot.py": "8720e31c1524600bf94f15da3328dd68c0bfaa5c94543d30116bbe9733214d63",
+    "v6\\verify.py": "9189f8d81075b2817d9d241b5386ae38bfb493eb90c760cfd030dc051820c8a9",
+    "v6\\README.md": "fa465a4999575a02b031daf0599c05a55ccc3a1ad3742d60052694f875221c6d",
+    "REPORT_V6.md": "7f48693d3000c599e23a5447386d226adb42b390544db7b3137fc62072e0f1ec",
+    "REPORT_V6.html": "b7d48ee5fe0da5685e750dcb56ad5f9dd2a020e328f7b74bde24c5e2a9cc0d8f",
+    "results\\v6_transfer\\finding.png": "14617474ff26191bb5c845809185cef121c103dd7c5b4342606c49dc7e284257",
+    "results\\v6_transfer\\finding.svg": "75c947aa7460c8a30c4e99c50e88596ca06faeed1a8f6c104f50c7bf23e4f683",
+    "results\\v6_transfer\\marker_contrast.csv": "a3badd4e602c6f100957b3513565e55212b7c81a4e03f290476c0256eb9d72ae",
+    "results\\v6_transfer\\decomposition.csv": "9d0c205e8d0998fdd792614ae0e4e1d755db3f66a0b2551387e4ec9529e28357",
+    "results\\v6_transfer\\run.json": "228d1d66e35959774865050621c55220c81da0e6edde78a3861244be2388c84c",
+    "results\\v6_transfer\\verification.json": "ba4c71a43804d77dfe1f60769785f8241084c1a08332d53940ed03412800c209"
+  }
+}

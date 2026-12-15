@@ -19,6 +19,11 @@ class ResponseStatistics(NamedTuple):
     control_means: np.ndarray
 
 
+class ResponseEvidence(NamedTuple):
+    sampling_variance: np.ndarray
+    pooled_control_variance: np.ndarray
+
+
 def log_normalize(raw_counts):
     counts = np.asarray(raw_counts, dtype=np.float64)
     if not np.isfinite(counts).all() or np.any(counts < 0) or np.any(counts != np.floor(counts)):
@@ -35,6 +40,15 @@ def aggregate_responses(screen, conditions, gene_columns):
 
 def aggregate_response_statistics(screen, conditions, gene_columns, *, all_control_batches=False):
     """Aggregate contrasts and retain the non-targeting control means."""
+    return _aggregate(screen, conditions, gene_columns, all_control_batches, evidence=False)[0]
+
+
+def aggregate_response_evidence(screen, conditions, gene_columns):
+    """Add marginal case and batch-specific control sampling moments to the existing contrasts."""
+    return _aggregate(screen, conditions, gene_columns, True, evidence=True)
+
+
+def _aggregate(screen, conditions, gene_columns, all_control_batches, evidence):
     batch_names = sorted(screen.controls_by_batch)
     batch_ids = {name: i for i, name in enumerate(batch_names)}
     condition_ids = {name: i for i, name in enumerate(conditions)}
@@ -51,6 +65,7 @@ def aggregate_response_statistics(screen, conditions, gene_columns, *, all_contr
     groups[control_cells] = n_conditions + cell_batch[control_cells]
 
     totals = np.zeros((n_conditions + n_batches, len(gene_columns)), dtype=np.float64)
+    squared_totals = np.zeros_like(totals) if evidence else None
     group_counts = np.zeros(n_conditions + n_batches, dtype=np.int64)
     matched_case_counts = np.zeros((n_conditions, n_batches), dtype=np.int64)
     row_block = screen.matrix.chunks[0] if screen.matrix.chunks else 1024
@@ -71,7 +86,11 @@ def aggregate_response_statistics(screen, conditions, gene_columns, *, all_contr
         order = np.argsort(kept_groups, kind="stable")
         sorted_groups = kept_groups[order]
         boundaries = np.r_[0, np.flatnonzero(np.diff(sorted_groups)) + 1]
-        totals[sorted_groups[boundaries]] += np.add.reduceat(normalized[order], boundaries, axis=0)
+        sorted_rows = normalized[order]
+        totals[sorted_groups[boundaries]] += np.add.reduceat(sorted_rows, boundaries, axis=0)
+        if evidence:
+            squared_totals[sorted_groups[boundaries]] += np.add.reduceat(
+                np.square(sorted_rows), boundaries, axis=0)
         group_counts += np.bincount(kept_groups, minlength=len(group_counts))
 
         kept_batches = cell_batch[start:stop][keep][retained]
@@ -90,5 +109,17 @@ def aggregate_response_statistics(screen, conditions, gene_columns, *, all_contr
     control_mean = totals[n_conditions:] / np.maximum(controls[:, None], 1)
     # Linear aggregation gives sum_b n_pb * (mean_pb - control_mean_b).
     delta = (totals[:n_conditions] - matched_case_counts @ control_mean) / counts[:, None]
-    return ResponseStatistics(delta, counts, matched_case_counts, batch_names, controls,
-                              skipped_cases, skipped_controls, control_mean)
+    stats = ResponseStatistics(delta, counts, matched_case_counts, batch_names, controls,
+                               skipped_cases, skipped_controls, control_mean)
+    if not evidence:
+        return stats, None
+    ss = np.maximum(squared_totals - np.square(totals) / np.maximum(group_counts[:, None], 1), 0)
+    group_variance = ss / np.maximum(group_counts[:, None] - 1, 1)
+    pooled_control = ss[n_conditions:].sum(axis=0) / max(int((controls - 1).clip(0).sum()), 1)
+    # Retain between-batch variation in marginal case moments as a conservative noise proxy.
+    case_variance = np.where(counts[:, None] > 1, group_variance[:n_conditions], pooled_control)
+    control_variance = np.where(controls[:, None] > 1, group_variance[n_conditions:], pooled_control)
+    batch_fractions = matched_case_counts / counts[:, None]
+    variance = case_variance / counts[:, None] + np.square(batch_fractions) @ (
+        control_variance / np.maximum(controls[:, None], 1))
+    return stats, ResponseEvidence(variance, pooled_control)

@@ -1,0 +1,28 @@
+{
+  "exploratory": true,
+  "primary": "length",
+  "error_scale": 0.018372124128709914,
+  "paired": {
+    "expr": true,
+    "wrong": true,
+    "matched": true,
+    "meanwrong": true
+  },
+  "sizing": {
+    "fixed40": false,
+    "pooled": false
+  },
+  "guards": {
+    "mae": true,
+    "top": true,
+    "signed": true
+  },
+  "eligible": false,
+  "default": "V4",
+  "bootstrap": 5000,
+  "seed": 20261214,
+  "draws": 10,
+  "roles": 6,
+  "queries": 620,
+  "rotations": 3
+}

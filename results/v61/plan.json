@@ -1,0 +1,38 @@
+{
+  "exploratory": true,
+  "anchor": "e555afc1d7b59cb9f910309e195e7486232df4d47fde4c57af2816c058cac2db",
+  "code": {
+    "common.py": "5fe72e32e33c22fc6183c928a03b776cc60a92e46093a1b51e21b38ce7c1b5a2",
+    "fit.py": "a4315fcdf3a82bd6b7eb60d9de21ba58d88d929229fe4ecd7f9cffa9c2280217",
+    "PLAN.md": "757008433e17f141c55dfb7d76c176cf9fc302aad9e0376480a4afecd7487af9"
+  },
+  "smoke": false,
+  "structure": "79c6b0ce79c980262f8288e084bdd85580b763c9aa37cc99bee39b11c2a24647",
+  "protocol": "b4d5ba789420025a05a431397f2c8e4175410db598b80103cc19422e01fbb39f",
+  "k": 16,
+  "alpha": 1,
+  "seed": 20261215,
+  "primary": "select",
+  "comparator": "scalar",
+  "required": [
+    "off",
+    "wrong",
+    "equal_norm"
+  ],
+  "methods": [
+    "off",
+    "full",
+    "scalar",
+    "select",
+    "equal_norm",
+    "shuffle",
+    "asym2",
+    "asym50"
+  ],
+  "folds": 5,
+  "roles": 6,
+  "rotations": 3,
+  "draws": 10,
+  "support": 20,
+  "reps": 100
+}

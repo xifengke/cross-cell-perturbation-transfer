@@ -1,6 +1,24 @@
 # 跨细胞系扰动迁移
 
-已知一个基因被抑制后，其他细胞系的表达发生了怎样的变化，再给少量目标细胞系的扰动测量，能不能预测同一扰动在目标系里的影响？这个项目用 CRISPRi 筛选数据预测群体平均表达变化 Δ。每个响应都在同批次内扣除非靶向对照，预测用留出扰动的 Δ MAE 评分。V3 还比较同一个基因在两种扰动下的变化差，检验模型能否保留扰动之间的区别。
+已知一个基因被抑制后，其他细胞系的表达发生了怎样的变化，能不能预测同一扰动在目标系里的影响？这个项目用 CRISPRi 筛选数据预测群体平均表达变化 Δ，分别比较只用目标系对照的零样本方案和提供少量目标系扰动测量的适配方案。每个响应都在同批次内扣除非靶向对照，评估包括 Δ MAE、Top-50 恢复率和扰动对差值 MAE。
+
+## V6 至 V6.2 在历史开发集上检验细胞系差异
+
+每个目标细胞系提供 20 条已知扰动响应时，配对信息能否帮助预测细胞系之间的差异？[V6](REPORT_V6.md) 比较了两种校正方式，[V6.1](REPORT_V61.md) 检查了响应的可重复性和变化幅度，[V6.2](REPORT_V62.md) 继续分析强变化基因的排名。
+
+在这组内部验证中，V6.2 主模型相对 V4 的平均绝对误差下降约 1.98%，前 50 名命中率提高约 0.31 个百分点。主模型对校正幅度的估计未能超过固定保留 40% 校正量的简单对照，未达到全部预设条件。**默认方案仍为 V4**。四个细胞系和历史开发数据已反复使用，以上差异还需要独立数据验证。
+
+[主结果](results/v62/full.csv) · [配对区间](results/v62/contrasts.csv) · [判定记录](results/v62/decision.json) · [离线核验和完整复现](REPRODUCTION.md)
+
+在项目根目录运行 `python verify_public.py`，只需 Python 和 NumPy 即可核验 V6 系列的文件指纹，复算 V6.2 汇总表及主要判定。离线交互图表可下载 [V6](REPORT_V6.html)、[V6.1](REPORT_V61.html) 和 [V6.2](REPORT_V62.html) 后在浏览器中打开。
+
+## V5 完整比较 CellularAI 的迁移组件
+
+V5 从原始矩阵估计逐基因效应不确定性，依次比较随机效应、对照相似度、来源质量、中心化、低秩残差和响应筛选。在沿用的 400 条和 200 条历史评估中，按源域验证选出的 V5 前段方法把零样本 Δ MAE 小幅降至 **0.054660 / 0.055610**，V4 为 0.054708 / 0.055663。完整流程的零样本误差更高。20 条适配时，完整流程相对 V4 的 Δ MAE 配对区间均跨零，项目主结果沿用 V4 计数加权岭。[V5 实验报告](REPORT_V5.md) · [消融和配对结果](results/v5_transfer/summary.csv) · [复现指南](REPRODUCTION.md)
+
+## V4 按扰动可靠性加权
+
+借鉴 2026 Virtual Cell Challenge 冠军团队 BioInsight AI Lab 的 CellularAI 方法 的证据加权思路，V4 用源系对照相似度和逐扰动细胞数合并实测响应，再用源域验证确定零样本收缩幅度。V2 的 400 条正式测试与 V3 的 200 条本地留出均已复评。两个面板上的零样本 Δ MAE 分别由「预测无变化」的 **0.057177 / 0.058026** 降到 **0.054708 / 0.055663**，主要改善来自幅度收缩。20 条适配时，在 Pearson 加权岭上加入细胞数权重也降低了 Δ MAE 和扰动对差值 MAE。细胞数加权在 HepG2 的零样本结果上有负收益。[V4 报告](REPORT_V4.md) · [配对汇总](results/v4_transfer/summary.csv) · [复现指南](REPRODUCTION.md)
 
 ## CPU 小样例
 
@@ -34,10 +52,12 @@ V3 在同四系、同数据版本上锁定了 **200 个本地留出扰动**和 *
 
 ## 完整复现与结果入口
 
-V1 需要 scPerturb v1.4 的 K562 essential 和 RPE1 H5AD，共约 2.8 GB。V2 和 V3 还需要 HepG2、Jurkat，四份共约 4.93 GB。将原始文件放入 `data/raw/` 后，本地准备脚本校验文件大小和 MD5，并生成正式响应缓存。V3 复用约 332 MB 的 V2 四系主缓存。[文件名与运行顺序](REPRODUCTION.md) · [数据归档](https://zenodo.org/records/13350497) · [四系缓存清单](data/multicell/manifest.json)
+V1 需要 scPerturb v1.4 的 K562 essential 和 RPE1 H5AD，共约 2.8 GB。完整复跑 V2 至 V6.2 还需要 HepG2、Jurkat，四份共约 4.93 GB。将原始文件放入 `data/raw/` 后，本地准备脚本校验文件大小和 MD5，并生成正式响应缓存。V3 和 V4 复用约 332 MB 的 V2 四系主缓存。V5 在此基础上从同版 H5AD 准备逐基因采样方差。[文件名与运行顺序](REPRODUCTION.md) · [数据归档](https://zenodo.org/records/13350497) · [四系缓存清单](data/multicell/manifest.json)
 
 | 内容 | 入口 |
 | --- | --- |
+| V5 CellularAI 组件比较 | [锁定规程](splits/v5_transfer.json) · [配对汇总](results/v5_transfer/summary.csv) · [重放核验](results/v5_transfer/verification.json) |
+| V4 方法和结果 | [锁定规程](splits/v4_transfer.json) · [配对汇总](results/v4_transfer/summary.csv) · [重放核验](results/v4_transfer/verification.json) |
 | 固定划分与适配清单 | [V1](splits/formal.json) · [V2](splits/multicell.json) · [V3](splits/v3.json) · [V3 事前锁定规程](splits/v3_holdout.json) |
 | V3 正式结果 | [逐系及合并误差](results/v3_holdout/summary.csv) · [逐扰动和扰动对评分](results/v3_holdout/scores.csv) · [失败案例](results/v3_holdout/failure_cases.csv) |
 | 复算记录 | [V1](results/stage4/reproduction.json) · [V2](results/v2_delivery/reproduction.json) · [V3](results/v3_holdout/verification.json) |

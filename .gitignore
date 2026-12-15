@@ -9,7 +9,7 @@ __pycache__/
 *.part
 *.npz
 
-# Publish only the two CPU fixtures and the metadata for the full caches.
+# Include CPU fixtures and the metadata for the full caches.
 !/fixtures/cpu/k562.npz
 !/fixtures/cpu/rpe1.npz
 /data/*
@@ -25,3 +25,8 @@ __pycache__/
 
 /results/cpu_demo/
 /results/replay/
+
+# Paired evaluation statistics for the offline checks
+!/results/v6_transfer/paired_scores.npz
+!/results/v61/*.npz
+!/results/v62/*.npz

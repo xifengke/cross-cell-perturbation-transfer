@@ -1,0 +1,10 @@
+{
+  "status": "verified",
+  "protocol_sha256": "2a00de315c8581452f6ceed9676d915fad7cb83f4e6f4f35c6ba6fb78d24e4f8",
+  "output_sha256": {
+    "scores.csv": "e423885e65a2fc212c01db1873e5612b75125bafbb325fb664249a30f1d1aa4e",
+    "pair_scores.csv": "59218491ae8afca34f9336034ade338e46ec8428a5404a7f691611c6f82eb2d3",
+    "prediction_seals.csv": "9eae607d49c098d5ba259d9963f381ca401fcd2e1174e38f9df7163d907ce347",
+    "summary.csv": "9e7edd996031beaa2c4a39e76b9b92a56eee79676ae491170cf2144aaa38e8c1"
+  }
+}

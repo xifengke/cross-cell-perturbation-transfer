@@ -1,0 +1,105 @@
+{
+  "procedure": "V6-A internal retrospective evaluation",
+  "data": {
+    "K562": {
+      "folds": "f5f357f5ff63fd508ef385e7eb0b233b02dfe30fca39267250d48326b7b2892d",
+      "prep": "d2628569a877bbd3e1ed51ea4c6592c0c3815f2a4b74ada1cf265a13ff01a950",
+      "raw_md5": "d8cba17576d1a8afc0f7d71b79cad0f7",
+      "line": "K562",
+      "n_controls": 10691,
+      "min_batch": 116,
+      "n_cases": 111565,
+      "min_case": 5,
+      "delta_check": 1.2446310619293466e-07
+    },
+    "RPE1": {
+      "folds": "f5f357f5ff63fd508ef385e7eb0b233b02dfe30fca39267250d48326b7b2892d",
+      "prep": "d2628569a877bbd3e1ed51ea4c6592c0c3815f2a4b74ada1cf265a13ff01a950",
+      "raw_md5": "cc7f1ec50aeb3a3e1b4a6cfa713d80fa",
+      "line": "RPE1",
+      "n_controls": 11485,
+      "min_batch": 119,
+      "n_cases": 70245,
+      "min_case": 3,
+      "delta_check": 1.5213693119187077e-07
+    },
+    "HepG2": {
+      "folds": "f5f357f5ff63fd508ef385e7eb0b233b02dfe30fca39267250d48326b7b2892d",
+      "prep": "d2628569a877bbd3e1ed51ea4c6592c0c3815f2a4b74ada1cf265a13ff01a950",
+      "raw_md5": "af2be47f7477cf32fa6e4bec1c6a4868",
+      "line": "HepG2",
+      "n_controls": 4976,
+      "min_batch": 5,
+      "n_cases": 43381,
+      "min_case": 2,
+      "delta_check": 1.8326791551004362e-07
+    },
+    "Jurkat": {
+      "folds": "f5f357f5ff63fd508ef385e7eb0b233b02dfe30fca39267250d48326b7b2892d",
+      "prep": "d2628569a877bbd3e1ed51ea4c6592c0c3815f2a4b74ada1cf265a13ff01a950",
+      "raw_md5": "d8b05d00bfbd686d37ffdd4293bc6c8c",
+      "line": "Jurkat",
+      "n_controls": 12013,
+      "min_batch": 39,
+      "n_cases": 75007,
+      "min_case": 2,
+      "delta_check": 1.536467442164735e-07
+    }
+  },
+  "design": "f5f357f5ff63fd508ef385e7eb0b233b02dfe30fca39267250d48326b7b2892d",
+  "seal": "e555afc1d7b59cb9f910309e195e7486232df4d47fde4c57af2816c058cac2db",
+  "code": {
+    "case_study.py": "3bd4c8c11a7e5e990537ba065d90429d97c14a4ed798a2e77d2a79e4ef495740",
+    "metrics.py": "c8f50ac98a4643fe3306a360e46b2b8d4d1ed6a549a989d1ad2f62b7403de4bb",
+    "model.py": "3288894d6493252cf3e67bbf376fc69084035a9c3984757b7b7ecf28e96f6c1c",
+    "predict.py": "7bb1e89f27bb36c1a8a8acc57be9233c112986ad7473fa8a935c6003873d6c45",
+    "prepare.py": "d2628569a877bbd3e1ed51ea4c6592c0c3815f2a4b74ada1cf265a13ff01a950",
+    "protocol.py": "cdf3e9ce082e2abc8416a62569f6707b0bfa071974558f0a69419f38a8609a95",
+    "score.py": "3e19ee680fc1048df2e4cd13903eefa27e1efeb87f8c0539b07b0998f5bb7769",
+    "summary.py": "1104a0b309eaa4857da58834d6d034a001865e2a439ec4e72809a3bbef8feb17",
+    "test_model.py": "f92487d7647f68899e3af479fd5bc1c39bd2bfa241698f3679cf9d340358b4c1",
+    "test_scoring.py": "ee528a6704908fe985f00f31db356a3eb72316969e37f52c8bd4fc1d72929bcb",
+    "__init__.py": "b590477dbe2142cf6e97d6f5142d0aeeef8b1da00ebe3dce16ab8dbbadda49ca"
+  },
+  "files": {
+    "paired_scores.npz": "ae1164403aa8c750d232a440edb15a61943c0297103cba321790476a9a742928",
+    "protocol.json": "357bf93fce78ba80786e80e5835f189af42f384a227eaaf56c3fa62be3f319e5",
+    "sealed.json": "e555afc1d7b59cb9f910309e195e7486232df4d47fde4c57af2816c058cac2db",
+    "assessment.json": "fcd723c24d61475e78daff0aacb6233e89f49bdab2c243db264e844d00efc9f3",
+    "reliability.json": "1d873ca9f855859c6b5a7cb0d9f372694314aa701a77f0cd1caea2b21910e4a1",
+    "comparisons.csv": "fd4881cbe1a1c3859d7a5f99bef7a6b018eba77865ca7efba0e71f8c24273549",
+    "target_pairs.csv": "e89e73f7a97588398d6a54cdd7623267892c28b97f032fab7eaa002d99b6b7f8",
+    "seeds.csv": "ee6d7ccd421aa3c4995e63cfe26a6788cc6f1c4503e9cbe730c8bd3c8cfdc5a8",
+    "full_response.csv": "d50ec18144083bb384f49b41c97c1d14ff409473a77bea5e7f79e1aef127b3a0",
+    "vs_v4.csv": "f93dca1bdf2481ac4306b44ccbf0a4fd40ca5e7bd855bde3dfaea69c08c8bfcc",
+    "influence.csv": "1f10c2f8361fc97dd5dfdd87a380048ff4e0526b0552ba52c777c2d0f33896bf",
+    "stability.csv": "133001e97b6ee35af937efdfa0785cb6b682db8a73d05361c4aec54a0c605ce5",
+    "strata.csv": "717d370818c8e6d8dc1cef783568afc7e77e3577aa11a46a9d406949411daad2"
+  },
+  "null_mse": 0.01837212412870991,
+  "draws": 5000,
+  "seed": 20261214,
+  "small_gem_invalid": 0,
+  "zero_shot_null": 0.020364046283226807,
+  "zero_shot_r": {
+    "equal": 0.0,
+    "v4": -3.2976844572444392e-19,
+    "prog": 3.0491508740002097e-05,
+    "expr": 6.177472878045212e-05,
+    "ab": 0.00011694237720175989,
+    "sdgain": 5.625876884964468e-05,
+    "v5": -2.6861902920709125e-06,
+    "shuffled": -2.63478029733347e-05
+  },
+  "stability_mean": [
+    0.8070613790758114,
+    0.5969999999999999,
+    0.8060436858522394
+  ],
+  "angle_mean": [
+    9.77642073600951,
+    15.053714271320613,
+    23.721697467523864,
+    53.715688879948715
+  ]
+}

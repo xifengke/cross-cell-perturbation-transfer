@@ -1,0 +1,17 @@
+{
+  "registered_checks": {
+    "select_vs_scalar": false,
+    "select_vs_off": false,
+    "select_vs_wrong": true,
+    "select_vs_equal_norm": false
+  },
+  "eligible": false,
+  "error_scale": 0.018372124128709914,
+  "guard": false,
+  "mean_gate": 0.7537149369080264,
+  "zero_gate_fraction": 0.04138888888888889,
+  "n_subjects_per_prediction": 20,
+  "n_distinct_queries": 620,
+  "bootstrap": 5000,
+  "prior": "frozen AB plus target intercept"
+}

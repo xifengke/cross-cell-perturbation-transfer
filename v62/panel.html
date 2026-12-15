@@ -1,0 +1,81 @@
+<section id="compare" aria-label="六种细胞系组合的对照实验">
+<style>
+#compare{margin:1.5rem 0;padding:1.2rem;border:1px solid #cbdfe1;background:#f5faf9;border-radius:8px}
+#compare h3{margin:0 0 .4em;font-size:1.14rem}
+#compare select{color:#132d48;border:1px solid #b5cbce;font:inherit;background:#fff;padding:.4em .8em;border-radius:5px;width:100%}
+#compare .pickers{display:grid;grid-template-columns:1fr 1fr;gap:.8em;margin:1em 0}
+#compare label{font-size:.9rem;font-weight:600}
+#compare small{color:#476374;display:block;font-size:.87rem;margin:.4em 0}
+#compare .matrix{display:grid;grid-template-columns:1fr 1.1fr 1.1fr;gap:5px;font-size:.88rem;align-items:stretch;text-align:center;margin:1em 0}
+#compare .matrix>div{display:flex;align-items:center;justify-content:center;padding:.4rem .15rem;flex-direction:column}
+#compare .matrix b{font-size:clamp(1rem,3.2vw,1.44rem);font-variant-numeric:tabular-nums}
+#compare .matrix .cell{background:white;border:1px solid #c9dbe2;border-radius:6px}
+#compare .cell.winner{color:#00635b;border-color:#00776e;background:#e0f4ee}
+#compare .row{display:grid;grid-template-columns:7.8em 1fr 6em;align-items:center;gap:.6em;font-size:.91rem;line-height:1.7}
+#compare .row b{text-align:right;font-variant-numeric:tabular-nums}#compare .bar{height:9px;position:relative;background:#dee9e9}
+#compare .bar:after{content:"";position:absolute;left:50%;width:1px;background:#627b8b;top:-3px;bottom:-3px}
+#compare .bar span{height:100%;position:absolute}
+@media(max-width:550px){#compare{padding:.85rem}#compare .pickers{grid-template-columns:1fr}#compare .row{font-size:.78rem;grid-template-columns:7em 1fr 5em}}
+</style>
+<h3>动手比较两套基础预测</h3>
+<small>选择一组目标细胞和指标。先看同一行里换长度的影响，再看同一列里换方向的影响。</small>
+<div class="pickers">
+<label>目标细胞系<select id="role"></select></label>
+<label>观察指标<select id="measure">
+<option value="top">前 50 名命中率 ↑</option><option value="signed">升降方向也正确 ↑</option>
+<option value="coverage">两半重复变化覆盖率 ↑</option><option value="mae">平均绝对误差 ↓</option>
+<option value="pearson">Pearson 相关系数 ↑</option><option value="gain">相对 E 的剩余误差改善 ↑</option>
+</select></label>
+</div>
+<div aria-live="polite">
+<div class="matrix">
+<div>方向 × 长度</div><div>原始长度 E</div><div>收缩后长度 P</div>
+<div>原方向 E</div><div class="cell" data-id="expr"></div><div class="cell" data-id="e_dir_p_len"></div>
+<div>收缩后方向 P</div><div class="cell" data-id="p_dir_e_len"></div><div class="cell" data-id="proj"></div>
+</div>
+<small id="choice"></small>
+<h3 style="margin-top:1.2em">加入校正后，和 E 相比怎样？</h3>
+<div id="bars"></div><small id="caption"></small>
+</div>
+<script>
+(()=>{
+const data=__RESULTS__;
+const $=id=>document.getElementById(id);
+const role=$('role'), measure=$('measure');
+data.forEach((p,i)=>role.add(new Option(p.label,i)));
+const names={length:'按查询定幅',fixed40:'固定 40%',pooled:'按清单定幅',v4:'V4',proj:'收缩基线 P'};
+function refresh(){
+ const panel=data[Number(role.value)],key=measure.value;
+ const pct=['top','signed','coverage'].includes(key),dec=pct?3:key==='mae'?6:4;
+ const sign=key==='mae'?-1:1;
+ const value=k=>panel.values[k][key];
+ const cells=Array.from(document.querySelectorAll('#compare .cell'));
+ const best=Math.max(...cells.map(c=>sign*value(c.dataset.id)));
+ for(const c of cells){
+   const v=value(c.dataset.id), b=document.createElement('b');
+   b.textContent=v.toFixed(dec)+(pct?'%':'');
+   c.replaceChildren(b);
+   c.classList.toggle('winner',Math.abs(v*sign-best)<1e-10);
+ }
+ $('choice').textContent='绿色标出这四种组合里均值最好的一项。每格保留相同的目标支持均值。';
+ const diff=k=>sign*(value(k)-value('expr'));
+ const den=Math.max(1e-12,...Object.keys(names).map(k=>Math.abs(diff(k))));
+ const bars=$('bars');bars.replaceChildren();
+ for(const [k,n] of Object.entries(names)){
+   const v=diff(k),s=45*Math.abs(v)/den;
+   const row=document.createElement('div'); row.className='row';
+   const label=document.createElement('span');label.textContent=n;
+   const bar=document.createElement('div');bar.className='bar';
+   const fill=document.createElement('span');
+   fill.style.cssText='left:'+(v>=0?50:50-s)+'%;width:'+s+'%;background:'+(v>=0?'#00776e':'#b44e2a');
+   bar.append(fill);
+   const num=document.createElement('b');num.textContent=(v>0?'+':'')+v.toFixed(dec);
+   row.append(label,bar,num);bars.append(row);
+ }
+ const unit=pct?'百分点':key==='mae'?'平均绝对误差的减少量':key==='gain'?'统一误差单位':'相关系数差';
+ $('caption').textContent='右侧为改善，左侧为退步。单位为'+unit+'。条形长度按当前选择缩放，只比较同一画面。各组合共享数据，图中展示均值。';
+}
+role.onchange=refresh;measure.onchange=refresh;refresh();
+})();
+</script>
+</section>

@@ -1,0 +1,108 @@
+{
+  "scope": "Retrospective evaluation on two historical panels from the same four lines",
+  "input_sha256": {
+    "splits/multicell.json": "39acd915aa72ef98f55724cf893c397b00ebb5ce1022da34e9c351f18fe56def",
+    "splits/v3.json": "2289a136752a0780ef2ec71a9aac509deba78f28d4e4e30aa9e811b1bad03234",
+    "splits/v3_holdout.json": "361a53043c54ace53551cb34002acae665c3c3b573c33157841863a80293b514",
+    "evaluate_v4_transfer.py": "e2d1b157fc9e19d9fdd091e800cba68f980180645043ba4cd4e96fd46cb20d5f"
+  },
+  "panels": {
+    "v2_formal": {
+      "conditions": 400,
+      "pairs": "adjacent V2 locked IDs"
+    },
+    "v3_local": {
+      "conditions": 200,
+      "pairs": "V3 locked B-C pairs"
+    }
+  },
+  "budget": 20,
+  "scale_grid": [
+    0.0,
+    0.05,
+    0.1,
+    0.15,
+    0.2,
+    0.25,
+    0.3,
+    0.35,
+    0.4,
+    0.45,
+    0.5,
+    0.55,
+    0.6,
+    0.65,
+    0.7,
+    0.75,
+    0.8,
+    0.85,
+    0.9,
+    0.95,
+    1.0
+  ],
+  "count_factor": "clip(sqrt(source_case_count / within-condition source median), 0.5, 2)",
+  "scales": {
+    "K562": {
+      "equal": {
+        "scale": 0.3,
+        "source_validation_mae": 0.05730808270290632
+      },
+      "pearson": {
+        "scale": 0.3,
+        "source_validation_mae": 0.05723795566186296
+      },
+      "count_weighted": {
+        "scale": 0.3,
+        "source_validation_mae": 0.057175035723391464
+      }
+    },
+    "RPE1": {
+      "equal": {
+        "scale": 0.25,
+        "source_validation_mae": 0.04983777823704988
+      },
+      "pearson": {
+        "scale": 0.3,
+        "source_validation_mae": 0.049777141357317256
+      },
+      "count_weighted": {
+        "scale": 0.3,
+        "source_validation_mae": 0.04971172568162143
+      }
+    },
+    "HepG2": {
+      "equal": {
+        "scale": 0.25,
+        "source_validation_mae": 0.051494875782846374
+      },
+      "pearson": {
+        "scale": 0.3,
+        "source_validation_mae": 0.05145799768477043
+      },
+      "count_weighted": {
+        "scale": 0.3,
+        "source_validation_mae": 0.051375283712506443
+      }
+    },
+    "Jurkat": {
+      "equal": {
+        "scale": 0.3,
+        "source_validation_mae": 0.05319245318812663
+      },
+      "pearson": {
+        "scale": 0.3,
+        "source_validation_mae": 0.05318866200574022
+      },
+      "count_weighted": {
+        "scale": 0.3,
+        "source_validation_mae": 0.05317999227764766
+      }
+    }
+  },
+  "context_strength": {
+    "K562": 16,
+    "RPE1": 16,
+    "HepG2": 16,
+    "Jurkat": 1
+  }
+}

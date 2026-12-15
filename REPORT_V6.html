@@ -1,0 +1,409 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>V6 双目标内部验证 · 首轮结果</title><style>*{box-sizing:border-box}
+:root{color-scheme:light;--ink:#15343c;--green:#086654;--rust:#a34b21;--muted:#526970;--rule:#d5dfdd;--bg:#f5f7f4}
+body{margin:0;color:var(--ink);font:16.5px/1.86 "Segoe UI","Microsoft YaHei UI",system-ui,sans-serif;overflow-wrap:anywhere;font-variant-numeric:tabular-nums;background:#fff}
+a{color:var(--green);text-underline-offset:.22em;text-decoration-thickness:1px}
+a:hover{text-decoration-thickness:2px}
+:focus-visible{outline:3px solid #c05a27;outline-offset:3px}
+.wrap{width:min(1230px,94%);margin:0 auto;display:grid;grid-template-columns:205px minmax(0,1fr);gap:clamp(24px,4vw,65px)}
+main{min-width:0;padding:50px 0 80px;max-width:935px}
+nav{align-self:start;position:sticky;top:16px;max-height:95vh;overflow:auto;padding:28px 14px 22px 6px;font-size:14px}
+nav b{display:block;border-top:4px solid var(--green);padding:12px 0;border-bottom:1px solid var(--rule);margin-bottom:9px;letter-spacing:.06em}
+nav a{display:flex;align-items:center;gap:12px;text-decoration:none;padding:7px 0;line-height:1.5}
+nav a span{font:12px Consolas,monospace;color:#59766e}
+nav .fresh{color:var(--rust);font-weight:700;border-bottom:1px solid var(--rule);margin-bottom:6px;padding-bottom:13px}
+nav a:hover,nav a.active{font-weight:bold;text-decoration:underline}
+h1,h2,h3,.happ{line-height:1.4;text-wrap:balance;scroll-margin-top:25px}
+h1{font-size:clamp(28px,3.3vw,43px);margin:0 0 18px;font-family:"Noto Serif SC","Songti SC","SimSun",serif;letter-spacing:.01em}
+main>p:first-of-type{font-size:14px;color:var(--muted);margin:0 0 1.35em}
+main>p:nth-of-type(2){font-size:18.5px}
+h2,.happ{font-size:clamp(22px,2.1vw,29px);margin:2.6em 0 .8em;padding:1em 0 0;border-top:2px solid var(--green)}
+h3{font-size:21px;color:var(--green);margin:1.85em 0 .5em}
+p{margin:.8em 0}li{margin:.8em 0}ul,ol{padding-left:1.45em}
+strong{color:#0a554b}
+.scroll{overflow:auto;max-width:100%;margin:1.25em 0 1.5em;border:1px solid var(--rule);scrollbar-color:#80a29d #ecf1f0}
+table{width:100%;font-size:14.4px;line-height:1.58;border-spacing:0}
+td,th{min-width:90px;padding:11px 13px;text-align:left;vertical-align:top;border-bottom:1px solid var(--rule);word-break:normal;overflow-wrap:normal}
+td:first-child{min-width:123px;font-weight:600}
+td:has(a){min-width:175px}
+tbody tr:nth-child(even){background:#f3f7f6}
+th{background:#164740;color:white;font-weight:600}
+td.num,th.num{text-align:right;white-space:nowrap}
+tbody tr:last-child td{border-bottom:none}
+tbody tr:hover{background:#e0efe9}
+blockquote,pre{margin:1.1em 0;background:#f2f6f4;padding:.7em 1.2em;overflow:auto;border-left:3px solid #449486}
+blockquote p{margin:0}
+code{font: .91em/1.7 Consolas,monospace;background:#f1f5f3;overflow-wrap:anywhere}
+pre{font-size:14px}pre code{background:none}
+details{margin:20px 0}summary{cursor:pointer;font-weight:600;color:var(--green);border:1px solid var(--rule);padding:10px 16px}
+figure{margin:32px 0 28px;background:var(--bg);padding:clamp(17px,2.4vw,30px);border-top:3px solid #1a695b}
+figure h3{margin:0 0 5px;font-size:20px;color:var(--ink)}
+.note,figcaption{font-size:14px;color:var(--muted);line-height:1.7}
+.band{display:flex;justify-content:space-between;font-size:13px;gap:10px;align-items:baseline;margin-bottom:8px;color:#48615f}
+.barline{display:grid;grid-template-columns:130px minmax(30px,1fr) 58px;gap:12px;align-items:center;margin:.85em 0;font-size:15px}
+.track{height:16px;background:#dfe8e4;position:relative}
+.track i{display:block;height:100%;background:#157a69}
+.barline:last-child i{background:#b25827}
+.barline b{text-align:right}
+.plot{margin:14px 0 17px}
+label{font-weight:bold;color:#184e44}
+select{max-width:100%;font:inherit;font-size:14px;padding:.3em .5em;background:white;border:1px solid #8aa59d;color:#123535}
+#choice{display:none}
+.extras{font-size:15px}
+.back{display:inline-block;margin:1em 0}
+.overflow-mark{display:block;font-size:12px;color:#496962;padding:0 0 6px}.overflow-mark[hidden]{display:none}
+@media (max-width:950px){
+.wrap{display:block;width:min(93%,860px)}
+nav{position:static;display:flex;gap:6px 18px;flex-wrap:wrap;max-height:none;font-size:13px;padding:20px 0 14px;border-bottom:1px solid var(--rule)}
+nav b{display:none}nav a,nav .fresh{padding:0;margin:0;border:none;gap:6px}main{padding-top:25px}
+}
+@media(max-width:570px){.wrap{width:91%}body{font-size:15.5px}nav{gap:7px 12px}nav a span{display:none}main>p:nth-of-type(2){font-size:16.5px}.barline{font-size:13px;grid-template-columns:88px minmax(20px,1fr) 42px;gap:6px}.note,figcaption{font-size:13px}.track{height:12px}.band{flex-wrap:wrap}td,th{padding:9px 10px}td:first-child{min-width:104px}td:not(.num){min-width:128px}table{font-size:14px}h3{font-size:19px}h1{font-family:inherit}.scroll{margin-top:0}}
+@media print{nav,#choice,.overflow-mark,summary,.back{display:none!important}.wrap{display:block;width:100%}main{max-width:none;padding:0}body{font-size:10pt}table{font-size:8pt}td,th,td:first-child,td:has(a){min-width:0;padding:5px;white-space:normal!important;overflow-wrap:anywhere}pre{white-space:pre-wrap;font-size:8pt}h2,h3{break-after:avoid}figure,tr{break-inside:avoid}.scroll{overflow:visible}*{print-color-adjust:exact}}h1{font-size:clamp(26px,3vw,40px)}h2{margin-top:1.6em}img{max-width:100%;height:auto}#figure{display:block;margin-top:24px;border:1px solid var(--rule)}td.num{min-width:60px}nav{padding-right:0}@media print{#figure{break-inside:avoid}}</style></head><body><div class="wrap"><nav aria-label="章节目录"><b>V6　首轮结果</b><a href="#section"><span>00</span>实验结论</a><a class="fresh" href="#figure"><span>↳</span>图解结果</a><a href="#s1"><span>01</span>任务与模型</a><a href="#s2"><span>02</span>主要结果</a><a href="#s3"><span>03</span>误差拆解</a><a href="#s4"><span>04</span>强基线和全谱</a><a href="#s5"><span>05</span>五基因案例</a><a href="#s6"><span>06</span>核验与下一步</a></nav><main><h1 id="section">20 条配对观测能预测细胞特异性差异吗？</h1>
+<p><strong>V6 · 首轮开发集实验</strong>　｜　2026 年 12 月 14 日　｜　A1 主模型，A2 预定对照</p>
+<p><strong>结论是两种校正都暂不替换 V4。</strong> 每个目标看 20 条配对观测后，A1 的剩余双差平方误差比关闭校正高 0.252%，A2 高 0.141%。A2 确实胜过错配，但这个比较只能说明题号对它有帮助。关闭校正时误差更低。四个方向各自调节的主假设没有通过本轮检验。</p>
+<p>这份结论只覆盖本次四种筛选环境、已有扰动在其他细胞系的迁移和本轮方法。620 个 ID 都是历史开发数据。未调用历史验证或正式评测组做本轮评分，未改变旧数据分区。所有区间都是内部、条件于本次拟合的估计。</p>
+<a href="results/v6_transfer/finding.png" id="figure" title="打开原图"><img src="results/v6_transfer/finding.png" alt="两种校正的主比较与误差拆解" /></a>
+<h2 id="s1">01　究竟考了哪一道题</h2>
+<p>设两种目标细胞是甲和乙，p、q 是两个不同的扰动。每个 Δ 含 6,642 个基因的表达变化，按项目原口径对共同基因轴归一化，在 GEM 组内相减并按细胞数加权。先对甲乙相减，再比较两种扰动，就得到了双差。</p>
+<blockquote>
+<p>I = [Δ(甲,p) − Δ(乙,p)] − [Δ(甲,q) − Δ(乙,q)]</p>
+</blockquote>
+<p>固定的细胞背景偏移会消失，但即使甲的反应总是乙的两倍，I 也可能很大。因此再遮去 p 和 q 的直接靶点，并减去两源对两扰动的四条响应及甲乙支持均值能够线性拼出的部分。余量叫 R。真实值与预测共用同一投影，方向仅由源数据和已允许的支持观测决定。它排除了指定的简单解释，也会消去部分真实生物信号。</p>
+<p><strong>关闭新增校正</strong>时，保留每个目标自己的支持均值和一条共享斜率。其双差只含源平均响应之差，投影后 R 恒为零。它仍给出完整 Δ 预测。<strong>错配</strong>保留相同 20 份实测和常规预测，只打乱支持响应的题号。两个目标共用一个排列，保留甲乙之间的关系。每份清单做 100 次无固定点排列，先逐次评分再平均。</p>
+<h3 id="section-2">怎样拟合</h3>
+<p>用两个源在该折 496 条训练扰动上的平均响应逐基因中心化，提取前四个右奇异方向，组成 V。设 x 为查询的两源平均响应，d 为 x 减本清单的源均值。t 的预测包含目标均值、常规斜率 α 及新增变换 B。</p>
+<blockquote>
+<p>ŷₜ = ȳₜ + αₜ d + V Bₜ Vᵀ d</p>
+</blockquote>
+<p>A1 的 B 是对角矩阵，新增 4 个系数。A2 的 B 是完整矩阵，新增 16 个系数。代码用行向量，存的是上述 B 的转置。两种模型各自拟合一个目标，预测时不交换目标实测。</p>
+<p>把 20 条支持构成 190 个差值，投影时仅剔除两源在对应两题上的四条响应。令 r 是目标差值的剩余部分，H 是各调节项经同样投影后的设计矩阵，b 是新增系数。最小化 Σ‖r−Hb‖² + λ‖b‖²。令 A = ΣHᵀH，固定 λ 为 A 的迹除以新增系数个数。所有错配重复使用源端几何信息，分别求解。190 个差值共享支持记录，不能当成 190 份独立数据。</p>
+<h2 id="s2">02　主比较为什么没过</h2>
+<p>先确认实测能否重复。把同一条件下的细胞分成两半，各自用互斥评分对照计算 R。两半每基因交叉内积平均 0.005459，95% 条件区间 [0.004978, 0.005966]。另用五份对照做专用检查，未扰动伪双差的内积为 0.00000042，区间跨零。真实减伪对照为 0.005484，区间 [0.005001, 0.005994]。说明这套读数有同一筛选内可重复的成分。仍可能包含批次、组成和共同测量偏差。</p>
+<p>主比较采用每基因平方误差之差。关闭校正的平均损失是 <strong>0.01837212</strong>。为了方便阅读，下面把这个值定为 100。表内每个数都用同一个固定分母。<strong>正值代表候选降低了误差，负值代表误差变大。</strong> 区间也用相同分母换算。它们不能换算为学到了百分之几的生物机制。</p>
+<small class="overflow-mark" hidden>可左右滑动查看整张表</small><div class="scroll" tabindex="0" role="region" aria-label="表 1"><table>
+<thead>
+<tr>
+<th>候选与比较对象</th>
+<th style="text-align: right;">平均改善</th>
+<th style="text-align: right;">95% 条件区间</th>
+<th>判断</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>A1 对关闭校正</td>
+<td class="num" style="text-align: right;">−0.252</td>
+<td style="text-align: right;">[−0.380, −0.151]</td>
+<td>主方法未通过</td>
+</tr>
+<tr>
+<td>A1 对随机错配</td>
+<td class="num" style="text-align: right;">−0.129</td>
+<td style="text-align: right;">[−0.246, −0.035]</td>
+<td>正确配对反而更差</td>
+</tr>
+<tr>
+<td>A1 对相近强度内错配</td>
+<td class="num" style="text-align: right;">+0.057</td>
+<td style="text-align: right;">[−0.056, +0.166]</td>
+<td>不确定</td>
+</tr>
+<tr>
+<td>A2 对关闭校正</td>
+<td class="num" style="text-align: right;">−0.141</td>
+<td style="text-align: right;">[−0.298, −0.008]</td>
+<td>未通过</td>
+</tr>
+<tr>
+<td>A2 对随机错配</td>
+<td class="num" style="text-align: right;">+0.171</td>
+<td style="text-align: right;">[+0.013, +0.317]</td>
+<td>有配对信息迹象</td>
+</tr>
+<tr>
+<td>A2 对相近强度内错配</td>
+<td class="num" style="text-align: right;">+0.352</td>
+<td style="text-align: right;">[+0.202, +0.511]</td>
+<td>同方向</td>
+</tr>
+<tr>
+<td>A2 对 A1</td>
+<td class="num" style="text-align: right;">+0.111</td>
+<td style="text-align: right;">[+0.009, +0.216]</td>
+<td>次要比较，不能更换主方法</td>
+</tr>
+</tbody>
+</table></div>
+<p>主判据要求正确配对同时胜过错配和关闭校正。A1 两项都没通过，A2 只通过一项。减少预算到 5、10 条也没有逆转。按 5、10、20 条排序，A1 相对关闭校正的改善为 −0.443、−0.345、−0.252，A2 为 −0.760、−0.349、−0.141。各预算按清单前缀计算，评分模板随预算改变。这组点估计不足以推出继续增加样本就一定会跨过零。</p>
+<h3 id="section-4">是不是某个细胞系特别难</h3>
+<small class="overflow-mark" hidden>可左右滑动查看整张表</small><div class="scroll" tabindex="0" role="region" aria-label="表 2"><table>
+<thead>
+<tr>
+<th>同时留出的目标</th>
+<th style="text-align: right;">A1 对关闭校正</th>
+<th style="text-align: right;">A2 对关闭校正</th>
+<th style="text-align: right;">A2 对错配</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>K562 / RPE1</td>
+<td class="num" style="text-align: right;">−0.444</td>
+<td class="num" style="text-align: right;">−0.148</td>
+<td class="num" style="text-align: right;">+0.207</td>
+</tr>
+<tr>
+<td>K562 / HepG2</td>
+<td class="num" style="text-align: right;">−0.258</td>
+<td class="num" style="text-align: right;">−0.065</td>
+<td class="num" style="text-align: right;">+0.190</td>
+</tr>
+<tr>
+<td>K562 / Jurkat</td>
+<td class="num" style="text-align: right;">−0.008</td>
+<td class="num" style="text-align: right;">−0.112</td>
+<td class="num" style="text-align: right;">+0.007</td>
+</tr>
+<tr>
+<td>RPE1 / HepG2</td>
+<td class="num" style="text-align: right;">−0.137</td>
+<td class="num" style="text-align: right;">−0.034</td>
+<td class="num" style="text-align: right;">+0.437</td>
+</tr>
+<tr>
+<td>RPE1 / Jurkat</td>
+<td class="num" style="text-align: right;">−0.482</td>
+<td class="num" style="text-align: right;">−0.459</td>
+<td class="num" style="text-align: right;">−0.121</td>
+</tr>
+<tr>
+<td>HepG2 / Jurkat</td>
+<td class="num" style="text-align: right;">−0.183</td>
+<td class="num" style="text-align: right;">−0.027</td>
+<td class="num" style="text-align: right;">+0.305</td>
+</tr>
+</tbody>
+</table></div>
+<p>六对都没有胜过关闭校正。按种子先汇总，A1 在十份清单中没有一份胜出，A2 有两份。逐次删去一道题，A1 和 A2 总体增益仍均为负。按源覆盖、响应长度和最近支持相似度作高低分层，A1 在各层的平均改善仍为负。</p>
+<p>A1 换成循环错开一题的查询配对时为 −0.228。另加八个对照标准差比例方向后为 −0.242。评分端去掉 HepG2 的第 21、36 小组并重新加权后为 −0.252，仍可计分全部题目。这项敏感性检查保留原有预测和支持集。分层和补充比较均用于解释，未做多重检验校正。</p>
+<h2 id="s3">03　方向有没有猜对</h2>
+<p><strong>这是看到主结果后追加的诊断。</strong> 保持封存预测不变，把平方误差改善写成两项。第一项同时取决于方向与长度，单独看它不能当成相关系数。</p>
+<blockquote>
+<p>对 R=0 的改善 = 2〈预测 R，实测 R〉 − ‖预测 R‖²</p>
+</blockquote>
+<small class="overflow-mark" hidden>可左右滑动查看整张表</small><div class="scroll" tabindex="0" role="region" aria-label="表 3"><table>
+<thead>
+<tr>
+<th>方法</th>
+<th style="text-align: right;">两倍内积</th>
+<th style="text-align: right;">预测平方长度</th>
+<th style="text-align: right;">净改善</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>A1</td>
+<td class="num" style="text-align: right;">+0.015</td>
+<td class="num" style="text-align: right;">0.267</td>
+<td class="num" style="text-align: right;">−0.252</td>
+</tr>
+<tr>
+<td>A1 错配</td>
+<td class="num" style="text-align: right;">+0.0005</td>
+<td class="num" style="text-align: right;">0.124</td>
+<td class="num" style="text-align: right;">−0.123</td>
+</tr>
+<tr>
+<td>A2</td>
+<td class="num" style="text-align: right;">+0.320</td>
+<td class="num" style="text-align: right;">0.460</td>
+<td class="num" style="text-align: right;">−0.141</td>
+</tr>
+<tr>
+<td>A2 错配</td>
+<td class="num" style="text-align: right;">−0.016</td>
+<td class="num" style="text-align: right;">0.296</td>
+<td class="num" style="text-align: right;">−0.312</td>
+</tr>
+</tbody>
+</table></div>
+<p>A1 两倍内积的区间为 [−0.044, +0.079]，没有足够证据说明它在剩余空间内指向正确方向。A2 的区间为 [+0.208, +0.440]，但平方长度的代价更高。这里说的是总体代价过大，个别基因或模块仍可能被低估。</p>
+<p><strong>为什么不直接把 A2 缩小再宣布成功？</strong> 就算事后允许用所有答案选择一个全局倍率，改善也至多为 0.320²/(4 × 0.460) ≈ 0.055 个单位。这个上界只适用于同一批预测乘同一个数。它远小于下节简单对照表达调节的 +0.287。这个计算使用了已见答案，没有把它当成新模型分数，也没有据此改动参数。</p>
+<h2 id="s4">04　和旧方法及文献基线的比较</h2>
+<small class="overflow-mark" hidden>可左右滑动查看整张表</small><div class="scroll" tabindex="0" role="region" aria-label="表 4"><table>
+<thead>
+<tr>
+<th>方法</th>
+<th style="text-align: right;">相对关闭校正的 R 改善</th>
+<th>说明</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>只调基础表达</td>
+<td class="num" style="text-align: right;">+0.287</td>
+<td>仅用源响应与目标对照。互换两目标对照后 −0.634，分层打乱后 −0.160</td>
+</tr>
+<tr>
+<td>只调对照标准差</td>
+<td class="num" style="text-align: right;">+0.192</td>
+<td>检测尺度解释仍值得重视</td>
+</tr>
+<tr>
+<td>上轮共同模式</td>
+<td class="num" style="text-align: right;">+0.055</td>
+<td>未中心化源均值的前 16 个方向</td>
+</tr>
+<tr>
+<td>基础表达调节加共同模式</td>
+<td class="num" style="text-align: right;">+0.423</td>
+<td>本轮同一六方向评分下的有力参照</td>
+</tr>
+<tr>
+<td>V5 前段的本地改写</td>
+<td class="num" style="text-align: right;">−0.020</td>
+<td>只使用允许源的方差和目标建模对照</td>
+</tr>
+<tr>
+<td>BiPert-FS 本地版，α=1</td>
+<td class="num" style="text-align: right;">−0.853</td>
+<td>预先指定的 20 条算法参照</td>
+</tr>
+<tr>
+<td>BiPert-FS 本地版，α=10</td>
+<td class="num" style="text-align: right;">+0.228</td>
+<td>预定敏感性检查，不能替代 α=1</td>
+</tr>
+<tr>
+<td>匹配维数的随机基</td>
+<td class="num" style="text-align: right;">−0.001</td>
+<td>调节幅度接近零</td>
+</tr>
+<tr>
+<td>首方向、随机旋转、取消训练投影</td>
+<td style="text-align: right;">−0.131、−0.114、−0.253</td>
+<td>三项均为 A1 相关消融</td>
+</tr>
+</tbody>
+</table></div>
+<p>未使用目标扰动的预测也在封存后按同一份 20 条模板评分。严格零样本另用四个源方向，见 run.json 的 zero_shot_r。源端等权与整体缩放在剩余空间得到数值零，符合代数预期。这里的 A1、A2 与前两阶段把表达调节称为 A 的写法不同。</p>
+<p>A1 的确比指定的 BiPert-FS α=1 好 0.601 个单位，但它仍输给关闭校正和表达调节。α=0.01、0.1、1、10 的本地版改善分别为 −24.855、−5.929、−0.853、+0.228。正则敏感性很强，不能声称普遍超越该方法。仅用目标平均方向的 COMPASS-X 本地版在 R 上按构造归零，其全谱表现列在下表。</p>
+<p>两种参照按 <a href="https://arxiv.org/html/2611.31227v1">BiPert 预印本第 4 节与附录 A</a> 和 <a href="https://github.com/rohitsinghlab/compass">COMPASS 作者仓库</a> 的方法定义作本地适配。BiPert-FS 用 992 行允许源数据建 30 维基底，在支持坐标上估计带截距的岭变换，惩罚按预算乘源开发坐标平均方差缩放。COMPASS-X 用源训练均值方向分解源响应，再用目标支持均值方向重建。基因轴、遮靶、留出方式和对照切分均以本实验为准，未复现外部论文原始评测。两源 V4 固定相似度强度 8，使用原项目的相对细胞数权重与少样本共享斜率规则。V5 仅复用前段汇总逻辑，遮靶、方差下限和上下文权重按本折计算。</p>
+<h3 id="section-7">看全谱会得到不同结论</h3>
+<small class="overflow-mark" hidden>可左右滑动查看整张表</small><div class="scroll" tabindex="0" role="region" aria-label="表 5"><table>
+<thead>
+<tr>
+<th>每个目标 20 条</th>
+<th style="text-align: right;">遮靶 MAE ↓</th>
+<th style="text-align: right;">Pearson ↑</th>
+<th style="text-align: right;">Top-50 ↑</th>
+<th style="text-align: right;">有符号 Top-50 ↑</th>
+<th style="text-align: right;">完整双差 MAE ↓</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>两源 V4 岭</td>
+<td class="num" style="text-align: right;">0.056745</td>
+<td class="num" style="text-align: right;">0.3375</td>
+<td class="num" style="text-align: right;">25.604%</td>
+<td class="num" style="text-align: right;">24.762%</td>
+<td class="num" style="text-align: right;">0.105544</td>
+</tr>
+<tr>
+<td>只用均值和固定 0.30 斜率</td>
+<td class="num" style="text-align: right;">0.056584</td>
+<td class="num" style="text-align: right;">0.3333</td>
+<td class="num" style="text-align: right;">25.228%</td>
+<td class="num" style="text-align: right;">24.326%</td>
+<td class="num" style="text-align: right;">0.105630</td>
+</tr>
+<tr>
+<td>关闭新增校正</td>
+<td class="num" style="text-align: right;">0.056885</td>
+<td class="num" style="text-align: right;">0.3330</td>
+<td class="num" style="text-align: right;">25.293%</td>
+<td class="num" style="text-align: right;">24.441%</td>
+<td class="num" style="text-align: right;">0.105657</td>
+</tr>
+<tr>
+<td>A1</td>
+<td class="num" style="text-align: right;">0.056658</td>
+<td class="num" style="text-align: right;">0.3341</td>
+<td class="num" style="text-align: right;">25.139%</td>
+<td class="num" style="text-align: right;">24.318%</td>
+<td class="num" style="text-align: right;">0.105542</td>
+</tr>
+<tr>
+<td>A2</td>
+<td class="num" style="text-align: right;">0.056516</td>
+<td class="num" style="text-align: right;">0.3351</td>
+<td class="num" style="text-align: right;">25.176%</td>
+<td class="num" style="text-align: right;">24.350%</td>
+<td class="num" style="text-align: right;">0.105343</td>
+</tr>
+<tr>
+<td>BiPert-FS 本地版 α=1</td>
+<td class="num" style="text-align: right;">0.063164</td>
+<td class="num" style="text-align: right;">0.2889</td>
+<td class="num" style="text-align: right;">21.212%</td>
+<td class="num" style="text-align: right;">20.627%</td>
+<td class="num" style="text-align: right;">0.105047</td>
+</tr>
+<tr>
+<td>COMPASS-X 本地版</td>
+<td class="num" style="text-align: right;">0.066296</td>
+<td class="num" style="text-align: right;">0.2802</td>
+<td class="num" style="text-align: right;">20.259%</td>
+<td class="num" style="text-align: right;">19.747%</td>
+<td class="num" style="text-align: right;">0.107588</td>
+</tr>
+</tbody>
+</table></div>
+<p>A2 相对两源 V4 的全谱 MAE 降低 0.403%，区间为降低 0.214%–0.576%。Pearson 降低 0.00237。Top-50 降低 0.429 个百分点，变化区间 [−0.541, −0.327] 个百分点。A1 的 Top-50 变化区间为 [−0.563, −0.373]。两者的区间下界都低于事先建议的 −0.5 个百分点容忍线，所以不能确认强响应恢复的损失在可接受范围内。原 V4 仍作默认少样本参照。</p>
+<p>完整 Δ、共同部分、两细胞之差、完整双差、剩余双差是不同问题。全谱 MAE 较低不能证明额外调节捕获了细胞特异性的结构。全谱错配对照 wrong_all 使用第一份固定错配并重估斜率。主比较始终对 100 次错配各自的 R 误差取平均。两者不能互换。</p>
+<h2 id="s5">05　生物学案例与可解释性</h2>
+<p>沿用上轮选定的五个读数 MDM2、GADD45A、BAX、ZMAT3、CCNG1，在 620 条内部查询中用固定名称规则得到 21 个核糖体相关标签，与其余 599 个标签比较。先按表中指定方向对两目标的五基因均值相减，再算两组扰动的差。仅作描述，取自完整 Δ，单位与主比较不同。</p>
+<small class="overflow-mark" hidden>可左右滑动查看整张表</small><div class="scroll" tabindex="0" role="region" aria-label="表 6"><table>
+<thead>
+<tr>
+<th>两目标的方向</th>
+<th style="text-align: right;">实测</th>
+<th style="text-align: right;">关闭校正</th>
+<th style="text-align: right;">A1</th>
+<th style="text-align: right;">A2</th>
+<th style="text-align: right;">BiPert-FS α=1</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>RPE1 减 K562</td>
+<td class="num" style="text-align: right;">0.4012</td>
+<td class="num" style="text-align: right;">0.0200</td>
+<td class="num" style="text-align: right;">0.0403</td>
+<td class="num" style="text-align: right;">0.0435</td>
+<td class="num" style="text-align: right;">0.1269</td>
+</tr>
+<tr>
+<td>HepG2 减 Jurkat</td>
+<td class="num" style="text-align: right;">0.3776</td>
+<td class="num" style="text-align: right;">0.0312</td>
+<td class="num" style="text-align: right;">0.0579</td>
+<td class="num" style="text-align: right;">0.0573</td>
+<td class="num" style="text-align: right;">0.1543</td>
+</tr>
+</tbody>
+</table></div>
+<p>RPE1 减 K562 的方向在依次去掉一个读数后仍然为正。A1 在清单含同类标签的 7 份中预测 0.0423，在其余 3 份中预测 0.0358。两者都远低于实测。RPE1 减 HepG2 的小幅差异为 +0.0245，A2 却给出 −0.0012。K562 减 Jurkat 实测仅 +0.0009，A1 给出 −0.0279。这些情形不支持笼统宣称模型恢复了某条通路。全部基因和方向见 <a href="results/v6_transfer/marker_contrast.csv">marker_contrast.csv</a>，该表第一行方向按 K562 减 RPE1 保存。</p>
+<p>已见 200 条中的 RPL5、RPL11 仍留在历史组，没有被搬进开发折。在前两阶段复核中，HepG2 对这两条的五基因均值约 −0.007，另七条约 +0.296，提示同类标签并不保证同一反应。五基因均值不能直接证明 p53 蛋白活性或机制。</p>
+<p>把每折的 496 条源训练 ID 分半重估基底，匹配后的平均绝对余弦 0.807，前 50 基因的平均交集比例 59.7%。删去一侧最大载荷基因后余弦 0.806。四维子空间的最小到最大主角平均约为 9.8°、15.1°、23.7°、53.7°。最弱方向明显不稳。随机旋转后 A1 的表现也改变，不能把第几个系数直接命名为生物通路。</p>
+<h2 id="s6">06　核验、限制与后续选择</h2>
+<ul>
+<li><strong>样本与隔离</strong>。原 620 条组成 310 个不重叠统计对，按固定哈希分五折，每折拟合 496、查询 124。四系取六种目标组合，两个目标只能读取各自的支持响应。十份清单每份每目标 20 条，合计每份 40 个目标响应。5、10 条用原清单前缀。每个支持集统一遮掉集合内可见直接靶点，防止通过缺口认出错配行。开发和查询源行遮自身靶点，完整 Δ 指标排除对应靶点，配对指标排除两题靶点。没有因分数或覆盖删题。</li>
+<li><strong>对照</strong>。目标对照在每个 GEM 组按归档行号与固定盐的哈希均分三份，一份算目标特征和支持响应，另外两份评分。三次轮换分别拟合、封存和计分再平均。另用 20 次扰动细胞分半诊断重复性。五份对照的专用检查中，用一份算模板，两份作互斥伪扰动，另两份作相应对照。最小组只有 5 个对照。原始细胞分半不能替代独立生物重复。</li>
+<li><strong>区间</strong>。PCG64 种子 20261214。每折内同步重抽 62 个题对，全局同步重抽 10 份支持清单，共 5,000 次，取 2.5% 与 97.5% 分位数。同一细胞系出现在多个目标组合中，清单和训练折也重叠。区间不包含重新拟合、换细胞系、换实验或研究者多轮探索带来的不确定性。</li>
+<li><strong>核验</strong>。8 项自动化测试通过。完整预测的 30 个分块全部封存后才进入完整评分。原始汇总与旧缓存最大绝对差约 1.83 × 10⁻⁷。小试发现并修复快速评分在遮靶坐标上的加减号错误，完整评分使用修正后的实现。另独立重算第一折第一对、第一份清单的所有三次轮换、A1 与 A2 各 101 种排列，汇总对比最大绝对差约 1.73 × 10⁻¹⁸。隔离通过接口、行索引和文件哈希实现。历史数据已被反复查看，结果仍属内部验证。</li>
+<li><strong>边界</strong>。四种细胞系与研究来源、操作条件等交织。遮输入靶点是当前的主口径，未补跑全量未遮输入的历史口径或三源单目标任务。局部改写的参照不代表其作者在原始基准上的最好表现。没有启用新的外部表达数据、基础模型或大规模训练。</li>
+</ul>
+<p><strong>我的建议</strong>是把本轮作为一次有明确失败判据的研究结果保留。若继续，优先讨论“在逐基因基础表达与波动能解释的预测之外，20 条正确配对能否提供额外信息”。可以把已有表达调节和共同模式组合固定为起点，再严格检查新增校正有无独立收益。该问题来自本轮观察，属于新的探索。不要把基线改善计入少样本贡献，也不要用这批查询答案选一个缩放倍数重新报喜。</p>
+<p><a href="v6/README.md">实现与重跑说明</a>　·　<a href="results/v6_transfer/comparisons.csv">主比较及区间</a>　·　<a href="results/v6_transfer/full_response.csv">所有全谱指标</a>　·　<a href="results/v6_transfer/decomposition.csv">误差拆解</a>　·　<a href="results/v6_transfer/verification.json">核验记录</a></p><a class="back" href="#section">↑ 返回结论</a></main></div><script>function hints(){document.querySelectorAll('.scroll').forEach(el=>el.previousElementSibling.hidden=el.scrollWidth<=el.clientWidth+1)}window.addEventListener('resize',hints);window.addEventListener('pageshow',hints);hints()</script></body></html>

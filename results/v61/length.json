@@ -1,0 +1,18 @@
+{
+  "exploratory": true,
+  "seal": "f782dc1b9f0f56e173c891b68e7b8845ef1975afc2243b9ddbab33ab1b1bf161",
+  "implementation": "893e782b5dfd91dd58cde7e5038f9a861e66fbe3a7536691a5ff5dea9716990f",
+  "posthoc": "3e43cbcb3e8a1001edbebd7511183833a4eba09d96f373c774167bec39c93076",
+  "decision_before": "c0db4ac2cee187dadb937806b89f6efb7f7df682afeaa1fc0882f69376c17b7d",
+  "full": {
+    "mae": 0.05511579842804001,
+    "top": 0.24968646953405021,
+    "signed": 0.24002598566308245,
+    "pearson": 0.3423286772495776,
+    "i": 0.1047149172381853,
+    "d": 0.07559351088737282,
+    "pair": 0.07642233307001761,
+    "s": 0.04195765195947517
+  },
+  "positive_draws": 9
+}
